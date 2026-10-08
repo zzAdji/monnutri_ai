@@ -1,0 +1,473 @@
+{
+ "counts": {
+  "foods": 914,
+  "dishes": 41,
+  "existing_v0.1": 425,
+  "incoming": 527
+ },
+ "ledger": {
+  "ATLAS:kept": 307,
+  "ATLAS:duplicate_row": 3,
+  "NYA:kept": 40,
+  "NYA:merged": 1,
+  "KOM:merged": 6,
+  "KOM:kept": 68,
+  "CBC:new": 379,
+  "CBC:merged": 31,
+  "KOU:merged": 6,
+  "KOU:new": 111
+ },
+ "near_duplicates": [
+  {
+   "a": "F400",
+   "a_name": "Sauce graines de Ricinodendron au poisson frais (maquereau)",
+   "b": "F423",
+   "b_name": "Sauce tomate fraîche avec graines de Ricinodendron et poisson frais (maquereau)",
+   "score": 0.86
+  },
+  {
+   "a": "F632",
+   "a_name": "Viande de bœuf, teneur modérée en matière grasse (env. 20%), bouillie (sans sel), égouttée",
+   "b": "F670",
+   "b_name": "Viande de porc, teneur modérée en matière grasse (env. 20%), bouillie (sans sel), égouttée",
+   "score": 0.83
+  },
+  {
+   "a": "F633",
+   "a_name": "Viande de bœuf, teneur modérée en matière grasse (env. 20%), grillée (sans sel ni graisse)",
+   "b": "F671",
+   "b_name": "Viande de porc, teneur modérée en matière grasse (env. 20%), grillée (sans sel ni graisse)",
+   "score": 0.83
+  },
+  {
+   "a": "F262",
+   "a_name": "Lait de vache concentré sucré",
+   "b": "F263",
+   "b_name": "Lait de vache concentré non sucré",
+   "score": 0.8
+  },
+  {
+   "a": "F441",
+   "a_name": "Farine de mais, grain entier, blanc",
+   "b": "F450",
+   "b_name": "Maïs, blanc, grain entier, sec, crue",
+   "score": 0.8
+  },
+  {
+   "a": "F518",
+   "a_name": "Amaranthe, feuilles, fraîches, bouillies (ingrédient de recette)",
+   "b": "F537",
+   "b_name": "Feuille d’eau, fraîches, bouillies (ingrédient de recette)",
+   "score": 0.8
+  },
+  {
+   "a": "F521",
+   "a_name": "Feuilles de courge ou feuilles de melon, salé",
+   "b": "F522",
+   "b_name": "Feuilles de courge ou feuilles de melon, non salé",
+   "score": 0.8
+  },
+  {
+   "a": "F524",
+   "a_name": "Citrouille, feuilles, fraîches, bouillies (ingrédient de recette)",
+   "b": "F537",
+   "b_name": "Feuille d’eau, fraîches, bouillies (ingrédient de recette)",
+   "score": 0.8
+  },
+  {
+   "a": "F527",
+   "a_name": "Manioc, feuilles, fraîches, bouillies (ingrédient de recette)",
+   "b": "F537",
+   "b_name": "Feuille d’eau, fraîches, bouillies (ingrédient de recette)",
+   "score": 0.8
+  },
+  {
+   "a": "F537",
+   "a_name": "Feuille d’eau, fraîches, bouillies (ingrédient de recette)",
+   "b": "F559",
+   "b_name": "Gombo, feuilles, fraîches, bouillies (ingrédient de recette)",
+   "score": 0.8
+  },
+  {
+   "a": "F544",
+   "a_name": "Aubergine, fruit, bouilli (sans sel), égoutté",
+   "b": "F549",
+   "b_name": "Aubergine,indigène, fruit, bouilli (sans sel), égoutté",
+   "score": 0.8
+  },
+  {
+   "a": "F546",
+   "a_name": "Aubergine, fruit, bouilli (ingrédient de recette)",
+   "b": "F548",
+   "b_name": "Aubergine,indigène, fruit, bouilli (ingrédient de recette)",
+   "score": 0.8
+  },
+  {
+   "a": "F608",
+   "a_name": "Noix de coco, amande, mûre, fraîche, crue",
+   "b": "F610",
+   "b_name": "Noix de coco, amande, non mûre, fraîche, crue",
+   "score": 0.8
+  }
+ ],
+ "id_aliases": {
+  "F117": "F059",
+  "F214": "F105",
+  "F301": "F047",
+  "F321": "F054",
+  "F352": "F014",
+  "F353": "F013",
+  "F358": "F078",
+  "F373": "F037",
+  "F374": "F039",
+  "F389": "F193"
+ },
+ "renamed_for_uniqueness": [
+  {
+   "id": "F070",
+   "from": "Pomme de terre, crue",
+   "to": "Pomme de terre, crue (ATLAS)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F237",
+   "from": "Termites",
+   "to": "Termites (Macrotermes spp.)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F453",
+   "from": "Riz bouilli",
+   "to": "Riz bouilli (Marori)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F458",
+   "from": "Riz, frit & bouilli",
+   "to": "Riz, frit & bouilli (Jollof rice)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F467",
+   "from": "Pomme de terre, crue",
+   "to": "Pomme de terre, crue (Solanum tuberosum)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F498",
+   "from": "Patates douces, jaunes",
+   "to": "Patates douces, jaunes (Ipomea batatas)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F500",
+   "from": "Patate douce, chair jaune foncé, crue",
+   "to": "Patate douce, chair jaune foncé, crue (Ipomoea spp.)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F514",
+   "from": "Amaranthe, feuilles, fraîches, bouillies (sans sel), égouttées",
+   "to": "Amaranthe, feuilles, fraîches, bouillies (sans sel), égouttées (Ngong/folon)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F515",
+   "from": "Amaranthe, feuilles, fraîches, crues",
+   "to": "Amaranthe, feuilles, fraîches, crues (Ngong/folon)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F516",
+   "from": "Amaranthe, feuilles, fraîches, bouillies (sans sel), égouttées",
+   "to": "Amaranthe, feuilles, fraîches, bouillies (sans sel), égouttées (Ngong/folon)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F517",
+   "from": "Amaranthe, feuilles, fraîches, crues",
+   "to": "Amaranthe, feuilles, fraîches, crues (Ngong/folon)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F535",
+   "from": "Oseille sauvage",
+   "to": "Oseille sauvage (Rumex spp.)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F536",
+   "from": "Oseille sauvage",
+   "to": "Oseille sauvage (Rumex spp.)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F539",
+   "from": "Feuille sentant, fraiches, crue",
+   "to": "Feuille sentant, fraiches, crue (Ocimum grattisimum)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F540",
+   "from": "Sentant la feuille, seche, crue",
+   "to": "Sentant la feuille, seche, crue (Ocimum gratissimum L.)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F550",
+   "from": "Champingon, atteplé’é/champignon, Ebouoma’ah",
+   "to": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah/atteplé’é)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F551",
+   "from": "Champingon, atteplé’é/champignon, Ebouoma’ah",
+   "to": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah/atteplé’é)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F552",
+   "from": "Champingon, atteplé’é/champignon, Ebouoma’ah",
+   "to": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F553",
+   "from": "Champingon, atteplé’é/champignon, Ebouoma’ah",
+   "to": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F579",
+   "from": "Champignon sauvage",
+   "to": "Champignon sauvage (Attapo)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F580",
+   "from": "Champignon sauvage",
+   "to": "Champignon sauvage (Biasses)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F582",
+   "from": "Patates douces, jaunes, raw",
+   "to": "Patates douces, jaunes, raw (Ipomea batatas)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F583",
+   "from": "Patate douce, chair jaune foncé, crue",
+   "to": "Patate douce, chair jaune foncé, crue (Ipomea batatas)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F590",
+   "from": "Avocat, fruit, crue",
+   "to": "Avocat, fruit, crue (Persea americana)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F591",
+   "from": "Avocat, fruit, crue",
+   "to": "Avocat, fruit, crue (Persea americana)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F592",
+   "from": "Avocat, fruit, crue",
+   "to": "Avocat, fruit, crue (Persea americana)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F593",
+   "from": "Avocat, fruit, crue",
+   "to": "Avocat, fruit, crue (Persea americana)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F594",
+   "from": "Avocat, fruit, crue",
+   "to": "Avocat, fruit, crue (Persea americana)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F597",
+   "from": "Jus de citron, frais, sans sucre ajouté",
+   "to": "Jus de citron, frais, sans sucre ajouté (Citrus limon)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F598",
+   "from": "Eau avec jus de citron frais, sans sucre ajouté",
+   "to": "Eau avec jus de citron frais, sans sucre ajouté (Water with fresh lemon juice, unsweetened)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F606",
+   "from": "Jus d’orange, frais, sans sucre ajouté",
+   "to": "Jus d’orange, frais, sans sucre ajouté (Citrus reticulata)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F607",
+   "from": "Jus d’orange, frais, sans sucre ajouté",
+   "to": "Jus d’orange, frais, sans sucre ajouté (Citrus aurantium)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F669",
+   "from": "Termite, fraîche, crue",
+   "to": "Termite, fraîche, crue (Various species)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F711",
+   "from": "Sauce de mangue sauvage",
+   "to": "Sauce de mangue sauvage (Irvengia gabonensis)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F712",
+   "from": "Sauce de mangue sauvage",
+   "to": "Sauce de mangue sauvage (Irvengia gabonensis)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F742",
+   "from": "Gingembre, racine, séchée",
+   "to": "Gingembre, racine, séchée (Zingeber officinale)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F743",
+   "from": "Gingembre, racine, crue",
+   "to": "Gingembre, racine, crue (Zingeber officinale)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F755",
+   "from": "Carpe, filet, crue",
+   "to": "Carpe, filet, crue (Carpe rouge/ carpe, mpouok/za’ap)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F761",
+   "from": "Crevette, palaemonidae, chair, crue",
+   "to": "Crevette, palaemonidae, chair, crue (Crevette, Mouas (Crevette))",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F762",
+   "from": "Crevette, palaemonidae, chair, séché",
+   "to": "Crevette, palaemonidae, chair, séché (Crevette, mouas (crevette), séché)",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F779",
+   "from": "Carpe, filet, crue",
+   "to": "Carpe, filet, crue (Limbutu/lumbutu (carpe))",
+   "reason": "même aliment décrit par deux enregistrements distincts"
+  },
+  {
+   "id": "F516",
+   "from": "Amaranthe, feuilles, fraîches, bouillies (sans sel), égouttées (Ngong/folon) [CBC:103]",
+   "to": "Amaranthe, feuilles, fraîches, bouillies (sans sel), égouttées (Ngong/folon) [CBC:103]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F517",
+   "from": "Amaranthe, feuilles, fraîches, crues (Ngong/folon) [CBC:104]",
+   "to": "Amaranthe, feuilles, fraîches, crues (Ngong/folon) [CBC:104]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F536",
+   "from": "Oseille sauvage (Rumex spp.) [CBC:125]",
+   "to": "Oseille sauvage (Rumex spp.) [CBC:125]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F551",
+   "from": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah/atteplé’é) [CBC:141]",
+   "to": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah/atteplé’é) [CBC:141]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F553",
+   "from": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah) [CBC:143]",
+   "to": "Champingon, atteplé’é/champignon, Ebouoma’ah (Ebouoma’ah) [CBC:143]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F591",
+   "from": "Avocat, fruit, crue (Persea americana) [CBC:184]",
+   "to": "Avocat, fruit, crue (Persea americana) [CBC:184]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F592",
+   "from": "Avocat, fruit, crue (Persea americana) [CBC:185]",
+   "to": "Avocat, fruit, crue (Persea americana) [CBC:185]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F593",
+   "from": "Avocat, fruit, crue (Persea americana) [CBC:186]",
+   "to": "Avocat, fruit, crue (Persea americana) [CBC:186]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F594",
+   "from": "Avocat, fruit, crue (Persea americana) [CBC:187]",
+   "to": "Avocat, fruit, crue (Persea americana) [CBC:187]",
+   "reason": "unicité stricte"
+  },
+  {
+   "id": "F712",
+   "from": "Sauce de mangue sauvage (Irvengia gabonensis) [CBC:312]",
+   "to": "Sauce de mangue sauvage (Irvengia gabonensis) [CBC:312]",
+   "reason": "unicité stricte"
+  }
+ ],
+ "links": {
+  "linked": 970,
+  "generic": 128,
+  "unresolved": 5,
+  "dishes_linked": 192,
+  "group": 98,
+  "unresolved_top": [
+   [
+    "Akpi (grains)",
+    2
+   ],
+   [
+    "Egusi seed (Cucumeropsis mannii)",
+    1
+   ],
+   [
+    "Farine de fonio",
+    1
+   ],
+   [
+    "Poudre de feuilles de baobab séchées",
+    1
+   ]
+  ]
+ },
+ "warnings": [
+  "aliment 'F007': kcal (310) incoherent avec les macros (~205) pour 100 g",
+  "aliment 'F043': kcal (263) incoherent avec les macros (~510) pour 100 g",
+  "aliment 'F123': kcal (136) incoherent avec les macros (~333) pour 100 g",
+  "aliment 'F287': kcal (35) incoherent avec les macros (~9) pour 100 g",
+  "aliment 'F289': kcal (85) incoherent avec les macros (~11) pour 100 g",
+  "aliment 'F290': kcal (83) incoherent avec les macros (~12) pour 100 g",
+  "aliment 'F561': kcal (245) incoherent avec les macros (~154) pour 100 g",
+  "aliment 'F728': kcal (252) incoherent avec les macros (~0) pour 100 g",
+  "aliment 'F730': kcal (51) incoherent avec les macros (~18) pour 100 g",
+  "plat 'D019': kcal (643) incoherent avec les macros (~905) par portion",
+  "GAPS: 952 element(s) avec des nutriments INCONNUS (sodium, sucres... absents de la source) : F1 partiel ou non evalue",
+  "QUALITY_FLAGS: 200 element(s) avec un signalement de fiabilite de la source",
+  "NOT_VALIDATED: 955 element(s) non valides par un(e) dieteticien(ne)"
+ ]
+}

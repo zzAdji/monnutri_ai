@@ -1,0 +1,677 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://monnutri.example/schemas/food_base.schema.json",
+ "title": "MonNutri - base d'aliments v1",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "base_version",
+  "sources",
+  "foods",
+  "dishes"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "1.0"
+  },
+  "base_version": {
+   "type": "string",
+   "minLength": 1
+  },
+  "meta": {
+   "type": "object",
+   "properties": {
+    "id_aliases": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "sources": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/source"
+   }
+  },
+  "units": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/unit"
+   }
+  },
+  "foods": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/food"
+   }
+  },
+  "dishes": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/dish"
+   }
+  }
+ },
+ "$defs": {
+  "confidence": {
+   "enum": [
+    "measured",
+    "table",
+    "calculated",
+    "estimated"
+   ]
+  },
+  "provenance": {
+   "type": "object",
+   "required": [
+    "source_id",
+    "confidence"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "source_id": {
+     "type": "string",
+     "pattern": "^S\\d+$"
+    },
+    "confidence": {
+     "$ref": "#/$defs/confidence"
+    }
+   }
+  },
+  "validation": {
+   "type": "object",
+   "required": [
+    "status"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "status": {
+     "enum": [
+      "draft",
+      "reviewed",
+      "validated"
+     ]
+    },
+    "by": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "on": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "format": "date"
+    }
+   },
+   "if": {
+    "properties": {
+     "status": {
+      "const": "validated"
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "by",
+     "on"
+    ],
+    "properties": {
+     "by": {
+      "type": "string",
+      "minLength": 1
+     },
+     "on": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "nutrients": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "kcal",
+    "carbs_g",
+    "sugars_g",
+    "fiber_g",
+    "protein_g",
+    "fat_g",
+    "sat_fat_g",
+    "sodium_mg"
+   ],
+   "properties": {
+    "kcal": {
+     "type": "number",
+     "minimum": 0
+    },
+    "carbs_g": {
+     "type": "number",
+     "minimum": 0
+    },
+    "sugars_g": {
+     "type": "number",
+     "minimum": 0
+    },
+    "fiber_g": {
+     "type": "number",
+     "minimum": 0
+    },
+    "protein_g": {
+     "type": "number",
+     "minimum": 0
+    },
+    "fat_g": {
+     "type": "number",
+     "minimum": 0
+    },
+    "sat_fat_g": {
+     "type": "number",
+     "minimum": 0
+    },
+    "sodium_mg": {
+     "type": "number",
+     "minimum": 0
+    }
+   }
+  },
+  "names": {
+   "type": "object",
+   "required": [
+    "fr"
+   ],
+   "properties": {
+    "fr": {
+     "type": "string",
+     "minLength": 1
+    },
+    "en": {
+     "type": "string"
+    }
+   }
+  },
+  "synonym": {
+   "type": "object",
+   "required": [
+    "text"
+   ],
+   "properties": {
+    "text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "lang": {
+     "type": "string"
+    },
+    "region": {
+     "type": "string"
+    }
+   }
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "id",
+    "type",
+    "title"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^S\\d+$"
+    },
+    "type": {
+     "enum": [
+      "table",
+      "lab",
+      "label",
+      "recipe_calc",
+      "estimate",
+      "synthetic"
+     ]
+    },
+    "title": {
+     "type": "string",
+     "minLength": 1
+    },
+    "year": {
+     "type": "integer"
+    },
+    "url": {
+     "type": "string"
+    }
+   }
+  },
+  "unit": {
+   "type": "object",
+   "required": [
+    "id",
+    "label_fr",
+    "grams",
+    "source_id",
+    "confidence"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "label_fr": {
+     "type": "string",
+     "minLength": 1
+    },
+    "label_en": {
+     "type": "string"
+    },
+    "grams": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "source_id": {
+     "type": "string"
+    },
+    "confidence": {
+     "$ref": "#/$defs/confidence"
+    }
+   }
+  },
+  "food": {
+   "type": "object",
+   "required": [
+    "id",
+    "names",
+    "category",
+    "per_100g",
+    "provenance",
+    "validation"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^F\\d{3,}$"
+    },
+    "names": {
+     "$ref": "#/$defs/names"
+    },
+    "synonyms": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/synonym"
+     }
+    },
+    "category": {
+     "enum": [
+      "starch",
+      "protein",
+      "vegetable",
+      "fat",
+      "seasoning",
+      "fruit",
+      "drink",
+      "dairy",
+      "mixed_dish",
+      "other"
+     ]
+    },
+    "per_100g": {
+     "$ref": "#/$defs/nutrients"
+    },
+    "provenance": {
+     "$ref": "#/$defs/provenance"
+    },
+    "nutrient_provenance": {
+     "type": "object",
+     "additionalProperties": {
+      "$ref": "#/$defs/provenance"
+     }
+    },
+    "tags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "hidden_sodium_sources": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "validation": {
+     "$ref": "#/$defs/validation"
+    },
+    "synthetic": {
+     "type": "boolean"
+    },
+    "nutrient_gaps": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "kcal",
+       "carbs_g",
+       "sugars_g",
+       "fiber_g",
+       "protein_g",
+       "fat_g",
+       "sat_fat_g",
+       "sodium_mg"
+      ]
+     },
+     "uniqueItems": true
+    },
+    "quality_flags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "extras": {
+     "type": "object"
+    },
+    "portions": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/portion"
+     }
+    },
+    "components": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/component"
+     }
+    },
+    "merged_from": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     }
+    },
+    "alternatives": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     }
+    }
+   }
+  },
+  "dish": {
+   "type": "object",
+   "required": [
+    "id",
+    "names",
+    "reference_portion_g",
+    "water_rich",
+    "prep_minutes",
+    "availability",
+    "validation"
+   ],
+   "oneOf": [
+    {
+     "required": [
+      "recipe"
+     ],
+     "not": {
+      "required": [
+       "nutrients_per_portion"
+      ]
+     }
+    },
+    {
+     "required": [
+      "nutrients_per_portion",
+      "provenance"
+     ],
+     "not": {
+      "required": [
+       "recipe"
+      ]
+     }
+    }
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^D\\d{3,}$"
+    },
+    "names": {
+     "$ref": "#/$defs/names"
+    },
+    "synonyms": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/synonym"
+     }
+    },
+    "variant_of": {
+     "type": "string",
+     "pattern": "^D\\d{3,}$"
+    },
+    "reference_portion_g": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "recipe": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "required": [
+       "food_id",
+       "grams"
+      ],
+      "properties": {
+       "food_id": {
+        "type": "string",
+        "pattern": "^F\\d{3,}$"
+       },
+       "grams": {
+        "type": "number",
+        "exclusiveMinimum": 0
+       }
+      }
+     }
+    },
+    "nutrients_per_portion": {
+     "$ref": "#/$defs/nutrients"
+    },
+    "provenance": {
+     "$ref": "#/$defs/provenance"
+    },
+    "hidden_sodium_sources": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "tags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "water_rich": {
+     "type": "boolean"
+    },
+    "prep_minutes": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "availability": {
+     "type": "object",
+     "required": [
+      "score"
+     ],
+     "properties": {
+      "score": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      }
+     }
+    },
+    "dish_units": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/unit"
+     }
+    },
+    "validation": {
+     "$ref": "#/$defs/validation"
+    },
+    "synthetic": {
+     "type": "boolean"
+    },
+    "nutrient_gaps": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "kcal",
+       "carbs_g",
+       "sugars_g",
+       "fiber_g",
+       "protein_g",
+       "fat_g",
+       "sat_fat_g",
+       "sodium_mg"
+      ]
+     },
+     "uniqueItems": true
+    },
+    "quality_flags": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "extras": {
+     "type": "object"
+    },
+    "portions": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/portion"
+     }
+    },
+    "components": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/component"
+     }
+    },
+    "merged_from": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     }
+    },
+    "alternatives": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     }
+    },
+    "nutrient_provenance": {
+     "type": "object",
+     "additionalProperties": {
+      "$ref": "#/$defs/provenance"
+     }
+    }
+   }
+  },
+  "portion": {
+   "type": "object",
+   "required": [
+    "id",
+    "label_fr",
+    "grams",
+    "basis"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "label_fr": {
+     "type": "string",
+     "minLength": 1
+    },
+    "grams": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "ml": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "basis": {
+     "enum": [
+      "sourced",
+      "standard_measure",
+      "assumed"
+     ]
+    },
+    "source_id": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    },
+    "default": {
+     "type": "boolean"
+    }
+   }
+  },
+  "component": {
+   "type": "object",
+   "required": [
+    "text",
+    "match"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "food_id": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "pattern": "^F\\d{3,}$"
+    },
+    "grams": {
+     "type": "number",
+     "exclusiveMinimum": 0
+    },
+    "match": {
+     "enum": [
+      "alias",
+      "name",
+      "approx",
+      "group",
+      "generic",
+      "unresolved"
+     ]
+    },
+    "score": {
+     "type": "number"
+    },
+    "note": {
+     "type": "string"
+    },
+    "candidates": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ },
+ "description": "Les nutriments absents de la source sont listes dans nutrient_gaps et valent 0 par convention (0 = INCONNU, pas 'zero'). Un consommateur de cette base DOIT traiter nutrient_gaps (voir docs/REPONSE_EQUIPE_IA_etape4.md)."
+}

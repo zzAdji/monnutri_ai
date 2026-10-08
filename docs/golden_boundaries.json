@@ -1,0 +1,8328 @@
+{
+ "config_version": "0.3.0",
+ "f1": [
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 59.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 60,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 60.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 89.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 90,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 90.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sugars_g": 14.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sugars_g": 15,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sugars_g": 15.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sugars_g": 29.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sugars_g": 30,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sugars_g": 30.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sodium_mg": 699.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sodium_mg": 700,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sodium_mg": 700.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sodium_mg": 999.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sodium_mg": 1000,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sodium_mg": 1000.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sat_fat_g": 6.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sat_fat_g": 7,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sat_fat_g": 7.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sat_fat_g": 11.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sat_fat_g": 12,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "sat_fat_g": 12.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 59.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 60,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 60.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 89.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 90,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 90.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sugars_g": 14.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sugars_g": 15,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sugars_g": 15.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sugars_g": 29.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sugars_g": 30,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sugars_g": 30.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sodium_mg": 699.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sodium_mg": 700,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sodium_mg": 700.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sodium_mg": 999.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sodium_mg": 1000,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sodium_mg": 1000.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sat_fat_g": 6.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sat_fat_g": 7,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sat_fat_g": 7.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sat_fat_g": 11.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sat_fat_g": 12,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "sat_fat_g": 12.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 59.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 60,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 60.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 89.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 90,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 90.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sugars_g": 14.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sugars_g": 15,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sugars_g": 15.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sugars_g": 29.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sugars_g": 30,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sugars_g": 30.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sodium_mg": 699.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sodium_mg": 700,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sodium_mg": 700.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sodium_mg": 999.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sodium_mg": 1000,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sodium_mg": 1000.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sat_fat_g": 6.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sat_fat_g": 7,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sat_fat_g": 7.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sat_fat_g": 11.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sat_fat_g": 12,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "sat_fat_g": 12.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 59.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 60,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 60.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 89.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 90,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 90.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sugars_g": 14.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sugars_g": 15,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sugars_g": 15.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sugars_g": 29.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sugars_g": 30,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sugars_g": 30.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sodium_mg": 699.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sodium_mg": 700,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sodium_mg": 700.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sodium_mg": 999.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sodium_mg": 1000,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sodium_mg": 1000.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sat_fat_g": 6.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sat_fat_g": 7,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sat_fat_g": 7.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sat_fat_g": 11.99,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sat_fat_g": 12,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "sat_fat_g": 12.01,
+     "fiber_g": 10.0
+    }
+   },
+   "expected": {
+    "light": "red",
+    "reasons": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 44.99,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 45,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 3.99
+    }
+   },
+   "expected": {
+    "light": "orange",
+    "reasons": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 45.01,
+     "fiber_g": 4.01
+    }
+   },
+   "expected": {
+    "light": "green",
+    "reasons": []
+   }
+  }
+ ],
+ "needs": [
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1918.46875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1918.46875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 1909.7484375
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 1796.384375
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 2162.6375000000003
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 2162.6375000000003
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 2145.196875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1918.46875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1674.3
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1418.46875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1418.46875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 1409.7484375
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 1296.384375
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1662.6375000000003
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1662.6375000000003
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 1645.196875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1418.46875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 45,
+    "weight_kg": 75,
+    "height_cm": 165,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 2447.5
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 2447.5
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 2436.375
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 2291.75
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 2759.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 2759.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 2736.75
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 2447.5
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 2136.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1947.5
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1947.5
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 1936.375
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 1791.75
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 2259.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 2259.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 2236.75
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1947.5
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 30,
+    "weight_kg": 80,
+    "height_cm": 180,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1636.0
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1232.6375
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1232.6375
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 1222.696875
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "female",
+    "age": 70,
+    "weight_kg": 40,
+    "height_cm": 145,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1200
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1519.375
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1519.375
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 1512.46875
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1712.75
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1712.75
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 1698.9375
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1519.375
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "maintain",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": null,
+    "answered_days_ago": null,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "sedentary",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.36875,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2875,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "moderate",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 0,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 10,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.55,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 11,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.5375,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 24,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.375,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 38,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 39,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  },
+  {
+   "input": {
+    "sex": "male",
+    "age": 80,
+    "weight_kg": 50,
+    "height_cm": 160,
+    "goal": "lose",
+    "activity_level": "active",
+    "answered_days_ago": 200,
+    "today": "2026-10-01"
+   },
+   "expected": {
+    "factor": 1.2,
+    "budget_kcal": 1500
+   }
+  }
+ ],
+ "alerts": {
+  "glycemia": [
+   {
+    "input": {
+     "value": 0.69,
+     "unit": "g/L"
+    },
+    "expected": "GLYCEMIA_LOW"
+   },
+   {
+    "input": {
+     "value": 0.7,
+     "unit": "g/L"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 0.71,
+     "unit": "g/L"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 0.5,
+     "unit": "g/L"
+    },
+    "expected": "GLYCEMIA_LOW"
+   },
+   {
+    "input": {
+     "value": 1.2,
+     "unit": "g/L"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 69,
+     "unit": "mg/dL"
+    },
+    "expected": "GLYCEMIA_LOW"
+   },
+   {
+    "input": {
+     "value": 69.99,
+     "unit": "mg/dL"
+    },
+    "expected": "GLYCEMIA_LOW"
+   },
+   {
+    "input": {
+     "value": 70,
+     "unit": "mg/dL"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 70.01,
+     "unit": "mg/dL"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 71,
+     "unit": "mg/dL"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 3.8,
+     "unit": "mmol/L"
+    },
+    "expected": "GLYCEMIA_LOW"
+   },
+   {
+    "input": {
+     "value": 3.88,
+     "unit": "mmol/L"
+    },
+    "expected": "GLYCEMIA_LOW"
+   },
+   {
+    "input": {
+     "value": 3.89,
+     "unit": "mmol/L"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 3.9,
+     "unit": "mmol/L"
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "value": 5.0,
+     "unit": "mmol/L"
+    },
+    "expected": null
+   }
+  ],
+  "blood_pressure": [
+   {
+    "input": {
+     "systolic": 179,
+     "diastolic": 119
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "systolic": 179,
+     "diastolic": 120
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 179,
+     "diastolic": 121
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 179,
+     "diastolic": 80
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "systolic": 180,
+     "diastolic": 119
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 180,
+     "diastolic": 120
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 180,
+     "diastolic": 121
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 180,
+     "diastolic": 80
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 181,
+     "diastolic": 119
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 181,
+     "diastolic": 120
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 181,
+     "diastolic": 121
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 181,
+     "diastolic": 80
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 120,
+     "diastolic": 119
+    },
+    "expected": null
+   },
+   {
+    "input": {
+     "systolic": 120,
+     "diastolic": 120
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 120,
+     "diastolic": 121
+    },
+    "expected": "BP_URGENT"
+   },
+   {
+    "input": {
+     "systolic": 120,
+     "diastolic": 80
+    },
+    "expected": null
+   }
+  ]
+ },
+ "hidden_sodium": [
+  {
+   "input": {
+    "contributions_mg": {
+     "bouillon_cube": 149.99,
+     "poisson_fume": 149
+    }
+   },
+   "expected": []
+  },
+  {
+   "input": {
+    "contributions_mg": {
+     "bouillon_cube": 150,
+     "poisson_fume": 149
+    }
+   },
+   "expected": [
+    "bouillon_cube"
+   ]
+  },
+  {
+   "input": {
+    "contributions_mg": {
+     "bouillon_cube": 150.01,
+     "poisson_fume": 149
+    }
+   },
+   "expected": [
+    "bouillon_cube"
+   ]
+  },
+  {
+   "input": {
+    "contributions_mg": {
+     "bouillon_cube": 0.0,
+     "poisson_fume": 149
+    }
+   },
+   "expected": []
+  },
+  {
+   "input": {
+    "contributions_mg": {
+     "bouillon_cube": 1800.0,
+     "poisson_fume": 149
+    }
+   },
+   "expected": [
+    "bouillon_cube"
+   ]
+  }
+ ],
+ "f1_gaps": [
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "diabetes",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "hypertension",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "both",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "green",
+    "reasons": [],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 70.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_CARBS"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "orange",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 800.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "not_evaluated",
+    "light": null,
+    "reasons": [],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": []
+   },
+   "expected": {
+    "status": "complete",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": []
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SODIUM"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sugars_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "fiber_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "LOW_FIBER"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "sodium_mg",
+     "sugars_g",
+     "sat_fat_g"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_SUGARS",
+     "HIGH_SODIUM",
+     "HIGH_SAT_FAT"
+    ]
+   }
+  },
+  {
+   "input": {
+    "condition": "other",
+    "nutrients": {
+     "carbs_g": 20.0,
+     "sodium_mg": 1100.0,
+     "fiber_g": 8.0
+    },
+    "gaps": [
+     "carbs_g",
+     "sodium_mg"
+    ]
+   },
+   "expected": {
+    "status": "partial",
+    "light": "red",
+    "reasons": [
+     "HIGH_SODIUM"
+    ],
+    "unevaluated": [
+     "HIGH_CARBS",
+     "HIGH_SODIUM"
+    ]
+   }
+  }
+ ]
+}

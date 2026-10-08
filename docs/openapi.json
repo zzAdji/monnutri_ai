@@ -1,0 +1,1677 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "MonNutri AI",
+  "version": "0.1.0"
+ },
+ "paths": {
+  "/health": {
+   "get": {
+    "summary": "Health",
+    "operationId": "health_health_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/foods/search": {
+   "post": {
+    "summary": "Search",
+    "operationId": "search_v1_foods_search_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/SearchReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/SearchHit"
+         },
+         "type": "array",
+         "title": "Response Search V1 Foods Search Post"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/foods/{food_id}": {
+   "get": {
+    "summary": "Food Detail",
+    "operationId": "food_detail_v1_foods__food_id__get",
+    "parameters": [
+     {
+      "name": "food_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Food Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/FoodDetail"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/meal/score": {
+   "post": {
+    "summary": "Score",
+    "operationId": "score_v1_meal_score_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ScoreReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScoreResp"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/recommend": {
+   "post": {
+    "summary": "Reco",
+    "operationId": "reco_v1_recommend_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/RecoReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/RecoResp"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/alerts/glycemia": {
+   "post": {
+    "summary": "Glycemia",
+    "operationId": "glycemia_v1_alerts_glycemia_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/GlycemiaReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AlertResp"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/alerts/blood-pressure": {
+   "post": {
+    "summary": "Blood Pressure",
+    "operationId": "blood_pressure_v1_alerts_blood_pressure_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/BPReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AlertResp"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/assistant/ask": {
+   "post": {
+    "summary": "Ask",
+    "operationId": "ask_v1_assistant_ask_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/AskReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AskResp"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/dictation/parse": {
+   "post": {
+    "summary": "Dictation",
+    "operationId": "dictation_v1_dictation_parse_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/DictationReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DictationResp"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/scan": {
+   "post": {
+    "summary": "Scan",
+    "operationId": "scan_v1_scan_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/ScanReq"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScanResp"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "ActivityIn": {
+    "properties": {
+     "level": {
+      "type": "string",
+      "enum": [
+       "sedentary",
+       "moderate",
+       "active"
+      ],
+      "title": "Level"
+     },
+     "answered_on": {
+      "type": "string",
+      "format": "date",
+      "title": "Answered On"
+     }
+    },
+    "type": "object",
+    "required": [
+     "level",
+     "answered_on"
+    ],
+    "title": "ActivityIn"
+   },
+   "AdjustmentOut": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "title": "Code"
+     },
+     "food_id": {
+      "type": "string",
+      "title": "Food Id"
+     },
+     "light_before": {
+      "type": "string",
+      "title": "Light Before"
+     },
+     "light_after": {
+      "type": "string",
+      "title": "Light After"
+     },
+     "new_items": {
+      "items": {
+       "$ref": "#/components/schemas/ItemIn"
+      },
+      "type": "array",
+      "title": "New Items"
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "food_id",
+     "light_before",
+     "light_after",
+     "new_items"
+    ],
+    "title": "AdjustmentOut"
+   },
+   "AlertResp": {
+    "properties": {
+     "alert": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Alert"
+     },
+     "fullscreen": {
+      "type": "boolean",
+      "title": "Fullscreen"
+     }
+    },
+    "type": "object",
+    "required": [
+     "alert",
+     "fullscreen"
+    ],
+    "title": "AlertResp"
+   },
+   "AskReq": {
+    "properties": {
+     "question": {
+      "type": "string",
+      "maxLength": 1000,
+      "minLength": 1,
+      "title": "Question"
+     },
+     "lang": {
+      "type": "string",
+      "enum": [
+       "fr",
+       "en"
+      ],
+      "title": "Lang",
+      "default": "fr"
+     }
+    },
+    "type": "object",
+    "required": [
+     "question"
+    ],
+    "title": "AskReq"
+   },
+   "AskResp": {
+    "properties": {
+     "text": {
+      "type": "string",
+      "title": "Text"
+     },
+     "route": {
+      "type": "string",
+      "title": "Route"
+     },
+     "citations": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Citations"
+     }
+    },
+    "type": "object",
+    "required": [
+     "text",
+     "route",
+     "citations"
+    ],
+    "title": "AskResp"
+   },
+   "BPReq": {
+    "properties": {
+     "systolic": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Systolic"
+     },
+     "diastolic": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Diastolic"
+     }
+    },
+    "type": "object",
+    "required": [
+     "systolic",
+     "diastolic"
+    ],
+    "title": "BPReq"
+   },
+   "ComponentOut": {
+    "properties": {
+     "text": {
+      "type": "string",
+      "title": "Text"
+     },
+     "food_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Food Id"
+     },
+     "match": {
+      "type": "string",
+      "title": "Match"
+     },
+     "grams": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Grams"
+     },
+     "note": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Note"
+     }
+    },
+    "type": "object",
+    "required": [
+     "text",
+     "match"
+    ],
+    "title": "ComponentOut"
+   },
+   "Condition": {
+    "type": "string",
+    "enum": [
+     "diabetes",
+     "hypertension",
+     "both",
+     "other"
+    ],
+    "title": "Condition"
+   },
+   "DailyIn": {
+    "properties": {
+     "day": {
+      "type": "string",
+      "format": "date",
+      "title": "Day"
+     },
+     "meals_logged": {
+      "type": "integer",
+      "minimum": 0.0,
+      "title": "Meals Logged"
+     },
+     "f1_mean": {
+      "anyOf": [
+       {
+        "type": "number",
+        "maximum": 1.0,
+        "minimum": 0.0
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "F1 Mean"
+     }
+    },
+    "type": "object",
+    "required": [
+     "day",
+     "meals_logged"
+    ],
+    "title": "DailyIn"
+   },
+   "DictationReq": {
+    "properties": {
+     "text": {
+      "type": "string",
+      "maxLength": 2000,
+      "title": "Text"
+     }
+    },
+    "type": "object",
+    "required": [
+     "text"
+    ],
+    "title": "DictationReq"
+   },
+   "DictationResp": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/ItemOut"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "unresolved": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Unresolved"
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "unresolved"
+    ],
+    "title": "DictationResp"
+   },
+   "FeedbackIn": {
+    "properties": {
+     "dish_id": {
+      "type": "string",
+      "title": "Dish Id"
+     },
+     "action": {
+      "type": "string",
+      "enum": [
+       "accepted",
+       "refused",
+       "ignored"
+      ],
+      "title": "Action"
+     }
+    },
+    "type": "object",
+    "required": [
+     "dish_id",
+     "action"
+    ],
+    "title": "FeedbackIn"
+   },
+   "FoodDetail": {
+    "properties": {
+     "food_id": {
+      "type": "string",
+      "title": "Food Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "category": {
+      "type": "string",
+      "title": "Category"
+     },
+     "per_100g": {
+      "$ref": "#/components/schemas/NutrientsModel"
+     },
+     "nutrient_gaps": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Nutrient Gaps"
+     },
+     "quality_flags": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Quality Flags"
+     },
+     "portions": {
+      "items": {
+       "$ref": "#/components/schemas/PortionOut"
+      },
+      "type": "array",
+      "title": "Portions"
+     },
+     "components": {
+      "items": {
+       "$ref": "#/components/schemas/ComponentOut"
+      },
+      "type": "array",
+      "title": "Components"
+     },
+     "used_in": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Used In"
+     },
+     "tags": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Tags",
+      "default": []
+     },
+     "merged_sources": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Merged Sources",
+      "default": []
+     }
+    },
+    "type": "object",
+    "required": [
+     "food_id",
+     "name",
+     "category",
+     "per_100g",
+     "nutrient_gaps",
+     "quality_flags",
+     "portions",
+     "components",
+     "used_in"
+    ],
+    "title": "FoodDetail"
+   },
+   "GlycemiaReq": {
+    "properties": {
+     "value": {
+      "type": "number",
+      "exclusiveMinimum": 0.0,
+      "title": "Value"
+     },
+     "unit": {
+      "type": "string",
+      "enum": [
+       "g/L",
+       "mg/dL",
+       "mmol/L"
+      ],
+      "title": "Unit"
+     }
+    },
+    "type": "object",
+    "required": [
+     "value",
+     "unit"
+    ],
+    "title": "GlycemiaReq"
+   },
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "type": "array",
+      "title": "Detail"
+     }
+    },
+    "type": "object",
+    "title": "HTTPValidationError"
+   },
+   "HistoryIn": {
+    "properties": {
+     "meals": {
+      "items": {
+       "$ref": "#/components/schemas/MealIn"
+      },
+      "type": "array",
+      "title": "Meals",
+      "default": []
+     },
+     "feedback": {
+      "items": {
+       "$ref": "#/components/schemas/FeedbackIn"
+      },
+      "type": "array",
+      "title": "Feedback",
+      "default": []
+     },
+     "hydration_days": {
+      "items": {
+       "type": "string",
+       "format": "date"
+      },
+      "type": "array",
+      "title": "Hydration Days",
+      "default": []
+     },
+     "activity": {
+      "anyOf": [
+       {
+        "$ref": "#/components/schemas/ActivityIn"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     },
+     "daily": {
+      "items": {
+       "$ref": "#/components/schemas/DailyIn"
+      },
+      "type": "array",
+      "title": "Daily",
+      "default": []
+     }
+    },
+    "type": "object",
+    "title": "HistoryIn"
+   },
+   "ItemIn": {
+    "properties": {
+     "food_id": {
+      "type": "string",
+      "title": "Food Id"
+     },
+     "grams": {
+      "type": "number",
+      "maximum": 3000.0,
+      "exclusiveMinimum": 0.0,
+      "title": "Grams"
+     },
+     "confidence": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Confidence",
+      "default": 1.0
+     },
+     "confirmed": {
+      "type": "boolean",
+      "title": "Confirmed",
+      "default": false
+     }
+    },
+    "type": "object",
+    "required": [
+     "food_id",
+     "grams"
+    ],
+    "title": "ItemIn"
+   },
+   "ItemOut": {
+    "properties": {
+     "food_id": {
+      "type": "string",
+      "title": "Food Id"
+     },
+     "grams": {
+      "type": "number",
+      "maximum": 3000.0,
+      "exclusiveMinimum": 0.0,
+      "title": "Grams"
+     },
+     "confidence": {
+      "type": "number",
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Confidence",
+      "default": 1.0
+     },
+     "confirmed": {
+      "type": "boolean",
+      "title": "Confirmed",
+      "default": false
+     },
+     "label": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Label"
+     }
+    },
+    "type": "object",
+    "required": [
+     "food_id",
+     "grams"
+    ],
+    "title": "ItemOut"
+   },
+   "MealIn": {
+    "properties": {
+     "day": {
+      "type": "string",
+      "format": "date",
+      "title": "Day"
+     },
+     "dish_id": {
+      "type": "string",
+      "title": "Dish Id"
+     }
+    },
+    "type": "object",
+    "required": [
+     "day",
+     "dish_id"
+    ],
+    "title": "MealIn"
+   },
+   "NutrientsModel": {
+    "properties": {
+     "kcal": {
+      "type": "number",
+      "title": "Kcal",
+      "default": 0
+     },
+     "carbs_g": {
+      "type": "number",
+      "title": "Carbs G",
+      "default": 0
+     },
+     "sugars_g": {
+      "type": "number",
+      "title": "Sugars G",
+      "default": 0
+     },
+     "fiber_g": {
+      "type": "number",
+      "title": "Fiber G",
+      "default": 0
+     },
+     "protein_g": {
+      "type": "number",
+      "title": "Protein G",
+      "default": 0
+     },
+     "fat_g": {
+      "type": "number",
+      "title": "Fat G",
+      "default": 0
+     },
+     "sat_fat_g": {
+      "type": "number",
+      "title": "Sat Fat G",
+      "default": 0
+     },
+     "sodium_mg": {
+      "type": "number",
+      "title": "Sodium Mg",
+      "default": 0
+     }
+    },
+    "type": "object",
+    "title": "NutrientsModel"
+   },
+   "PortionOut": {
+    "properties": {
+     "id": {
+      "type": "string",
+      "title": "Id"
+     },
+     "label": {
+      "type": "string",
+      "title": "Label"
+     },
+     "grams": {
+      "type": "number",
+      "title": "Grams"
+     },
+     "basis": {
+      "type": "string",
+      "title": "Basis"
+     }
+    },
+    "type": "object",
+    "required": [
+     "id",
+     "label",
+     "grams",
+     "basis"
+    ],
+    "title": "PortionOut"
+   },
+   "ProfileIn": {
+    "properties": {
+     "user_id": {
+      "type": "string",
+      "title": "User Id"
+     },
+     "age": {
+      "type": "integer",
+      "maximum": 110.0,
+      "minimum": 10.0,
+      "title": "Age"
+     },
+     "sex": {
+      "type": "string",
+      "enum": [
+       "female",
+       "male"
+      ],
+      "title": "Sex"
+     },
+     "weight_kg": {
+      "type": "number",
+      "exclusiveMaximum": 400.0,
+      "exclusiveMinimum": 20.0,
+      "title": "Weight Kg"
+     },
+     "height_cm": {
+      "type": "number",
+      "exclusiveMaximum": 250.0,
+      "exclusiveMinimum": 80.0,
+      "title": "Height Cm"
+     },
+     "condition": {
+      "$ref": "#/components/schemas/Condition"
+     },
+     "goal": {
+      "type": "string",
+      "enum": [
+       "maintain",
+       "lose"
+      ],
+      "title": "Goal",
+      "default": "maintain"
+     },
+     "exclusions": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Exclusions",
+      "default": []
+     },
+     "liked_dish_ids": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Liked Dish Ids",
+      "default": []
+     }
+    },
+    "type": "object",
+    "required": [
+     "user_id",
+     "age",
+     "sex",
+     "weight_kg",
+     "height_cm",
+     "condition"
+    ],
+    "title": "ProfileIn"
+   },
+   "ReasonOut": {
+    "properties": {
+     "code": {
+      "type": "string",
+      "title": "Code"
+     },
+     "light": {
+      "type": "string",
+      "title": "Light"
+     },
+     "value": {
+      "type": "number",
+      "title": "Value"
+     },
+     "threshold": {
+      "type": "number",
+      "title": "Threshold"
+     }
+    },
+    "type": "object",
+    "required": [
+     "code",
+     "light",
+     "value",
+     "threshold"
+    ],
+    "title": "ReasonOut"
+   },
+   "RecoItem": {
+    "properties": {
+     "dish_id": {
+      "type": "string",
+      "title": "Dish Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "score": {
+      "type": "number",
+      "title": "Score"
+     },
+     "light": {
+      "type": "string",
+      "title": "Light"
+     },
+     "reasons": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Reasons"
+     },
+     "reasons_text": {
+      "type": "string",
+      "title": "Reasons Text"
+     },
+     "is_discovery": {
+      "type": "boolean",
+      "title": "Is Discovery"
+     },
+     "small_step": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Small Step"
+     },
+     "personalization_used": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Personalization Used"
+     }
+    },
+    "type": "object",
+    "required": [
+     "dish_id",
+     "name",
+     "score",
+     "light",
+     "reasons",
+     "reasons_text",
+     "is_discovery",
+     "small_step",
+     "personalization_used"
+    ],
+    "title": "RecoItem"
+   },
+   "RecoReq": {
+    "properties": {
+     "profile": {
+      "$ref": "#/components/schemas/ProfileIn"
+     },
+     "day": {
+      "type": "string",
+      "format": "date",
+      "title": "Day"
+     },
+     "slot": {
+      "type": "string",
+      "enum": [
+       "breakfast",
+       "lunch",
+       "dinner",
+       "snack"
+      ],
+      "title": "Slot",
+      "default": "lunch"
+     },
+     "consumed": {
+      "$ref": "#/components/schemas/NutrientsModel",
+      "default": {
+       "kcal": 0.0,
+       "carbs_g": 0.0,
+       "sugars_g": 0.0,
+       "fiber_g": 0.0,
+       "protein_g": 0.0,
+       "fat_g": 0.0,
+       "sat_fat_g": 0.0,
+       "sodium_mg": 0.0
+      }
+     },
+     "history": {
+      "$ref": "#/components/schemas/HistoryIn",
+      "default": {
+       "meals": [],
+       "feedback": [],
+       "hydration_days": [],
+       "daily": []
+      }
+     },
+     "top_k": {
+      "type": "integer",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "title": "Top K",
+      "default": 5
+     },
+     "lang": {
+      "type": "string",
+      "enum": [
+       "fr",
+       "en"
+      ],
+      "title": "Lang",
+      "default": "fr"
+     }
+    },
+    "type": "object",
+    "required": [
+     "profile",
+     "day"
+    ],
+    "title": "RecoReq"
+   },
+   "RecoResp": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/RecoItem"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "progress": {
+      "type": "string",
+      "title": "Progress"
+     },
+     "budget_kcal": {
+      "type": "number",
+      "title": "Budget Kcal"
+     },
+     "remaining_kcal": {
+      "type": "number",
+      "title": "Remaining Kcal"
+     },
+     "hydration_active": {
+      "type": "boolean",
+      "title": "Hydration Active"
+     },
+     "note": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Note"
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "progress",
+     "budget_kcal",
+     "remaining_kcal",
+     "hydration_active",
+     "note"
+    ],
+    "title": "RecoResp"
+   },
+   "ScanReq": {
+    "properties": {
+     "image_base64": {
+      "type": "string",
+      "title": "Image Base64"
+     },
+     "condition": {
+      "$ref": "#/components/schemas/Condition"
+     },
+     "strategy": {
+      "type": "string",
+      "enum": [
+       "A",
+       "B",
+       "D"
+      ],
+      "title": "Strategy",
+      "default": "B"
+     }
+    },
+    "type": "object",
+    "required": [
+     "image_base64",
+     "condition"
+    ],
+    "title": "ScanReq"
+   },
+   "ScanResp": {
+    "properties": {
+     "ok": {
+      "type": "boolean",
+      "title": "Ok"
+     },
+     "is_food": {
+      "type": "boolean",
+      "title": "Is Food"
+     },
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/ItemOut"
+      },
+      "type": "array",
+      "title": "Items"
+     },
+     "to_confirm": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "To Confirm"
+     },
+     "unresolved": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Unresolved"
+     },
+     "nutrients": {
+      "$ref": "#/components/schemas/NutrientsModel"
+     },
+     "light": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Light"
+     },
+     "reason_codes": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Reason Codes"
+     },
+     "f1_status": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "F1 Status"
+     },
+     "unevaluated": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Unevaluated",
+      "default": []
+     },
+     "latency_ms": {
+      "type": "number",
+      "title": "Latency Ms"
+     },
+     "error": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Error"
+     },
+     "fallback": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Fallback"
+     }
+    },
+    "type": "object",
+    "required": [
+     "ok",
+     "is_food",
+     "items",
+     "to_confirm",
+     "unresolved",
+     "nutrients",
+     "light",
+     "reason_codes",
+     "latency_ms",
+     "error",
+     "fallback"
+    ],
+    "title": "ScanResp"
+   },
+   "ScoreReq": {
+    "properties": {
+     "items": {
+      "items": {
+       "$ref": "#/components/schemas/ItemIn"
+      },
+      "type": "array",
+      "minItems": 1,
+      "title": "Items"
+     },
+     "condition": {
+      "$ref": "#/components/schemas/Condition"
+     },
+     "lang": {
+      "type": "string",
+      "enum": [
+       "fr",
+       "en"
+      ],
+      "title": "Lang",
+      "default": "fr"
+     },
+     "confirm_threshold": {
+      "type": "number",
+      "title": "Confirm Threshold",
+      "default": 0.75
+     }
+    },
+    "type": "object",
+    "required": [
+     "items",
+     "condition"
+    ],
+    "title": "ScoreReq"
+   },
+   "ScoreResp": {
+    "properties": {
+     "nutrients": {
+      "$ref": "#/components/schemas/NutrientsModel"
+     },
+     "light": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Light"
+     },
+     "f1_status": {
+      "type": "string",
+      "enum": [
+       "complete",
+       "partial",
+       "not_evaluated"
+      ],
+      "title": "F1 Status",
+      "default": "complete"
+     },
+     "unevaluated": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Unevaluated",
+      "default": []
+     },
+     "reasons": {
+      "items": {
+       "$ref": "#/components/schemas/ReasonOut"
+      },
+      "type": "array",
+      "title": "Reasons"
+     },
+     "hidden_sodium": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "Hidden Sodium"
+     },
+     "to_confirm": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array",
+      "title": "To Confirm"
+     },
+     "small_step": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Small Step"
+     },
+     "adjustment": {
+      "anyOf": [
+       {
+        "$ref": "#/components/schemas/AdjustmentOut"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "type": "object",
+    "required": [
+     "nutrients",
+     "light",
+     "reasons",
+     "hidden_sodium",
+     "to_confirm",
+     "small_step",
+     "adjustment"
+    ],
+    "title": "ScoreResp"
+   },
+   "SearchHit": {
+    "properties": {
+     "food_id": {
+      "type": "string",
+      "title": "Food Id"
+     },
+     "name": {
+      "type": "string",
+      "title": "Name"
+     },
+     "score": {
+      "type": "number",
+      "title": "Score"
+     },
+     "category": {
+      "type": "string",
+      "title": "Category",
+      "default": ""
+     },
+     "default_portion_g": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Default Portion G"
+     },
+     "portions": {
+      "items": {
+       "$ref": "#/components/schemas/PortionOut"
+      },
+      "type": "array",
+      "title": "Portions",
+      "default": []
+     }
+    },
+    "type": "object",
+    "required": [
+     "food_id",
+     "name",
+     "score"
+    ],
+    "title": "SearchHit"
+   },
+   "SearchReq": {
+    "properties": {
+     "query": {
+      "type": "string",
+      "maxLength": 200,
+      "title": "Query"
+     },
+     "limit": {
+      "type": "integer",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "title": "Limit",
+      "default": 5
+     }
+    },
+    "type": "object",
+    "required": [
+     "query"
+    ],
+    "title": "SearchReq"
+   },
+   "ValidationError": {
+    "properties": {
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "type": "array",
+      "title": "Location"
+     },
+     "msg": {
+      "type": "string",
+      "title": "Message"
+     },
+     "type": {
+      "type": "string",
+      "title": "Error Type"
+     },
+     "input": {
+      "title": "Input"
+     },
+     "ctx": {
+      "type": "object",
+      "title": "Context"
+     }
+    },
+    "type": "object",
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError"
+   }
+  }
+ }
+}

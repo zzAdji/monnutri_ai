@@ -1,0 +1,336 @@
+{
+ "_warning": "DONNEES SYNTHETIQUES - valeurs inventees pour tester le code. A remplacer par la base d'aliments validee.",
+ "foods": [
+  {
+   "id": "F01",
+   "name": "riz",
+   "category": "starch",
+   "per_100g": {
+    "kcal": 130,
+    "carbs_g": 28,
+    "sugars_g": 0,
+    "fiber_g": 0.4,
+    "protein_g": 2.7,
+    "fat_g": 0.3,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 1
+   },
+   "synonyms": [
+    "riz blanc",
+    "rice"
+   ],
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F02",
+   "name": "pâtes",
+   "category": "starch",
+   "per_100g": {
+    "kcal": 150,
+    "carbs_g": 30,
+    "sugars_g": 1,
+    "fiber_g": 1.8,
+    "protein_g": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 5
+   },
+   "synonyms": [
+    "pates",
+    "spaghetti",
+    "pasta"
+   ],
+   "tags": [
+    "gluten"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F03",
+   "name": "plantain",
+   "category": "starch",
+   "per_100g": {
+    "kcal": 120,
+    "carbs_g": 31,
+    "sugars_g": 15,
+    "fiber_g": 2.3,
+    "protein_g": 1.3,
+    "fat_g": 0.4,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 4
+   },
+   "synonyms": [
+    "banane plantain"
+   ],
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F04",
+   "name": "haricots",
+   "category": "protein",
+   "per_100g": {
+    "kcal": 120,
+    "carbs_g": 20,
+    "sugars_g": 1,
+    "fiber_g": 7,
+    "protein_g": 8,
+    "fat_g": 0.5,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 10
+   },
+   "synonyms": [
+    "haricot",
+    "niebe",
+    "beans"
+   ],
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F05",
+   "name": "poisson",
+   "category": "protein",
+   "per_100g": {
+    "kcal": 140,
+    "carbs_g": 0,
+    "sugars_g": 0,
+    "fiber_g": 0,
+    "protein_g": 22,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "sodium_mg": 90
+   },
+   "synonyms": [
+    "poisson frais",
+    "fish"
+   ],
+   "tags": [
+    "fish"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F06",
+   "name": "poulet",
+   "category": "protein",
+   "per_100g": {
+    "kcal": 170,
+    "carbs_g": 0,
+    "sugars_g": 0,
+    "fiber_g": 0,
+    "protein_g": 25,
+    "fat_g": 8,
+    "sat_fat_g": 2.2,
+    "sodium_mg": 80
+   },
+   "synonyms": [
+    "chicken",
+    "volaille"
+   ],
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F07",
+   "name": "oeuf",
+   "category": "protein",
+   "per_100g": {
+    "kcal": 150,
+    "carbs_g": 1,
+    "sugars_g": 1,
+    "fiber_g": 0,
+    "protein_g": 12,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "sodium_mg": 140
+   },
+   "synonyms": [
+    "oeufs",
+    "egg"
+   ],
+   "tags": [
+    "egg"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F08",
+   "name": "tomate",
+   "category": "vegetable",
+   "per_100g": {
+    "kcal": 20,
+    "carbs_g": 4,
+    "sugars_g": 2.6,
+    "fiber_g": 1.2,
+    "protein_g": 0.9,
+    "fat_g": 0.2,
+    "sat_fat_g": 0,
+    "sodium_mg": 5
+   },
+   "synonyms": [
+    "tomates",
+    "tomato"
+   ],
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F09",
+   "name": "feuilles vertes",
+   "category": "vegetable",
+   "per_100g": {
+    "kcal": 25,
+    "carbs_g": 3,
+    "sugars_g": 0.5,
+    "fiber_g": 3,
+    "protein_g": 3,
+    "fat_g": 0.4,
+    "sat_fat_g": 0,
+    "sodium_mg": 30
+   },
+   "synonyms": [
+    "legumes verts",
+    "epinard",
+    "spinach"
+   ],
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F10",
+   "name": "huile",
+   "category": "fat",
+   "per_100g": {
+    "kcal": 880,
+    "carbs_g": 0,
+    "sugars_g": 0,
+    "fiber_g": 0,
+    "protein_g": 0,
+    "fat_g": 99,
+    "sat_fat_g": 14,
+    "sodium_mg": 0
+   },
+   "synonyms": [
+    "huile de cuisson",
+    "oil"
+   ],
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F11",
+   "name": "bouillon cube",
+   "category": "seasoning",
+   "per_100g": {
+    "kcal": 230,
+    "carbs_g": 10,
+    "sugars_g": 2,
+    "fiber_g": 0,
+    "protein_g": 8,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "sodium_mg": 18000
+   },
+   "synonyms": [
+    "cube",
+    "maggi",
+    "stock cube"
+   ],
+   "tags": [],
+   "hidden_sodium_sources": [
+    "bouillon_cube"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "F12",
+   "name": "pâte d'arachide",
+   "category": "protein",
+   "per_100g": {
+    "kcal": 590,
+    "carbs_g": 20,
+    "sugars_g": 6,
+    "fiber_g": 6,
+    "protein_g": 25,
+    "fat_g": 50,
+    "sat_fat_g": 10,
+    "sodium_mg": 10
+   },
+   "synonyms": [
+    "arachide",
+    "peanut"
+   ],
+   "tags": [
+    "peanut"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F13",
+   "name": "banane",
+   "category": "fruit",
+   "per_100g": {
+    "kcal": 90,
+    "carbs_g": 22,
+    "sugars_g": 12,
+    "fiber_g": 2.6,
+    "protein_g": 1.1,
+    "fat_g": 0.3,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 1
+   },
+   "synonyms": [
+    "bananes",
+    "banana"
+   ],
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  },
+  {
+   "id": "F14",
+   "name": "pain",
+   "category": "starch",
+   "per_100g": {
+    "kcal": 260,
+    "carbs_g": 50,
+    "sugars_g": 5,
+    "fiber_g": 2.7,
+    "protein_g": 9,
+    "fat_g": 3,
+    "sat_fat_g": 0.7,
+    "sodium_mg": 500
+   },
+   "synonyms": [
+    "baguette",
+    "bread"
+   ],
+   "tags": [
+    "gluten"
+   ],
+   "hidden_sodium_sources": [],
+   "synthetic": true
+  }
+ ]
+}

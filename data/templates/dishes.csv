@@ -1,0 +1,2 @@
+id,name_fr,name_en,synonyms,variant_of,reference_portion_g,recipe,kcal,carbs_g,sugars_g,fiber_g,protein_g,fat_g,sat_fat_g,sodium_mg,source_id,confidence,hidden_sodium_sources,tags,water_rich,prep_minutes,availability,validation_status,validated_by,validated_on,synthetic
+D001,Plat exemple,Example dish,,,200,F001:200,,,,,,,,,,,,,non,20,1,draft,,,oui

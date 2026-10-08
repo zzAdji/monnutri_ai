@@ -1,0 +1,3517 @@
+[
+ {
+  "code": 1,
+  "name": "Banane-malaxée",
+  "type": "m",
+  "ing": "Banana (Musa sapientum.), groundnut (Arachis hypogea), fish, garlic, green herbs, ginger, pepper, salt",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 84.0,
+   "water_g": 83.0,
+   "protein_g": 1.93,
+   "fat_g": 4.92,
+   "carbs_g": 7.16,
+   "fibre_g": 1.66,
+   "ash_g": 1.32,
+   "fe_mg": 0.78,
+   "zn_mg": 2.05,
+   "mg_mg": 21.0,
+   "ca_mg": 49.0,
+   "p_mg": 49.0,
+   "cu_mg": 0.047,
+   "mn_mg": 0.455,
+   "k_mg": 196.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 2,
+  "name": "Bean-stew",
+  "type": "s",
+  "ing": "Red bean (Phaseolus vulgaris), tomato, crayfish, onions, palm oil.",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 240.0,
+   "water_g": 71.9,
+   "protein_g": 0.2,
+   "fat_g": 26.6,
+   "carbs_g": 0.9,
+   "fibre_g": 0.2,
+   "ash_g": null,
+   "fe_mg": 0.1,
+   "zn_mg": 0.1,
+   "mg_mg": 2.0,
+   "ca_mg": 5.0,
+   "p_mg": 5.0,
+   "cu_mg": null,
+   "mn_mg": 0.0,
+   "k_mg": 31.0,
+   "na_mg": 5.0,
+   "se_ug": 0.2
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 3,
+  "name": "Bouillie-maïs",
+  "type": "m, sn",
+  "ing": "Maize flour (Zea mays), roasted groundnut, sugar, tamarind pulp extract, rice (Oriza sativa)",
+  "ref": "Ndjouenkeu et al. (1989), Kouebou et al. (2008),",
+  "types": [
+   "m",
+   "sn"
+  ],
+  "values": {
+   "kcal": 64.0,
+   "water_g": 84.5,
+   "protein_g": 0.95,
+   "fat_g": 0.44,
+   "carbs_g": 13.97,
+   "fibre_g": null,
+   "ash_g": 0.13,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 4,
+  "name": "Bouillie infantile 1",
+  "type": "m",
+  "ing": "Maize flour, sugar, milk, groundnut, egg yolk",
+  "ref": "Leroy (2000)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 51.0,
+   "water_g": 86.9,
+   "protein_g": 0.77,
+   "fat_g": 0.38,
+   "carbs_g": 11.86,
+   "fibre_g": null,
+   "ash_g": 0.12,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 5,
+  "name": "Bouillie infantile 2",
+  "type": "m",
+  "ing": "Maize paste, sugar, milk, groundnut, egg yolk",
+  "ref": "Leroy (2000)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 48.0,
+   "water_g": 87.5,
+   "protein_g": 0.7,
+   "fat_g": 0.3,
+   "carbs_g": 11.4,
+   "fibre_g": null,
+   "ash_g": 0.09,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 6,
+  "name": "Cassava-fufu",
+  "type": "c",
+  "ing": "Fermented cassava flour (Manihot esculenta)",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 158.0,
+   "water_g": 55.5,
+   "protein_g": 4.9,
+   "fat_g": 0.5,
+   "carbs_g": 32.7,
+   "fibre_g": 0.0,
+   "ash_g": null,
+   "fe_mg": 1.4,
+   "zn_mg": 0.0,
+   "mg_mg": 1.0,
+   "ca_mg": 1.0,
+   "p_mg": 0.0,
+   "cu_mg": null,
+   "mn_mg": 0.0,
+   "k_mg": 45.0,
+   "na_mg": 2.0,
+   "se_ug": 0.0
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 7,
+  "name": "Cassava-pudding",
+  "type": "m, sn",
+  "ing": "Raw cassava, palm oil, salt",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "m",
+   "sn"
+  ],
+  "values": {
+   "kcal": 115.0,
+   "water_g": 79.4,
+   "protein_g": 5.7,
+   "fat_g": 9.5,
+   "carbs_g": 4.3,
+   "fibre_g": 1.9,
+   "ash_g": null,
+   "fe_mg": 1.6,
+   "zn_mg": 0.8,
+   "mg_mg": 52.0,
+   "ca_mg": 77.0,
+   "p_mg": 90.0,
+   "cu_mg": null,
+   "mn_mg": 0.6,
+   "k_mg": 334.0,
+   "na_mg": 24.0,
+   "se_ug": 1.7
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 8,
+  "name": "Chicken-stew",
+  "type": "s",
+  "ing": "Chicken, tomato",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 269.0,
+   "water_g": 94.4,
+   "protein_g": 19.2,
+   "fat_g": 20.2,
+   "carbs_g": 2.1,
+   "fibre_g": 0.9,
+   "ash_g": null,
+   "fe_mg": 1.1,
+   "zn_mg": 2.1,
+   "mg_mg": 22.0,
+   "ca_mg": 16.0,
+   "p_mg": 140.0,
+   "cu_mg": null,
+   "mn_mg": 0.1,
+   "k_mg": 286.0,
+   "na_mg": 70.0,
+   "se_ug": 15.5
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 9,
+  "name": "Condrès",
+  "type": "m",
+  "ing": "Unripe banana (Musa spp.), palm oil, groundnut, salt, pepper, cow meat, smoked fish",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 89.0,
+   "water_g": 77.4,
+   "protein_g": 1.5,
+   "fat_g": 0.78,
+   "carbs_g": 18.34,
+   "fibre_g": 1.15,
+   "ash_g": 0.87,
+   "fe_mg": 0.52,
+   "zn_mg": 0.52,
+   "mg_mg": 23.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.06,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 10,
+  "name": "Corn chaff",
+  "type": "m",
+  "ing": "Maize grains, red bean, palm oil, salt",
+  "ref": "Ponka, Fokou, Fotso, et al. (2005)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 149.0,
+   "water_g": 67.9,
+   "protein_g": 3.76,
+   "fat_g": 5.65,
+   "carbs_g": 20.29,
+   "fibre_g": 1.02,
+   "ash_g": 1.38,
+   "fe_mg": 1.95,
+   "zn_mg": 1.2,
+   "mg_mg": 31.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.19,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 11,
+  "name": "Corn/groundnut-pudding",
+  "type": "sn",
+  "ing": "Maize flour, roasted groundnut, spices",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "sn"
+  ],
+  "values": {
+   "kcal": 180.0,
+   "water_g": 63.7,
+   "protein_g": 7.5,
+   "fat_g": 11.4,
+   "carbs_g": 16.5,
+   "fibre_g": 3.4,
+   "ash_g": null,
+   "fe_mg": 1.4,
+   "zn_mg": 1.1,
+   "mg_mg": 55.0,
+   "ca_mg": 23.0,
+   "p_mg": 131.0,
+   "cu_mg": null,
+   "mn_mg": 0.5,
+   "k_mg": 317.0,
+   "na_mg": 7.0,
+   "se_ug": 2.0
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 12,
+  "name": "Coucouma",
+  "type": "s",
+  "ing": "Groundnut (Arachis hypogea), palm oil, onion, tomato, smoked fish, Amaranthus leave, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 105.0,
+   "water_g": 79.5,
+   "protein_g": 6.06,
+   "fat_g": 7.61,
+   "carbs_g": 1.29,
+   "fibre_g": 3.65,
+   "ash_g": 1.9,
+   "fe_mg": 2.09,
+   "zn_mg": 0.83,
+   "mg_mg": 65.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.1,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 13,
+  "name": "Couscous/gombo",
+  "type": "m",
+  "ing": "Maize, tomato, okra, green herbs, garlic, pepper, cow meat, spices",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 108.0,
+   "water_g": 75.3,
+   "protein_g": 2.92,
+   "fat_g": 4.02,
+   "carbs_g": 13.55,
+   "fibre_g": 3.11,
+   "ash_g": 0.68,
+   "fe_mg": 0.54,
+   "zn_mg": 0.21,
+   "mg_mg": 14.0,
+   "ca_mg": 93.0,
+   "p_mg": 69.0,
+   "cu_mg": 0.02,
+   "mn_mg": 0.091,
+   "k_mg": 61.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 14,
+  "name": "Dried fish-groundnut soup",
+  "type": "s",
+  "ing": "Fish, groundnut, salt, onion, spices, pepper",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 108.0,
+   "water_g": 88.3,
+   "protein_g": 6.7,
+   "fat_g": 8.7,
+   "carbs_g": 1.7,
+   "fibre_g": 0.9,
+   "ash_g": null,
+   "fe_mg": 0.4,
+   "zn_mg": 0.3,
+   "mg_mg": 23.0,
+   "ca_mg": 17.0,
+   "p_mg": 98.0,
+   "cu_mg": null,
+   "mn_mg": 0.2,
+   "k_mg": 185.0,
+   "na_mg": 37.0,
+   "se_ug": 0.7
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 15,
+  "name": "Ebobolo",
+  "type": "c",
+  "ing": "Cassava tuber",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 167.0,
+   "water_g": 57.9,
+   "protein_g": 0.63,
+   "fat_g": 0.21,
+   "carbs_g": 40.32,
+   "fibre_g": 0.6,
+   "ash_g": 0.34,
+   "fe_mg": 0.75,
+   "zn_mg": 1.04,
+   "mg_mg": 20.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.05,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 16,
+  "name": "Egusi seed pudding",
+  "type": "sn",
+  "ing": "Melon seed (egusi), dried fish, spices",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "sn"
+  ],
+  "values": {
+   "kcal": 25.0,
+   "water_g": 93.0,
+   "protein_g": 3.3,
+   "fat_g": 0.1,
+   "carbs_g": 3.1,
+   "fibre_g": 0.3,
+   "ash_g": null,
+   "fe_mg": 0.4,
+   "zn_mg": 0.2,
+   "mg_mg": 11.0,
+   "ca_mg": 12.0,
+   "p_mg": 48.0,
+   "cu_mg": null,
+   "mn_mg": 0.1,
+   "k_mg": 212.0,
+   "na_mg": 20.0,
+   "se_ug": 4.8
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 17,
+  "name": "Eru",
+  "type": "s",
+  "ing": "Gnetum africanum leave, cow skin, cow meat, dried fish, crayfish, palm oil",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 209.0,
+   "water_g": 73.7,
+   "protein_g": 2.2,
+   "fat_g": 22.4,
+   "carbs_g": 1.1,
+   "fibre_g": 0.4,
+   "ash_g": null,
+   "fe_mg": 0.6,
+   "zn_mg": 0.3,
+   "mg_mg": 21.0,
+   "ca_mg": 67.0,
+   "p_mg": 35.0,
+   "cu_mg": null,
+   "mn_mg": 0.3,
+   "k_mg": 222.0,
+   "na_mg": 34.0,
+   "se_ug": 1.3
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 18,
+  "name": "Eru/fufu",
+  "type": "m",
+  "ing": "Fermented cassava paste, Gnetum africanum leave",
+  "ref": "Sharma et al. (2007), Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 46.0,
+   "water_g": 88.9,
+   "protein_g": 2.01,
+   "fat_g": 1.81,
+   "carbs_g": 4.32,
+   "fibre_g": 2.26,
+   "ash_g": 0.9,
+   "fe_mg": 1.2,
+   "zn_mg": 0.13,
+   "mg_mg": 15.0,
+   "ca_mg": 35.0,
+   "p_mg": 15.0,
+   "cu_mg": 0.035,
+   "mn_mg": 0.643,
+   "k_mg": 114.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 19,
+  "name": "Etondo-non-Salé",
+  "type": "s",
+  "ing": "Groundnut, palm nut pulp, onion, tomato, smoked fish, garden eggplant leave",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 160.0,
+   "water_g": 73.3,
+   "protein_g": 7.56,
+   "fat_g": 13.1,
+   "carbs_g": 0.94,
+   "fibre_g": 4.3,
+   "ash_g": 0.9,
+   "fe_mg": 2.87,
+   "zn_mg": 0.74,
+   "mg_mg": 64.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.23,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 20,
+  "name": "Etondo-Salé",
+  "type": "s",
+  "ing": "Groundnut, palm oil, onion, tomato, smoked fish, garden eggplant leave, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 185.0,
+   "water_g": 68.7,
+   "protein_g": 7.94,
+   "fat_g": 15.53,
+   "carbs_g": 1.14,
+   "fibre_g": 4.55,
+   "ash_g": 2.34,
+   "fe_mg": 2.49,
+   "zn_mg": 0.76,
+   "mg_mg": 60.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.18,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 21,
+  "name": "Fian-Ngon",
+  "type": "s",
+  "ing": "Egusi seed, palm oil, onion, tomato, smoked fish, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 107.0,
+   "water_g": 81.1,
+   "protein_g": 5.99,
+   "fat_g": 8.23,
+   "carbs_g": 1.33,
+   "fibre_g": 1.81,
+   "ash_g": 1.5,
+   "fe_mg": 3.55,
+   "zn_mg": 1.25,
+   "mg_mg": 68.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.21,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 22,
+  "name": "Fian-Ongoualik",
+  "type": "s",
+  "ing": "Egusi seed (small), palm oil, onion, tomato, smoked fish, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 111.0,
+   "water_g": 80.4,
+   "protein_g": 6.65,
+   "fat_g": 8.4,
+   "carbs_g": 1.38,
+   "fibre_g": 1.73,
+   "ash_g": 1.36,
+   "fe_mg": 3.98,
+   "zn_mg": 1.43,
+   "mg_mg": 74.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.19,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 23,
+  "name": "Fian-Owondo",
+  "type": "s",
+  "ing": "Groundnut, palm oil, onion, tomato, smoked fish, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 95.0,
+   "water_g": 82.7,
+   "protein_g": 5.58,
+   "fat_g": 6.35,
+   "carbs_g": 3.16,
+   "fibre_g": 1.56,
+   "ash_g": 0.65,
+   "fe_mg": 1.01,
+   "zn_mg": 0.67,
+   "mg_mg": 37.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.08,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 24,
+  "name": "Fian-tomate",
+  "type": "s",
+  "ing": "Tomato, palm oil, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 176.0,
+   "water_g": 69.9,
+   "protein_g": 2.84,
+   "fat_g": 15.28,
+   "carbs_g": 5.93,
+   "fibre_g": 1.64,
+   "ash_g": 4.44,
+   "fe_mg": 1.92,
+   "zn_mg": 1.1,
+   "mg_mg": 22.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.06,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 25,
+  "name": "Fish-stew",
+  "type": "s",
+  "ing": "Raw fish, tomato",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 188.0,
+   "water_g": 75.1,
+   "protein_g": 2.1,
+   "fat_g": 19.4,
+   "carbs_g": 2.8,
+   "fibre_g": 1.2,
+   "ash_g": null,
+   "fe_mg": 0.4,
+   "zn_mg": 0.3,
+   "mg_mg": 17.0,
+   "ca_mg": 14.0,
+   "p_mg": 36.0,
+   "cu_mg": null,
+   "mn_mg": 0.2,
+   "k_mg": 113.0,
+   "na_mg": 5.0,
+   "se_ug": 0.6
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 26,
+  "name": "Fufu-corn",
+  "type": "c",
+  "ing": "Maize flour",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 187.0,
+   "water_g": 53.5,
+   "protein_g": 3.6,
+   "fat_g": 1.5,
+   "carbs_g": 39.4,
+   "fibre_g": 1.7,
+   "ash_g": null,
+   "fe_mg": 0.6,
+   "zn_mg": 0.2,
+   "mg_mg": 25.0,
+   "ca_mg": 4.0,
+   "p_mg": 52.0,
+   "cu_mg": null,
+   "mn_mg": 0.0,
+   "k_mg": 63.0,
+   "na_mg": 2.0,
+   "se_ug": 1.7
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 27,
+  "name": "Gniri/Follere",
+  "type": "m",
+  "ing": "Cereal flour, Hibiscus sabdariffa leaves, groundnut, cowpea, dried cow meat, fish, onion, potash (kilbu) cotton oil, groundnut oil",
+  "ref": "Teugwa et al. (1992), Teugwa et al. (1996), Yadang et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 145.0,
+   "water_g": 65.8,
+   "protein_g": 4.41,
+   "fat_g": 1.92,
+   "carbs_g": 27.63,
+   "fibre_g": null,
+   "ash_g": 1.03,
+   "fe_mg": 5.2,
+   "zn_mg": 1.23,
+   "mg_mg": null,
+   "ca_mg": 29.0,
+   "p_mg": 92.0,
+   "cu_mg": null,
+   "mn_mg": 1.334,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 28,
+  "name": "Gniri/Lalo",
+  "type": "m",
+  "ing": "Cereal flour, Corchorus olitorius leave, dried groundnut, cowpea, dried cow meat, fish, onion, potash (kilbu) cotton oil, groundnut oil",
+  "ref": "Teugwa et al. (1992), Teugwa et al. (1996), Yadang et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 141.0,
+   "water_g": 65.6,
+   "protein_g": 4.3,
+   "fat_g": 1.55,
+   "carbs_g": 27.35,
+   "fibre_g": null,
+   "ash_g": 1.14,
+   "fe_mg": 5.74,
+   "zn_mg": 1.75,
+   "mg_mg": null,
+   "ca_mg": 27.0,
+   "p_mg": 93.0,
+   "cu_mg": null,
+   "mn_mg": 1.17,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 29,
+  "name": "Gniri/Tasba",
+  "type": "m",
+  "ing": "Cereal flour, Cassia tora leave, dried groundnut, cowpea, dried cow meat, fish, onion, potash (kilbu) cotton oil or groundnut oil",
+  "ref": "Teugwa et al. (1992), Teugwa et al. (1996), Yadang et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 137.0,
+   "water_g": 66.3,
+   "protein_g": 3.91,
+   "fat_g": 1.38,
+   "carbs_g": 27.2,
+   "fibre_g": null,
+   "ash_g": 1.15,
+   "fe_mg": 4.92,
+   "zn_mg": 1.55,
+   "mg_mg": null,
+   "ca_mg": 32.0,
+   "p_mg": 89.0,
+   "cu_mg": null,
+   "mn_mg": 1.281,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 30,
+  "name": "Green vegetable sauce",
+  "type": "s",
+  "ing": "Green vegetable, cow meat, tomato, onion, spices, melon seed",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 197.0,
+   "water_g": 72.7,
+   "protein_g": 2.6,
+   "fat_g": 20.3,
+   "carbs_g": 3.0,
+   "fibre_g": 0.9,
+   "ash_g": null,
+   "fe_mg": 1.3,
+   "zn_mg": 0.7,
+   "mg_mg": 48.0,
+   "ca_mg": null,
+   "p_mg": 61.0,
+   "cu_mg": null,
+   "mn_mg": 0.4,
+   "k_mg": 341.0,
+   "na_mg": 31.0,
+   "se_ug": 0.6
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 31,
+  "name": "Groundnut-pudding",
+  "type": "sn",
+  "ing": "Roasted groundnut, spices",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "sn"
+  ],
+  "values": {
+   "kcal": 403.0,
+   "water_g": 33.5,
+   "protein_g": 18.3,
+   "fat_g": 35.0,
+   "carbs_g": 11.5,
+   "fibre_g": 6.1,
+   "ash_g": null,
+   "fe_mg": 3.3,
+   "zn_mg": 2.3,
+   "mg_mg": 120.0,
+   "ca_mg": 66.0,
+   "p_mg": 267.0,
+   "cu_mg": null,
+   "mn_mg": 1.4,
+   "k_mg": 502.0,
+   "na_mg": 14.0,
+   "se_ug": 5.1
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 32,
+  "name": "Groundnut-soup",
+  "type": "s",
+  "ing": "Roasted groundnut, tomato, onion, spices (fish, meat)",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 250.0,
+   "water_g": 61.8,
+   "protein_g": 8.1,
+   "fat_g": 23.7,
+   "carbs_g": 3.9,
+   "fibre_g": 1.9,
+   "ash_g": null,
+   "fe_mg": 1.0,
+   "zn_mg": 0.7,
+   "mg_mg": 40.0,
+   "ca_mg": 25.0,
+   "p_mg": 120.0,
+   "cu_mg": null,
+   "mn_mg": 0.4,
+   "k_mg": 236.0,
+   "na_mg": 27.0,
+   "se_ug": 1.5
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 33,
+  "name": "Huckleberry-pumpkin leaves soup",
+  "type": "s",
+  "ing": "Leafy vegetable (huckleberry and pumpkin leaves), tomato, onion, spices, groundnut, fish, cow meat",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 199.0,
+   "water_g": 79.2,
+   "protein_g": 5.3,
+   "fat_g": 19.2,
+   "carbs_g": 2.9,
+   "fibre_g": 0.9,
+   "ash_g": null,
+   "fe_mg": 1.6,
+   "zn_mg": 1.1,
+   "mg_mg": 56.0,
+   "ca_mg": 96.0,
+   "p_mg": 85.0,
+   "cu_mg": null,
+   "mn_mg": 0.5,
+   "k_mg": 399.0,
+   "na_mg": 42.0,
+   "se_ug": 3.4
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 34,
+  "name": "Huckleberry-sauce",
+  "type": "s",
+  "ing": "Huckleberry leave, tomato, onion, spices, groundnut, fish",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 134.0,
+   "water_g": 83.0,
+   "protein_g": 0.9,
+   "fat_g": 14.5,
+   "carbs_g": 1.1,
+   "fibre_g": 0.3,
+   "ash_g": null,
+   "fe_mg": 0.6,
+   "zn_mg": 0.2,
+   "mg_mg": 18.0,
+   "ca_mg": 51.0,
+   "p_mg": 18.0,
+   "cu_mg": null,
+   "mn_mg": 0.2,
+   "k_mg": 171.0,
+   "na_mg": 18.0,
+   "se_ug": 0.3
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 35,
+  "name": "Igname-malaxé",
+  "type": "m",
+  "ing": "Yam tuber (Discorea spp.), tomato, paper, garlic, green herbs, dried fish",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 110.0,
+   "water_g": 73.7,
+   "protein_g": 3.37,
+   "fat_g": 3.93,
+   "carbs_g": 13.59,
+   "fibre_g": 3.53,
+   "ash_g": 1.92,
+   "fe_mg": 0.73,
+   "zn_mg": 0.31,
+   "mg_mg": 20.0,
+   "ca_mg": 150.0,
+   "p_mg": 123.0,
+   "cu_mg": 0.062,
+   "mn_mg": 0.175,
+   "k_mg": 300.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 36,
+  "name": "Ikouan",
+  "type": "c",
+  "ing": "Plantain (Musa spp.)",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 90.0,
+   "water_g": 76.6,
+   "protein_g": 0.81,
+   "fat_g": 0.14,
+   "carbs_g": 20.64,
+   "fibre_g": 1.39,
+   "ash_g": 0.41,
+   "fe_mg": 0.51,
+   "zn_mg": 0.52,
+   "mg_mg": 22.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.05,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 37,
+  "name": "Keleng-keleng",
+  "type": "s",
+  "ing": "Green leafy vegetable, groundnut, dried cow meat, fish",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 152.0,
+   "water_g": 78.7,
+   "protein_g": 5.7,
+   "fat_g": 13.9,
+   "carbs_g": 3.2,
+   "fibre_g": 1.4,
+   "ash_g": null,
+   "fe_mg": 1.1,
+   "zn_mg": 0.6,
+   "mg_mg": 40.0,
+   "ca_mg": 60.0,
+   "p_mg": 88.0,
+   "cu_mg": null,
+   "mn_mg": 0.5,
+   "k_mg": 298.0,
+   "na_mg": 33.0,
+   "se_ug": 1.2
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 38,
+  "name": "Koki-beans",
+  "type": "m, sn",
+  "ing": "Cowpea, palm oil, salt, onion",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "m",
+   "sn"
+  ],
+  "values": {
+   "kcal": 169.0,
+   "water_g": 73.1,
+   "protein_g": 3.2,
+   "fat_g": 14.0,
+   "carbs_g": 8.6,
+   "fibre_g": 2.1,
+   "ash_g": null,
+   "fe_mg": 1.6,
+   "zn_mg": 0.4,
+   "mg_mg": 34.0,
+   "ca_mg": 44.0,
+   "p_mg": 64.0,
+   "cu_mg": null,
+   "mn_mg": 0.6,
+   "k_mg": 287.0,
+   "na_mg": 14.0,
+   "se_ug": 0.9
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 39,
+  "name": "Koki-corn",
+  "type": "m",
+  "ing": "Fresh maize, palm oil, salt, onions, green leafy vegetable",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 75.0,
+   "water_g": 78.8,
+   "protein_g": 2.4,
+   "fat_g": 0.9,
+   "carbs_g": 17.4,
+   "fibre_g": 2.1,
+   "ash_g": null,
+   "fe_mg": 0.5,
+   "zn_mg": 0.5,
+   "mg_mg": 24.0,
+   "ca_mg": 4.0,
+   "p_mg": 65.0,
+   "cu_mg": null,
+   "mn_mg": 0.1,
+   "k_mg": 218.0,
+   "na_mg": 5.0,
+   "se_ug": 0.6
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 40,
+  "name": "Koki/plantain",
+  "type": "m",
+  "ing": "Cowpea, red palm oil, pepper, salt, banana",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 107.0,
+   "water_g": 75.6,
+   "protein_g": 2.48,
+   "fat_g": 4.11,
+   "carbs_g": 13.13,
+   "fibre_g": 3.58,
+   "ash_g": 1.08,
+   "fe_mg": 1.6,
+   "zn_mg": 0.32,
+   "mg_mg": 29.0,
+   "ca_mg": 10.0,
+   "p_mg": 49.0,
+   "cu_mg": 0.069,
+   "mn_mg": 0.381,
+   "k_mg": 259.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 41,
+  "name": "Kon",
+  "type": "s",
+  "ing": "Red bean, palm oil, tomato, salt, pepper",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 161.0,
+   "water_g": 64.7,
+   "protein_g": 7.38,
+   "fat_g": 7.05,
+   "carbs_g": 15.15,
+   "fibre_g": 3.52,
+   "ash_g": 2.2,
+   "fe_mg": 2.24,
+   "zn_mg": 1.52,
+   "mg_mg": 38.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.12,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 42,
+  "name": "Kpem",
+  "type": "s",
+  "ing": "Cassava leave, palm nut pulp, groundnut, pumpkin seed",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 153.0,
+   "water_g": 84.9,
+   "protein_g": 3.0,
+   "fat_g": 15.5,
+   "carbs_g": 2.3,
+   "fibre_g": 0.9,
+   "ash_g": null,
+   "fe_mg": 1.0,
+   "zn_mg": 0.4,
+   "mg_mg": 33.0,
+   "ca_mg": 69.0,
+   "p_mg": 51.0,
+   "cu_mg": null,
+   "mn_mg": 0.4,
+   "k_mg": 269.0,
+   "na_mg": 26.0,
+   "se_ug": 0.8
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 43,
+  "name": "Kwem/manioc",
+  "type": "m",
+  "ing": "Cassava leave, fresh palm nut, cassava tuber, salt",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 118.0,
+   "water_g": 74.9,
+   "protein_g": 2.32,
+   "fat_g": 4.88,
+   "carbs_g": 15.55,
+   "fibre_g": 1.42,
+   "ash_g": 0.8,
+   "fe_mg": 0.91,
+   "zn_mg": 0.37,
+   "mg_mg": 22.0,
+   "ca_mg": 40.0,
+   "p_mg": 42.0,
+   "cu_mg": 0.047,
+   "mn_mg": 0.26,
+   "k_mg": 193.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 44,
+  "name": "Kwemp-non-salé",
+  "type": "s",
+  "ing": "Palm nut pulp, onion, tomato, smoked fish, cassava leave",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 97.0,
+   "water_g": 82.8,
+   "protein_g": 2.99,
+   "fat_g": 7.04,
+   "carbs_g": 4.15,
+   "fibre_g": 2.67,
+   "ash_g": 0.35,
+   "fe_mg": 2.86,
+   "zn_mg": 0.68,
+   "mg_mg": 36.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.14,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 45,
+  "name": "Kwemp-salé",
+  "type": "s",
+  "ing": "Cassava leave, groundnut, palm oil, onion, tomato, smoked fish, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 118.0,
+   "water_g": 77.5,
+   "protein_g": 6.53,
+   "fat_g": 8.09,
+   "carbs_g": 3.13,
+   "fibre_g": 3.22,
+   "ash_g": 1.56,
+   "fe_mg": 2.34,
+   "zn_mg": 0.91,
+   "mg_mg": 50.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.11,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 46,
+  "name": "Legumes sauté/ manioc",
+  "type": "m",
+  "ing": "Dried fish, green herbs, garlic, onion, pepper, cassava tuber, tomato, vegetable (Amaranthus sp.)",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 87.0,
+   "water_g": 79.3,
+   "protein_g": 2.71,
+   "fat_g": 3.38,
+   "carbs_g": 9.83,
+   "fibre_g": 3.09,
+   "ash_g": 1.56,
+   "fe_mg": 1.22,
+   "zn_mg": 0.25,
+   "mg_mg": 29.0,
+   "ca_mg": 182.0,
+   "p_mg": 52.0,
+   "cu_mg": 0.069,
+   "mn_mg": 0.204,
+   "k_mg": 164.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 47,
+  "name": "Lombo",
+  "type": "s",
+  "ing": "Cocoyam (Colocassia sp.) leave, groundnut, palm oil, onion, tomato, smoked fish, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 94.0,
+   "water_g": 81.6,
+   "protein_g": 5.31,
+   "fat_g": 6.44,
+   "carbs_g": 2.45,
+   "fibre_g": 2.36,
+   "ash_g": 1.8,
+   "fe_mg": 1.71,
+   "zn_mg": 0.66,
+   "mg_mg": 35.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.12,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 48,
+  "name": "Macabo rape/arachide",
+  "type": "m",
+  "ing": "Cocoyam tuber, groundnut, okra fruit (Hibiscus esculenta), green herbs, garlic, pepper, fresh fish, spices",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 138.0,
+   "water_g": 70.1,
+   "protein_g": 4.78,
+   "fat_g": 6.69,
+   "carbs_g": 12.45,
+   "fibre_g": 4.34,
+   "ash_g": 1.63,
+   "fe_mg": 1.52,
+   "zn_mg": 2.06,
+   "mg_mg": 26.0,
+   "ca_mg": 31.0,
+   "p_mg": 74.0,
+   "cu_mg": 0.087,
+   "mn_mg": 0.286,
+   "k_mg": 324.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 49,
+  "name": "Macabo/Ndolè",
+  "type": "m",
+  "ing": "Macabo tuber (Xanthosoma spp.), leafy vegetable (Vernonia sp.), groundnut, garlic, cow meat, pepper, spices",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 102.0,
+   "water_g": 78.0,
+   "protein_g": 2.74,
+   "fat_g": 4.49,
+   "carbs_g": 12.04,
+   "fibre_g": 1.47,
+   "ash_g": 1.25,
+   "fe_mg": 0.63,
+   "zn_mg": 0.27,
+   "mg_mg": 25.0,
+   "ca_mg": 63.0,
+   "p_mg": 69.0,
+   "cu_mg": 0.054,
+   "mn_mg": 0.101,
+   "k_mg": 255.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 50,
+  "name": "Malaxé/pommes",
+  "type": "m",
+  "ing": "Irish potato (Solanum tuberosum), tomato, green herbs, garlic, carrot, pepper, salt, red palm oil, spices",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 121.0,
+   "water_g": 77.5,
+   "protein_g": 1.76,
+   "fat_g": 8.02,
+   "carbs_g": 8.9,
+   "fibre_g": 3.0,
+   "ash_g": 1.16,
+   "fe_mg": 0.88,
+   "zn_mg": 0.29,
+   "mg_mg": 20.0,
+   "ca_mg": 20.0,
+   "p_mg": 66.0,
+   "cu_mg": 0.061,
+   "mn_mg": 0.171,
+   "k_mg": 251.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 51,
+  "name": "Mbedi 1",
+  "type": "m",
+  "ing": "Cassava leave, cassava tuber, groundnut, palm oil, fresh pepper, crayfish, salt",
+  "ref": "Ajuh (1985)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 178.0,
+   "water_g": 63.8,
+   "protein_g": 2.47,
+   "fat_g": 8.03,
+   "carbs_g": 24.01,
+   "fibre_g": null,
+   "ash_g": 1.71,
+   "fe_mg": 1.84,
+   "zn_mg": 1.42,
+   "mg_mg": null,
+   "ca_mg": 16.0,
+   "p_mg": 43.0,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 52,
+  "name": "Mbedi2",
+  "type": "m",
+  "ing": "Cassava leave, cassava tuber, groundnut (double dose), palm oil, pepper, crayfish (double dose), salt",
+  "ref": "Ajuh (1985)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 159.0,
+   "water_g": 67.2,
+   "protein_g": 2.92,
+   "fat_g": 6.67,
+   "carbs_g": 21.87,
+   "fibre_g": null,
+   "ash_g": 1.31,
+   "fe_mg": 1.9,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": 14.0,
+   "p_mg": 63.0,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 53,
+  "name": "Mbou",
+  "type": "c",
+  "ing": "Cassava tuber",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 167.0,
+   "water_g": 57.8,
+   "protein_g": 0.8,
+   "fat_g": 0.22,
+   "carbs_g": 40.14,
+   "fibre_g": 0.79,
+   "ash_g": 0.28,
+   "fe_mg": 0.6,
+   "zn_mg": 1.05,
+   "mg_mg": 38.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.08,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 54,
+  "name": "Meat-Stew",
+  "type": "s",
+  "ing": "Cow meat, tomato",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 186.0,
+   "water_g": 76.8,
+   "protein_g": 1.1,
+   "fat_g": 20.0,
+   "carbs_g": 1.7,
+   "fibre_g": 0.7,
+   "ash_g": null,
+   "fe_mg": 0.2,
+   "zn_mg": 0.2,
+   "mg_mg": 8.0,
+   "ca_mg": 7.0,
+   "p_mg": 18.0,
+   "cu_mg": null,
+   "mn_mg": 0.1,
+   "k_mg": 70.0,
+   "na_mg": 4.0,
+   "se_ug": 0.3
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 55,
+  "name": "Mebanga",
+  "type": "c",
+  "ing": "Cocoyam tuber",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 129.0,
+   "water_g": 66.2,
+   "protein_g": 1.68,
+   "fat_g": 0.09,
+   "carbs_g": 29.95,
+   "fibre_g": 0.94,
+   "ash_g": 1.18,
+   "fe_mg": 0.59,
+   "zn_mg": 1.01,
+   "mg_mg": 21.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.1,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 56,
+  "name": "Mebouna",
+  "type": "c",
+  "ing": "Sweet potatoe (Ipomea batatas)",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 129.0,
+   "water_g": 66.7,
+   "protein_g": 1.28,
+   "fat_g": 0.42,
+   "carbs_g": 29.58,
+   "fibre_g": 1.04,
+   "ash_g": 0.94,
+   "fe_mg": 0.67,
+   "zn_mg": 0.78,
+   "mg_mg": 23.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.09,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 57,
+  "name": "Medjana-Mebanga",
+  "type": "m",
+  "ing": "Cocoyam tuber, palm oil, salt, pepper",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 147.0,
+   "water_g": 66.2,
+   "protein_g": 1.82,
+   "fat_g": 4.3,
+   "carbs_g": 24.78,
+   "fibre_g": 0.79,
+   "ash_g": 2.14,
+   "fe_mg": 0.59,
+   "zn_mg": 0.83,
+   "mg_mg": 20.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.06,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 58,
+  "name": "Midjem",
+  "type": "s",
+  "ing": "Pumpkin leave (Cucurbita pepo), groundnut, palm oil, onion, tomato, smoked fish, palm nut pulp",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 118.0,
+   "water_g": 80.5,
+   "protein_g": 4.3,
+   "fat_g": 9.9,
+   "carbs_g": 1.68,
+   "fibre_g": 2.55,
+   "ash_g": 1.09,
+   "fe_mg": 5.57,
+   "zn_mg": 1.54,
+   "mg_mg": 48.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.15,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 59,
+  "name": "Na’ kan se’",
+  "type": "s",
+  "ing": "Palm oil, potash (aqueous extracts of ash), spices, smoked fish, salt, maggi cube, okra fruits",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 89.0,
+   "water_g": 86.7,
+   "protein_g": 0.76,
+   "fat_g": 8.41,
+   "carbs_g": 2.23,
+   "fibre_g": 0.85,
+   "ash_g": 1.05,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 60,
+  "name": "Na’ mpfeu’",
+  "type": "s",
+  "ing": "Triumfetta pentandra bark extracts, ground spices, salt, maggi cube",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 12.0,
+   "water_g": 95.9,
+   "protein_g": 0.23,
+   "fat_g": 0.05,
+   "carbs_g": 2.2,
+   "fibre_g": 0.88,
+   "ash_g": 0.73,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 61,
+  "name": "Na’nou’ne",
+  "type": "s",
+  "ing": "Palm oil, potash, spices, smoked fish, salt, maggi cube",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 166.0,
+   "water_g": 76.7,
+   "protein_g": 0.55,
+   "fat_g": 16.41,
+   "carbs_g": 3.36,
+   "fibre_g": 1.51,
+   "ash_g": 1.51,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 62,
+  "name": "Na’sessouk",
+  "type": "s",
+  "ing": "Smoked fish, spices, salt, maggi cube",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 82.0,
+   "water_g": 75.9,
+   "protein_g": 1.86,
+   "fat_g": 1.14,
+   "carbs_g": 14.22,
+   "fibre_g": 3.84,
+   "ash_g": 3.01,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 63,
+  "name": "Naching",
+  "type": "m",
+  "ing": "Millet flour (Eleusine coracana), cowpea, salt, dalan (potash), okra, sorrel (Rumex acetosa)",
+  "ref": "Ajuh (1985)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 97.0,
+   "water_g": 76.7,
+   "protein_g": 2.55,
+   "fat_g": 1.08,
+   "carbs_g": 19.22,
+   "fibre_g": null,
+   "ash_g": 0.43,
+   "fe_mg": 1.64,
+   "zn_mg": 0.67,
+   "mg_mg": null,
+   "ca_mg": 4.0,
+   "p_mg": 53.0,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 64,
+  "name": "Nang tare1",
+  "type": "m",
+  "ing": "Cocoyam tuber, bitter leave (Vernonia sp.), palm oil, dry pepper (Capsium annum), salt",
+  "ref": "Ajuh (1985)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 151.0,
+   "water_g": 67.1,
+   "protein_g": 0.11,
+   "fat_g": 6.98,
+   "carbs_g": 21.92,
+   "fibre_g": null,
+   "ash_g": 2.56,
+   "fe_mg": 1.15,
+   "zn_mg": 0.98,
+   "mg_mg": null,
+   "ca_mg": 22.0,
+   "p_mg": 48.0,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 65,
+  "name": "Nang tare2",
+  "type": "m",
+  "ing": "Cocoyam tuber, bitter leave (double dose), palm oil (double dose), dry pepper (double dose), salt",
+  "ref": "Ajuh (1985)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 143.0,
+   "water_g": 67.5,
+   "protein_g": 0.21,
+   "fat_g": 5.62,
+   "carbs_g": 23.0,
+   "fibre_g": null,
+   "ash_g": 2.2,
+   "fe_mg": 0.85,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": 23.0,
+   "p_mg": 47.0,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 66,
+  "name": "Ndole",
+  "type": "s",
+  "ing": "Vernonia leave, cow meat, dried shrimp, groundnut",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 246.0,
+   "water_g": 55.7,
+   "protein_g": 10.5,
+   "fat_g": 21.9,
+   "carbs_g": 4.3,
+   "fibre_g": 1.7,
+   "ash_g": null,
+   "fe_mg": 1.6,
+   "zn_mg": 1.7,
+   "mg_mg": 62.0,
+   "ca_mg": 53.0,
+   "p_mg": 144.0,
+   "cu_mg": null,
+   "mn_mg": 0.5,
+   "k_mg": 315.0,
+   "na_mg": 50.0,
+   "se_ug": 4.8
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 67,
+  "name": "Ndzap chou’ mondzou",
+  "type": "s",
+  "ing": "Groundnut, Brassica deracea leave, palm oil, onion, fresh tomato, smoked fish, salt, maggi cube",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 145.0,
+   "water_g": 76.1,
+   "protein_g": 5.5,
+   "fat_g": 11.81,
+   "carbs_g": 3.13,
+   "fibre_g": 1.94,
+   "ash_g": 1.58,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 68,
+  "name": "Ndzap-kanné",
+  "type": "s",
+  "ing": "Brassica deracea leave, palm oil, onion, fresh tomatoe, smoked fish, salt, maggi cube",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 159.0,
+   "water_g": 76.5,
+   "protein_g": 2.4,
+   "fat_g": 15.23,
+   "carbs_g": 1.21,
+   "fibre_g": 3.75,
+   "ash_g": 0.89,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 69,
+  "name": "Ndzap-njheu’",
+  "type": "s",
+  "ing": "Egusi seed, Solanum nigrum leave, palm oil, onion, fresh tomatoe, smoked fish, salt, maggi cube",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 115.0,
+   "water_g": 80.1,
+   "protein_g": 4.91,
+   "fat_g": 9.49,
+   "carbs_g": 0.95,
+   "fibre_g": 3.0,
+   "ash_g": 1.52,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 70,
+  "name": "Nkendi ndendieu’",
+  "type": "s",
+  "ing": "Groundnut, banana, palm oil, onion, fresh tomatoe, smoked fish, salt, maggi cube",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 96.0,
+   "water_g": 78.6,
+   "protein_g": 2.38,
+   "fat_g": 3.53,
+   "carbs_g": 13.18,
+   "fibre_g": 1.22,
+   "ash_g": 1.12,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 71,
+  "name": "Nnam-Ngon",
+  "type": "sn",
+  "ing": "Egusi seed, smoked fish, salt, pepper",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "sn"
+  ],
+  "values": {
+   "kcal": 219.0,
+   "water_g": 61.1,
+   "protein_g": 13.06,
+   "fat_g": 15.86,
+   "carbs_g": 4.43,
+   "fibre_g": 3.18,
+   "ash_g": 2.34,
+   "fe_mg": 5.52,
+   "zn_mg": 2.5,
+   "mg_mg": 135.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.31,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 72,
+  "name": "Nnam-Ngon/Ebobolo",
+  "type": "m, sn",
+  "ing": "Egusi seed (Cucumeropsis mannii), salt, pepper, fermented cassava paste",
+  "ref": "Ponka, Fokou, Fotso, et al. (2005)",
+  "types": [
+   "m",
+   "sn"
+  ],
+  "values": {
+   "kcal": 216.0,
+   "water_g": 60.2,
+   "protein_g": 14.83,
+   "fat_g": 14.85,
+   "carbs_g": 4.08,
+   "fibre_g": 3.24,
+   "ash_g": 2.78,
+   "fe_mg": 7.29,
+   "zn_mg": 2.74,
+   "mg_mg": 147.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.39,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 73,
+  "name": "Nnam-Ongoualik",
+  "type": "sn",
+  "ing": "Egusi seed, smoked fish, salt, pepper",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "sn"
+  ],
+  "values": {
+   "kcal": 324.0,
+   "water_g": 41.6,
+   "protein_g": 20.9,
+   "fat_g": 21.89,
+   "carbs_g": 8.58,
+   "fibre_g": 4.48,
+   "ash_g": 2.59,
+   "fe_mg": 3.28,
+   "zn_mg": 2.96,
+   "mg_mg": 141.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.34,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 74,
+  "name": "Nnam-Owondo",
+  "type": "sn",
+  "ing": "Groundnut, smoked fish, salt, pepper",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "sn"
+  ],
+  "values": {
+   "kcal": 201.0,
+   "water_g": 53.4,
+   "protein_g": 3.43,
+   "fat_g": 3.63,
+   "carbs_g": 38.45,
+   "fibre_g": 0.39,
+   "ash_g": 0.72,
+   "fe_mg": 1.8,
+   "zn_mg": 1.46,
+   "mg_mg": 46.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.11,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 75,
+  "name": "Nnam-Owondo/ Ebobolo",
+  "type": "m, sn",
+  "ing": "Groundnut paste, salt, pepper, fermented cassava paste",
+  "ref": "Ponka, Fokou, Fotso, et al. (2005)",
+  "types": [
+   "m",
+   "sn"
+  ],
+  "values": {
+   "kcal": 231.0,
+   "water_g": 49.5,
+   "protein_g": 4.52,
+   "fat_g": 6.82,
+   "carbs_g": 37.32,
+   "fibre_g": 0.94,
+   "ash_g": 0.89,
+   "fe_mg": 1.51,
+   "zn_mg": 1.66,
+   "mg_mg": 55.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.14,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 76,
+  "name": "Nnem-non-salé",
+  "type": "s",
+  "ing": "Okra leave, groundnut, palm nut pulp, onion, tomatoe, smoked fish",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 129.0,
+   "water_g": 79.5,
+   "protein_g": 4.08,
+   "fat_g": 11.25,
+   "carbs_g": 1.24,
+   "fibre_g": 3.33,
+   "ash_g": 0.57,
+   "fe_mg": 2.64,
+   "zn_mg": 0.56,
+   "mg_mg": 57.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.14,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 77,
+  "name": "Nnem-Salé",
+  "type": "s",
+  "ing": "Corchorus leave, groundnut, palm oil, onion, tomatoe, smoked fish, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 119.0,
+   "water_g": 77.9,
+   "protein_g": 5.97,
+   "fat_g": 9.06,
+   "carbs_g": 1.5,
+   "fibre_g": 3.92,
+   "ash_g": 1.62,
+   "fe_mg": 2.1,
+   "zn_mg": 0.7,
+   "mg_mg": 45.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.11,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 78,
+  "name": "Okok1",
+  "type": "s",
+  "ing": "Gnetum leave, groundnut, palm oil, onion, tomatoe, smoked fish, salt",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 213.0,
+   "water_g": 63.4,
+   "protein_g": 7.58,
+   "fat_g": 17.08,
+   "carbs_g": 4.57,
+   "fibre_g": 5.57,
+   "ash_g": 1.73,
+   "fe_mg": 1.1,
+   "zn_mg": 0.6,
+   "mg_mg": 37.0,
+   "ca_mg": 52.0,
+   "p_mg": 67.0,
+   "cu_mg": null,
+   "mn_mg": 0.4,
+   "k_mg": 229.0,
+   "na_mg": 24.0,
+   "se_ug": 1.5
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 79,
+  "name": "Okok2",
+  "type": "s",
+  "ing": "Gnetum leave, groundnut, cow meat, smoked fish, palm oil, spices",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 200.0,
+   "water_g": 73.1,
+   "protein_g": 4.5,
+   "fat_g": 20.0,
+   "carbs_g": 3.0,
+   "fibre_g": 1.4,
+   "ash_g": null,
+   "fe_mg": 3.91,
+   "zn_mg": 0.91,
+   "mg_mg": 82.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.23,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 80,
+  "name": "Okra-leaves-soup",
+  "type": "s",
+  "ing": "Okra leaves, groundnut, dried cow meat, fish",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 128.0,
+   "water_g": 82.3,
+   "protein_g": 3.8,
+   "fat_g": 12.2,
+   "carbs_g": 2.3,
+   "fibre_g": 1.0,
+   "ash_g": null,
+   "fe_mg": 0.8,
+   "zn_mg": 0.4,
+   "mg_mg": 29.0,
+   "ca_mg": 45.0,
+   "p_mg": 60.0,
+   "cu_mg": null,
+   "mn_mg": 0.3,
+   "k_mg": 209.0,
+   "na_mg": 21.0,
+   "se_ug": 0.9
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 81,
+  "name": "Okra-pod-soup1",
+  "type": "s",
+  "ing": "Raw okra fruit, dried fish, tomatoe, spices, groundnut",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 153.0,
+   "water_g": 75.5,
+   "protein_g": 5.4,
+   "fat_g": 13.5,
+   "carbs_g": 4.6,
+   "fibre_g": 2.3,
+   "ash_g": null,
+   "fe_mg": 0.9,
+   "zn_mg": 0.7,
+   "mg_mg": 43.0,
+   "ca_mg": 103.0,
+   "p_mg": 114.0,
+   "cu_mg": null,
+   "mn_mg": 0.6,
+   "k_mg": 228.0,
+   "na_mg": 21.0,
+   "se_ug": 1.1
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 82,
+  "name": "Okra-pod-soup2",
+  "type": "s",
+  "ing": "Dried okra fruit, raw fish, tomatoe, spices, groundnut",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 126.0,
+   "water_g": 79.9,
+   "protein_g": 8.0,
+   "fat_g": 9.7,
+   "carbs_g": 2.1,
+   "fibre_g": 0.9,
+   "ash_g": null,
+   "fe_mg": 0.9,
+   "zn_mg": 1.5,
+   "mg_mg": 23.0,
+   "ca_mg": 25.0,
+   "p_mg": 82.0,
+   "cu_mg": null,
+   "mn_mg": 0.3,
+   "k_mg": 177.0,
+   "na_mg": 30.0,
+   "se_ug": 3.3
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 83,
+  "name": "Oles-bouilli",
+  "type": "c",
+  "ing": "Rice, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "c"
+  ],
+  "values": {
+   "kcal": 97.0,
+   "water_g": 74.6,
+   "protein_g": 1.84,
+   "fat_g": 0.06,
+   "carbs_g": 21.58,
+   "fibre_g": 1.43,
+   "ash_g": 0.49,
+   "fe_mg": 0.34,
+   "zn_mg": 1.05,
+   "mg_mg": 6.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.04,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 84,
+  "name": "Oles-sauté",
+  "type": "m",
+  "ing": "Rice, palm oil, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 95.0,
+   "water_g": 76.1,
+   "protein_g": 1.84,
+   "fat_g": 1.23,
+   "carbs_g": 18.32,
+   "fibre_g": 1.86,
+   "ash_g": 0.66,
+   "fe_mg": 0.57,
+   "zn_mg": 0.84,
+   "mg_mg": 7.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.04,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 85,
+  "name": "Pap",
+  "type": "sn",
+  "ing": "Fermented maize paste or flour, sugar, lemon",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "sn"
+  ],
+  "values": {
+   "kcal": 33.0,
+   "water_g": 92.0,
+   "protein_g": 0.8,
+   "fat_g": 0.2,
+   "carbs_g": 7.0,
+   "fibre_g": 0.7,
+   "ash_g": null,
+   "fe_mg": 0.1,
+   "zn_mg": 0.1,
+   "mg_mg": 5.0,
+   "ca_mg": 2.0,
+   "p_mg": 8.0,
+   "cu_mg": null,
+   "mn_mg": 0.0,
+   "k_mg": 15.0,
+   "na_mg": 3.0,
+   "se_ug": 0.7
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 86,
+  "name": "Pes",
+  "type": "s",
+  "ing": "Groundnut, palm oil, onion, tomatoe, smoked fish, okra, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 128.0,
+   "water_g": 77.2,
+   "protein_g": 5.96,
+   "fat_g": 9.46,
+   "carbs_g": 4.04,
+   "fibre_g": 1.57,
+   "ash_g": 1.25,
+   "fe_mg": 1.66,
+   "zn_mg": 0.74,
+   "mg_mg": 49.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.09,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 87,
+  "name": "Pilé/pommes",
+  "type": "m",
+  "ing": "Irish potato, red bean, red palm oil, pepper, onion, salt",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 87.0,
+   "water_g": 79.9,
+   "protein_g": 2.6,
+   "fat_g": 4.11,
+   "carbs_g": 7.78,
+   "fibre_g": 4.06,
+   "ash_g": 1.52,
+   "fe_mg": 1.09,
+   "zn_mg": 0.23,
+   "mg_mg": 18.0,
+   "ca_mg": 131.0,
+   "p_mg": 100.0,
+   "cu_mg": 0.046,
+   "mn_mg": 0.123,
+   "k_mg": 250.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 88,
+  "name": "Plantain-porridge",
+  "type": "m",
+  "ing": "Green plantain, cow meat, tomatoe, onion, spice, palm oil, groundnut",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 144.0,
+   "water_g": 70.9,
+   "protein_g": 1.6,
+   "fat_g": 8.0,
+   "carbs_g": 18.7,
+   "fibre_g": 1.5,
+   "ash_g": null,
+   "fe_mg": 0.5,
+   "zn_mg": 0.2,
+   "mg_mg": 24.0,
+   "ca_mg": 5.0,
+   "p_mg": 28.0,
+   "cu_mg": null,
+   "mn_mg": 0.0,
+   "k_mg": 318.0,
+   "na_mg": 6.0,
+   "se_ug": 1.2
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 89,
+  "name": "Plantain/ sauce -tomate",
+  "type": "m",
+  "ing": "Plantain, tomato, pepper, garlic, green herbs, green pepper, cow meat, spices",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 97.0,
+   "water_g": 77.8,
+   "protein_g": 2.28,
+   "fat_g": 3.9,
+   "carbs_g": 11.5,
+   "fibre_g": 3.33,
+   "ash_g": 1.25,
+   "fe_mg": 0.67,
+   "zn_mg": 0.15,
+   "mg_mg": 24.0,
+   "ca_mg": 95.0,
+   "p_mg": 7.0,
+   "cu_mg": 0.045,
+   "mn_mg": 0.129,
+   "k_mg": 228.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 90,
+  "name": "Poumseing-djap",
+  "type": "m",
+  "ing": "Red bean, vegetable, maize, banana, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 190.0,
+   "water_g": 60.1,
+   "protein_g": 3.7,
+   "fat_g": 7.78,
+   "carbs_g": 25.44,
+   "fibre_g": 1.57,
+   "ash_g": 1.45,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 91,
+  "name": "Poumseing-djap-mtom",
+  "type": "m",
+  "ing": "Red bean, vegetable, maize, banana, Irish potato, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 165.0,
+   "water_g": 64.5,
+   "protein_g": 3.16,
+   "fat_g": 5.72,
+   "carbs_g": 24.77,
+   "fibre_g": 1.07,
+   "ash_g": 0.8,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 92,
+  "name": "Poumseing-kodok",
+  "type": "m",
+  "ing": "Red bean, vegetable, maize, banana, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 195.0,
+   "water_g": 58.0,
+   "protein_g": 5.26,
+   "fat_g": 7.26,
+   "carbs_g": 26.11,
+   "fibre_g": 2.09,
+   "ash_g": 1.32,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 93,
+  "name": "Poumseing-kodok-mtom",
+  "type": "m",
+  "ing": "Red bean, vegetable, maize, banana, Irish potato, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 163.0,
+   "water_g": 63.4,
+   "protein_g": 4.5,
+   "fat_g": 5.21,
+   "carbs_g": 23.68,
+   "fibre_g": 1.92,
+   "ash_g": 1.29,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 94,
+  "name": "Pumpkin leaves and huckleberry sauce",
+  "type": "s",
+  "ing": "Pumpkin leave, huckleberry leave, tomatoe, onion, spices, fish",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 115.0,
+   "water_g": 79.3,
+   "protein_g": 6.0,
+   "fat_g": 9.4,
+   "carbs_g": 4.2,
+   "fibre_g": 2.0,
+   "ash_g": null,
+   "fe_mg": 1.3,
+   "zn_mg": 0.8,
+   "mg_mg": 45.0,
+   "ca_mg": 96.0,
+   "p_mg": 95.0,
+   "cu_mg": null,
+   "mn_mg": 0.6,
+   "k_mg": 335.0,
+   "na_mg": 20.0,
+   "se_ug": 1.8
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 95,
+  "name": "Riz-sauté",
+  "type": "m",
+  "ing": "Rice, tomato, green herbs, fresh fish, garlic, carrot, oil, salt",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 104.0,
+   "water_g": 74.1,
+   "protein_g": 2.03,
+   "fat_g": 2.76,
+   "carbs_g": 15.91,
+   "fibre_g": 3.9,
+   "ash_g": 1.31,
+   "fe_mg": 0.38,
+   "zn_mg": 0.29,
+   "mg_mg": 6.0,
+   "ca_mg": 8.0,
+   "p_mg": 33.0,
+   "cu_mg": 0.031,
+   "mn_mg": 0.215,
+   "k_mg": 51.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 96,
+  "name": "Riz-arachide",
+  "type": "m",
+  "ing": "Rice, groundnut fresh fish, tomato, green herbs, pepper, oil, spices",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 73.0,
+   "water_g": 78.8,
+   "protein_g": 3.57,
+   "fat_g": 1.48,
+   "carbs_g": 10.02,
+   "fibre_g": 2.74,
+   "ash_g": 1.25,
+   "fe_mg": 0.58,
+   "zn_mg": 0.34,
+   "mg_mg": 16.0,
+   "ca_mg": 80.0,
+   "p_mg": 83.0,
+   "cu_mg": 0.039,
+   "mn_mg": 0.188,
+   "k_mg": 66.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 97,
+  "name": "Riz-tomate",
+  "type": "m",
+  "ing": "Rice, tomato, green herb, fresh fish, garlic, carrot, oil, salt",
+  "ref": "Kana Sop, Fotso, et al. (2008), Kana Sop, Gouado, et al. (2008)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 82.0,
+   "water_g": 78.1,
+   "protein_g": 2.79,
+   "fat_g": 3.61,
+   "carbs_g": 5.28,
+   "fibre_g": 8.5,
+   "ash_g": 1.72,
+   "fe_mg": 0.53,
+   "zn_mg": 1.68,
+   "mg_mg": 12.0,
+   "ca_mg": 36.0,
+   "p_mg": 58.0,
+   "cu_mg": 0.036,
+   "mn_mg": 0.186,
+   "k_mg": 93.0,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 98,
+  "name": "Salad",
+  "type": "s",
+  "ing": "Water leave (Talinum fruticosum), groundnut, palm oil",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 73.0,
+   "water_g": 86.2,
+   "protein_g": 3.76,
+   "fat_g": 5.61,
+   "carbs_g": 0.64,
+   "fibre_g": 2.2,
+   "ash_g": 1.6,
+   "fe_mg": 2.05,
+   "zn_mg": 0.51,
+   "mg_mg": 51.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.07,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 99,
+  "name": "Sanga1",
+  "type": "m",
+  "ing": "Maize grain, cassava leave, palm nut pulp, sugar",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 95.0,
+   "water_g": 72.1,
+   "protein_g": 2.94,
+   "fat_g": 7.97,
+   "carbs_g": 1.3,
+   "fibre_g": 3.3,
+   "ash_g": 0.43,
+   "fe_mg": 1.11,
+   "zn_mg": 0.56,
+   "mg_mg": 31.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.11,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 100,
+  "name": "Sanga2",
+  "type": "m",
+  "ing": "Fresh maize, green leave (cassava, huckleberry, pumpkin), palm nut pulp",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 244.0,
+   "water_g": 64.8,
+   "protein_g": 3.0,
+   "fat_g": 12.1,
+   "carbs_g": 31.1,
+   "fibre_g": 2.8,
+   "ash_g": null,
+   "fe_mg": 1.2,
+   "zn_mg": 0.1,
+   "mg_mg": 24.0,
+   "ca_mg": 16.0,
+   "p_mg": 63.0,
+   "cu_mg": null,
+   "mn_mg": 0.1,
+   "k_mg": 167.0,
+   "na_mg": 150.0,
+   "se_ug": 0.2
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 101,
+  "name": "Site-ngali",
+  "type": "m",
+  "ing": "Gari, palm oil, onion, tomatoe, pepper, salt, maggi cube, crayfish or smoked fish",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 208.0,
+   "water_g": 59.5,
+   "protein_g": 0.62,
+   "fat_g": 10.45,
+   "carbs_g": 27.43,
+   "fibre_g": 1.03,
+   "ash_g": 1.01,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 102,
+  "name": "Site-sembùn",
+  "type": "m",
+  "ing": "Cassava tubers, palm oil, onion, fresh tomatoe, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 394.0,
+   "water_g": 29.8,
+   "protein_g": 2.13,
+   "fat_g": 24.95,
+   "carbs_g": 39.7,
+   "fibre_g": 1.3,
+   "ash_g": 2.09,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 103,
+  "name": "Site-sembùn-bo-kenà",
+  "type": "m",
+  "ing": "Groundnut, Cassava tuber, palm oil, onion, fresh tomatoe, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 150.0,
+   "water_g": 69.5,
+   "protein_g": 2.59,
+   "fat_g": 6.86,
+   "carbs_g": 19.04,
+   "fibre_g": 0.85,
+   "ash_g": 1.12,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 104,
+  "name": "Snail-stew",
+  "type": "s",
+  "ing": "Snail, tomato, onion, salt, pepper, garlic, vegetable oil",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 143.0,
+   "water_g": 75.1,
+   "protein_g": 11.3,
+   "fat_g": 9.8,
+   "carbs_g": 2.7,
+   "fibre_g": 0.7,
+   "ash_g": null,
+   "fe_mg": 2.4,
+   "zn_mg": 0.8,
+   "mg_mg": 158.0,
+   "ca_mg": 14.0,
+   "p_mg": 187.0,
+   "cu_mg": null,
+   "mn_mg": 0.2,
+   "k_mg": 287.0,
+   "na_mg": 43.0,
+   "se_ug": 0.6
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 105,
+  "name": "Sog-sojà",
+  "type": "s",
+  "ing": "Soybean, palm oil, onion, fresh tomatoe, smoked fish, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 133.0,
+   "water_g": 74.5,
+   "protein_g": 8.41,
+   "fat_g": 8.64,
+   "carbs_g": 4.82,
+   "fibre_g": 1.31,
+   "ash_g": 2.37,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 106,
+  "name": "Steamed-fish",
+  "type": "s",
+  "ing": "Fish, spices",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 77.0,
+   "water_g": 83.0,
+   "protein_g": 12.7,
+   "fat_g": 2.4,
+   "carbs_g": 1.5,
+   "fibre_g": 0.6,
+   "ash_g": null,
+   "fe_mg": 0.3,
+   "zn_mg": 0.4,
+   "mg_mg": 27.0,
+   "ca_mg": 11.0,
+   "p_mg": 132.0,
+   "cu_mg": null,
+   "mn_mg": 0.1,
+   "k_mg": 267.0,
+   "na_mg": 78.0,
+   "se_ug": 19.5
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 107,
+  "name": "Steamed-snails",
+  "type": "s",
+  "ing": "Snail, spices",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 211.0,
+   "water_g": 64.8,
+   "protein_g": 9.7,
+   "fat_g": 18.2,
+   "carbs_g": 6.4,
+   "fibre_g": 3.0,
+   "ash_g": null,
+   "fe_mg": 1.8,
+   "zn_mg": 1.3,
+   "mg_mg": 65.0,
+   "ca_mg": 42.0,
+   "p_mg": 142.0,
+   "cu_mg": null,
+   "mn_mg": 0.7,
+   "k_mg": 288.0,
+   "na_mg": 11.0,
+   "se_ug": 2.7
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 108,
+  "name": "Tag-bankun",
+  "type": "m",
+  "ing": "Boiled red bean, salt, steamed paste from maize flour, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 266.0,
+   "water_g": 43.3,
+   "protein_g": 6.76,
+   "fat_g": 9.99,
+   "carbs_g": 36.15,
+   "fibre_g": 2.4,
+   "ash_g": 1.43,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 109,
+  "name": "Tag-kenà",
+  "type": "m",
+  "ing": "Maize grain, groundnut, pepper, salt, maggi cube, crayfish, smoked fish",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 224.0,
+   "water_g": 55.2,
+   "protein_g": 7.99,
+   "fat_g": 10.92,
+   "carbs_g": 22.76,
+   "fibre_g": 1.42,
+   "ash_g": 1.66,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 110,
+  "name": "Tchoû-goudom,",
+  "type": "m",
+  "ing": "Red bean, vegetable, maize, banana, potato, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 173.0,
+   "water_g": 62.9,
+   "protein_g": 3.21,
+   "fat_g": 6.4,
+   "carbs_g": 24.8,
+   "fibre_g": 1.62,
+   "ash_g": 1.1,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 111,
+  "name": "Tchoû-khedé-mtom,",
+  "type": "m",
+  "ing": "Red bean, vegetable, banana, potato, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 216.0,
+   "water_g": 59.3,
+   "protein_g": 3.77,
+   "fat_g": 12.42,
+   "carbs_g": 21.35,
+   "fibre_g": 1.86,
+   "ash_g": 1.27,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 112,
+  "name": "Tchoû-khedé,",
+  "type": "m",
+  "ing": "Red bean, vegetable, banana, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 168.0,
+   "water_g": 64.9,
+   "protein_g": 3.81,
+   "fat_g": 7.08,
+   "carbs_g": 21.52,
+   "fibre_g": 1.5,
+   "ash_g": 1.22,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 113,
+  "name": "Tomato-stew",
+  "type": "s",
+  "ing": "Fresh tomato, onion, fresh fish, garlic, oil, salt, pepper",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 193.0,
+   "water_g": 74.8,
+   "protein_g": 4.3,
+   "fat_g": 19.4,
+   "carbs_g": 0.9,
+   "fibre_g": 0.5,
+   "ash_g": null,
+   "fe_mg": 0.1,
+   "zn_mg": 0.1,
+   "mg_mg": 9.0,
+   "ca_mg": 5.0,
+   "p_mg": 46.0,
+   "cu_mg": null,
+   "mn_mg": 0.0,
+   "k_mg": 132.0,
+   "na_mg": 31.0,
+   "se_ug": 6.9
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 114,
+  "name": "Yellow-soup",
+  "type": "s",
+  "ing": "Palm oil, meat stock, local spices",
+  "ref": "Sharma et al. (2007)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 144.0,
+   "water_g": 83.4,
+   "protein_g": 0.1,
+   "fat_g": 16.0,
+   "carbs_g": 0.4,
+   "fibre_g": 0.0,
+   "ash_g": null,
+   "fe_mg": 0.0,
+   "zn_mg": 0.0,
+   "mg_mg": 1.0,
+   "ca_mg": 4.0,
+   "p_mg": 2.0,
+   "cu_mg": null,
+   "mn_mg": 0.0,
+   "k_mg": 5.0,
+   "na_mg": 2.0,
+   "se_ug": 0.1
+  },
+  "fibre_is_total_dietary": true
+ },
+ {
+  "code": 115,
+  "name": "Zom-non-salé",
+  "type": "s",
+  "ing": "Huckle berry leave, groundnut, palm nut, onion, tomatoe, smoked fish",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 156.0,
+   "water_g": 74.8,
+   "protein_g": 5.33,
+   "fat_g": 13.04,
+   "carbs_g": 2.68,
+   "fibre_g": 3.51,
+   "ash_g": 0.68,
+   "fe_mg": 2.28,
+   "zn_mg": 0.68,
+   "mg_mg": 61.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.21,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 116,
+  "name": "Zom-sale",
+  "type": "s",
+  "ing": "Huckle berry leave, groundnut, palm oil, onion, tomatoe, smoked fish, salt",
+  "ref": "Ponka, Fokou, Leke, et al. (2005), Ponka et al. (2006)",
+  "types": [
+   "s"
+  ],
+  "values": {
+   "kcal": 132.0,
+   "water_g": 76.6,
+   "protein_g": 5.08,
+   "fat_g": 10.53,
+   "carbs_g": 2.36,
+   "fibre_g": 3.72,
+   "ash_g": 1.71,
+   "fe_mg": 2.78,
+   "zn_mg": 0.69,
+   "mg_mg": 54.0,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": 0.16,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ },
+ {
+  "code": 117,
+  "name": "Zou’tchou’nè",
+  "type": "m",
+  "ing": "Red bean, yams tuber, palm oil, salt, pepper",
+  "ref": "Fokou et al. (2009)",
+  "types": [
+   "m"
+  ],
+  "values": {
+   "kcal": 195.0,
+   "water_g": 59.3,
+   "protein_g": 5.29,
+   "fat_g": 8.88,
+   "carbs_g": 21.78,
+   "fibre_g": 3.19,
+   "ash_g": 1.54,
+   "fe_mg": null,
+   "zn_mg": null,
+   "mg_mg": null,
+   "ca_mg": null,
+   "p_mg": null,
+   "cu_mg": null,
+   "mn_mg": null,
+   "k_mg": null,
+   "na_mg": null,
+   "se_ug": null
+  },
+  "fibre_is_total_dietary": false
+ }
+]

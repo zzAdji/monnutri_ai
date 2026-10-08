@@ -1,0 +1,47 @@
+{
+ "_warning": "PASSAGES D'EXEMPLE NON VALIDES - a remplacer par la base de connaissances validee par un(e) dieteticien(ne) (validated_by + date).",
+ "passages": [
+  {
+   "id": "P01",
+   "topic": "fibres",
+   "text": "[EXEMPLE NON VALIDE] Les fibres se trouvent surtout dans les legumes, les legumineuses et les cereales completes.",
+   "lang": "fr",
+   "validated_by": null
+  },
+  {
+   "id": "P02",
+   "topic": "sodium",
+   "text": "[EXEMPLE NON VALIDE] Le bouillon cube et le poisson fume apportent beaucoup de sodium cache dans une sauce.",
+   "lang": "fr",
+   "validated_by": null
+  },
+  {
+   "id": "P03",
+   "topic": "feu rouge",
+   "text": "[EXEMPLE NON VALIDE] Un feu rouge signifie que le repas depasse un seuil pour ta situation ; MonNutri propose un petit ajustement.",
+   "lang": "fr",
+   "validated_by": null
+  },
+  {
+   "id": "P04",
+   "topic": "portions",
+   "text": "[EXEMPLE NON VALIDE] Pour estimer une portion, compare ton assiette a la paume de ta main ou a une louche.",
+   "lang": "fr",
+   "validated_by": null
+  },
+  {
+   "id": "P05",
+   "topic": "fruits",
+   "text": "[EXEMPLE NON VALIDE] Un fruit entier est preferable a un jus car il garde ses fibres.",
+   "lang": "fr",
+   "validated_by": null
+  },
+  {
+   "id": "P06",
+   "topic": "fibre",
+   "text": "[EXAMPLE NOT VALIDATED] Fibre is found mostly in vegetables, legumes and whole grains.",
+   "lang": "en",
+   "validated_by": null
+  }
+ ]
+}

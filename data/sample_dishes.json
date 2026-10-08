@@ -1,0 +1,316 @@
+{
+ "_warning": "DONNEES SYNTHETIQUES D'EXEMPLE - valeurs inventees pour tester le code. A remplacer par la base d'aliments validee (sources, dates, confiance).",
+ "dishes": [
+  {
+   "id": "T01",
+   "name": "Plat test 01 - feculent + legumes",
+   "nutrients": {
+    "kcal": 450,
+    "carbs_g": 55,
+    "sugars_g": 6,
+    "fiber_g": 8,
+    "protein_g": 15,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "sodium_mg": 400
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": true,
+   "availability": 1.0,
+   "prep_minutes": 25,
+   "synthetic": true
+  },
+  {
+   "id": "T02",
+   "name": "Plat test 02 - gros feculent + sauce",
+   "nutrients": {
+    "kcal": 700,
+    "carbs_g": 100,
+    "sugars_g": 8,
+    "fiber_g": 5,
+    "protein_g": 18,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "sodium_mg": 600
+   },
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "water_rich": false,
+   "availability": 0.9,
+   "prep_minutes": 40,
+   "synthetic": true
+  },
+  {
+   "id": "T03",
+   "name": "Plat test 03 - poisson sale + feculent",
+   "nutrients": {
+    "kcal": 550,
+    "carbs_g": 65,
+    "sugars_g": 5,
+    "fiber_g": 3,
+    "protein_g": 30,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "sodium_mg": 1100
+   },
+   "tags": [
+    "fish"
+   ],
+   "hidden_sodium_sources": [
+    "poisson_fume",
+    "bouillon_cube"
+   ],
+   "water_rich": false,
+   "availability": 0.8,
+   "prep_minutes": 35,
+   "synthetic": true
+  },
+  {
+   "id": "T04",
+   "name": "Plat test 04 - legumineuse + legumes",
+   "nutrients": {
+    "kcal": 480,
+    "carbs_g": 50,
+    "sugars_g": 4,
+    "fiber_g": 12,
+    "protein_g": 22,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "sodium_mg": 350
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": false,
+   "availability": 1.0,
+   "prep_minutes": 45,
+   "synthetic": true
+  },
+  {
+   "id": "T05",
+   "name": "Plat test 05 - viande grasse en sauce",
+   "nutrients": {
+    "kcal": 650,
+    "carbs_g": 40,
+    "sugars_g": 3,
+    "fiber_g": 4,
+    "protein_g": 35,
+    "fat_g": 38,
+    "sat_fat_g": 14,
+    "sodium_mg": 800
+   },
+   "tags": [
+    "pork"
+   ],
+   "hidden_sodium_sources": [
+    "bouillon_cube"
+   ],
+   "water_rich": false,
+   "availability": 0.9,
+   "prep_minutes": 60,
+   "synthetic": true
+  },
+  {
+   "id": "T06",
+   "name": "Plat test 06 - soupe legere",
+   "nutrients": {
+    "kcal": 250,
+    "carbs_g": 25,
+    "sugars_g": 5,
+    "fiber_g": 6,
+    "protein_g": 10,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "sodium_mg": 450
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": true,
+   "availability": 1.0,
+   "prep_minutes": 20,
+   "synthetic": true
+  },
+  {
+   "id": "T07",
+   "name": "Plat test 07 - poisson grille + legumes",
+   "nutrients": {
+    "kcal": 420,
+    "carbs_g": 30,
+    "sugars_g": 4,
+    "fiber_g": 7,
+    "protein_g": 32,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "sodium_mg": 300
+   },
+   "tags": [
+    "fish"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": false,
+   "availability": 0.8,
+   "prep_minutes": 30,
+   "synthetic": true
+  },
+  {
+   "id": "T08",
+   "name": "Plat test 08 - beignet sucre",
+   "nutrients": {
+    "kcal": 500,
+    "carbs_g": 70,
+    "sugars_g": 25,
+    "fiber_g": 2,
+    "protein_g": 6,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "sodium_mg": 200
+   },
+   "tags": [
+    "gluten"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": false,
+   "availability": 0.9,
+   "prep_minutes": 15,
+   "synthetic": true
+  },
+  {
+   "id": "T09",
+   "name": "Plat test 09 - salade composee",
+   "nutrients": {
+    "kcal": 320,
+    "carbs_g": 28,
+    "sugars_g": 6,
+    "fiber_g": 9,
+    "protein_g": 14,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "sodium_mg": 280
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": true,
+   "availability": 0.7,
+   "prep_minutes": 15,
+   "synthetic": true
+  },
+  {
+   "id": "T10",
+   "name": "Plat test 10 - poulet + feculent moyen",
+   "nutrients": {
+    "kcal": 580,
+    "carbs_g": 52,
+    "sugars_g": 4,
+    "fiber_g": 5,
+    "protein_g": 34,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "sodium_mg": 520
+   },
+   "tags": [],
+   "hidden_sodium_sources": [
+    "bouillon_cube"
+   ],
+   "water_rich": false,
+   "availability": 1.0,
+   "prep_minutes": 50,
+   "synthetic": true
+  },
+  {
+   "id": "T11",
+   "name": "Plat test 11 - arachide en sauce",
+   "nutrients": {
+    "kcal": 620,
+    "carbs_g": 45,
+    "sugars_g": 5,
+    "fiber_g": 6,
+    "protein_g": 24,
+    "fat_g": 34,
+    "sat_fat_g": 7,
+    "sodium_mg": 480
+   },
+   "tags": [
+    "peanut"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": false,
+   "availability": 0.9,
+   "prep_minutes": 55,
+   "synthetic": true
+  },
+  {
+   "id": "T12",
+   "name": "Plat test 12 - fruits frais",
+   "nutrients": {
+    "kcal": 180,
+    "carbs_g": 40,
+    "sugars_g": 30,
+    "fiber_g": 5,
+    "protein_g": 2,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "sodium_mg": 10
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": true,
+   "availability": 1.0,
+   "prep_minutes": 5,
+   "synthetic": true
+  },
+  {
+   "id": "T13",
+   "name": "Plat test 13 - feculent + oeuf",
+   "nutrients": {
+    "kcal": 520,
+    "carbs_g": 58,
+    "sugars_g": 3,
+    "fiber_g": 5,
+    "protein_g": 22,
+    "fat_g": 16,
+    "sat_fat_g": 4,
+    "sodium_mg": 450
+   },
+   "tags": [
+    "egg"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": false,
+   "availability": 1.0,
+   "prep_minutes": 20,
+   "synthetic": true
+  },
+  {
+   "id": "T14",
+   "name": "Plat test 14 - ragout de legumes",
+   "nutrients": {
+    "kcal": 380,
+    "carbs_g": 35,
+    "sugars_g": 7,
+    "fiber_g": 10,
+    "protein_g": 12,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "sodium_mg": 420
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "water_rich": true,
+   "availability": 0.9,
+   "prep_minutes": 40,
+   "synthetic": true
+  }
+ ]
+}

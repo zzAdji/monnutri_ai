@@ -1,0 +1,2 @@
+id,name_fr,name_en,synonyms,category,kcal,carbs_g,sugars_g,fiber_g,protein_g,fat_g,sat_fat_g,sodium_mg,source_id,confidence,tags,hidden_sodium_sources,validation_status,validated_by,validated_on,synthetic
+F001,riz,rice,riz blanc@fr|rice@en,starch,130,28,0,0.4,2.7,0.3,0.1,1,S0,estimated,,,draft,,,oui

@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: monnutri
+Version: 0.1.0
+Summary: Moteurs et modeles d'IA de MonNutri (reference Python)
+Requires-Python: >=3.10
+Provides-Extra: safety
+Requires-Dist: scikit-learn; extra == "safety"
+Requires-Dist: joblib; extra == "safety"
+Requires-Dist: numpy; extra == "safety"
+Provides-Extra: vision
+Requires-Dist: torch; extra == "vision"
+Requires-Dist: torchvision; extra == "vision"
+Provides-Extra: api
+Requires-Dist: fastapi; extra == "api"
+Requires-Dist: httpx; extra == "api"
+Requires-Dist: uvicorn; extra == "api"
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

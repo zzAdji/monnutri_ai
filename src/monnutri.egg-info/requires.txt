@@ -1,0 +1,17 @@
+
+[api]
+fastapi
+httpx
+uvicorn
+
+[dev]
+pytest
+
+[safety]
+scikit-learn
+joblib
+numpy
+
+[vision]
+torch
+torchvision

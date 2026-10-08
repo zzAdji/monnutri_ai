@@ -1,0 +1,21 @@
+{
+ "_status": "PLACEHOLDER - a calibrer en pesant de vrais plats (unites locales, tailles de louches, assiettes). Valeurs inventees.",
+ "units_g": {
+  "cuillere_a_cafe": 5,
+  "cuillere_a_soupe": 15,
+  "louche": 100,
+  "poignee": 30,
+  "assiette": 300,
+  "bol": 250
+ },
+ "default_grams_by_category": {
+  "starch": 150,
+  "protein": 100,
+  "vegetable": 80,
+  "fat": 10,
+  "seasoning": 5,
+  "fruit": 100,
+  "other": 100
+ },
+ "max_plausible_grams": 1500
+}

@@ -1,0 +1,2708 @@
+[
+ {
+  "n": 1,
+  "page": 30,
+  "nutrition_page": 31,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Riz cuit à l’eau accompagné de la sauce de feuilles vertes (patate ou kloala1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 H 06 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Huile rouge ou raffinée",
+    "g": 10.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Ananas ou orange… 150 ¼ ananas ou 1 orange... 1 feuilles de jute ou corète potagère a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet Équivalence de 150 g de poulet (sans la peau et la graisse) = 1 avant-cuisse + 1 cuisse (sans la peau et la graisse) b pour les feuilles de manioc et de kloala, 200 g de feuilles correspondent à 4 poignées c correspond à une portion de fruit (annexe 9) * voir photo de la poignée en annexe 3 ** l'ajout du citron n'est pas obligatoire",
+  "nutrition": {
+   "kcal": 820,
+   "protein_g": 42,
+   "mg_mg": 170,
+   "p_mg": 551,
+   "b9_ug": 160,
+   "carbs_g": 79,
+   "sodium_mg": 1255,
+   "iodine_ug": 381,
+   "vitc_mg": 56,
+   "fat_g": 23,
+   "k_mg": 1383,
+   "fe_mg": 10,
+   "vita_ug": 641
+  },
+  "menu_note": "au déjeuner : représente 41 % des AET d’un régime de 2000 kcal",
+  "menu_share_pct": [
+   41
+  ]
+ },
+ {
+  "n": 2,
+  "page": 32,
+  "nutrition_page": 33,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Riz cuit à l’eau accompagné de la sauce de feuilles vertes (patate ou kloala1 ou tamarin ou épinards ou aubergine ou manioc…) à l’huile rouge",
+  "time": "1 H 03 MIN",
+  "ingredients": [
+   {
+    "name": "Riz",
+    "g": 100.0,
+    "cooked_g": 160
+   },
+   {
+    "name": "Poisson fumé ou frais",
+    "g": 100
+   },
+   {
+    "name": "Huile rouge",
+    "g": 5.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 20.0
+   },
+   {
+    "name": "Oignon",
+    "g": 20.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Banane ou papaye 150 1 banane douce ou ½ papaye... 1 feuilles de jute ou corète potagère a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes b pour les feuilles de manioc et de kloala, 200 g de feuilles correspondent à 4 poignées *voir photo de la poignée en annexe 3 c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 594,
+   "protein_g": 31,
+   "mg_mg": 177,
+   "p_mg": 594,
+   "b9_ug": 117,
+   "carbs_g": 71,
+   "sodium_mg": 888,
+   "iodine_ug": 354,
+   "vitc_mg": 24,
+   "fat_g": 14,
+   "k_mg": 1607,
+   "fe_mg": 9,
+   "vita_ug": 671
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 30 % des AET) et au déjeuner pour un régime de 1500 kcal (représente 40 % des AET)",
+  "menu_share_pct": [
+   30,
+   40
+  ]
+ },
+ {
+  "n": 3,
+  "page": 34,
+  "nutrition_page": 35,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Riz cuit à l’eau accompagné de la sauce d’arachide aux feuilles vertes (patate ou dah1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 H 12 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 120.0,
+    "cooked_g": 200
+   },
+   {
+    "name": "Poisson",
+    "g": 100.0
+   },
+   {
+    "name": "Pâte d'arachide",
+    "g": 20.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Papaye ou orange 150 ½ papaye ou 1 orange... 1 oseille de Guinée a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes b pour les feuilles de manioc, 200 g de feuilles correspondent à 4 poignées *voir photo de la poignée en annexe 3 c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 669,
+   "protein_g": 37,
+   "mg_mg": 199,
+   "p_mg": 681,
+   "b9_ug": 125,
+   "carbs_g": 70,
+   "sodium_mg": 893,
+   "iodine_ug": 354,
+   "vitc_mg": 18,
+   "fat_g": 18,
+   "k_mg": 1624,
+   "fe_mg": 10,
+   "vita_ug": 649
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 33 % des AET) et au déjeuner pour un régime de 1500 kcal (représente 45 % des AET)",
+  "menu_share_pct": [
+   33,
+   45
+  ]
+ },
+ {
+  "n": 4,
+  "page": 36,
+  "nutrition_page": 37,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Tôh de maïs accompagné de la sauce de gombo frais aux feuilles de dah1",
+  "time": "57 MIN",
+  "ingredients": [
+   {
+    "name": "Farine de maïs (jaune ou",
+    "g": 100.0,
+    "cooked_g": 150
+   },
+   {
+    "name": "Gombo frais",
+    "g": 50.0
+   },
+   {
+    "name": "Poisson",
+    "g": 120.0
+   },
+   {
+    "name": "Feuilles de dah",
+    "g": 100.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 20.0
+   },
+   {
+    "name": "Oignon",
+    "g": 20.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Orange ou 150 1 orange ou 1 petite mangue… mangue... 1 oseille de Guinée a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes *voir photo de la poignée en annexe 3 c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 645,
+   "protein_g": 38,
+   "mg_mg": 150,
+   "p_mg": 662,
+   "b9_ug": 140,
+   "carbs_g": 106,
+   "sodium_mg": 907,
+   "iodine_ug": 299,
+   "vitc_mg": 45,
+   "fat_g": 15,
+   "k_mg": 1484,
+   "fe_mg": 6,
+   "vita_ug": 399
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 32 % des AET) et au déjeuner pour un régime de 1500 kcal (représente 43 % des AET)",
+  "menu_share_pct": [
+   32,
+   43
+  ]
+ },
+ {
+  "n": 5,
+  "page": 38,
+  "nutrition_page": 39,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Tôh de fonio accompagné de la sauce d’arachide aux feuilles vertes (dah1 ou feuilles fraîches de baobab)",
+  "time": "1 H 07 MIN",
+  "ingredients": [
+   {
+    "name": "Farine de fonio",
+    "g": 70.0,
+    "cooked_g": 120
+   },
+   {
+    "name": "Farine de mil (ou de sorgho ou maïs)",
+    "g": 30.0
+   },
+   {
+    "name": "Pâte d'arachide",
+    "g": 30.0
+   },
+   {
+    "name": "Poisson",
+    "g": 100.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Jus de citron ou de tamarin ou une",
+    "g": 10.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Banane ou 150 1 banane ou 2 mandarine… mandarines… 1 oseille de Guinée a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes. Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet. Équivalence de 150 g de poulet (sans la peau et la graisse) = 1 avant-cuisse + 1 cuisse (sans la peau et la graisse). c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3 **potasse naturelle : potasse traditionnelle produite à partir des pelures de banane plantain ou d’igname",
+  "nutrition": {
+   "kcal": 633,
+   "protein_g": 41,
+   "mg_mg": 257,
+   "p_mg": 726,
+   "b9_ug": 154,
+   "carbs_g": 68,
+   "sodium_mg": 125,
+   "iodine_ug": 239,
+   "vitc_mg": 43,
+   "fat_g": 22,
+   "k_mg": 1791,
+   "fe_mg": 12,
+   "vita_ug": 633
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 32 % des AET) et au déjeuner pour un régime de 1500 kcal (représente 42 % des AET)",
+  "menu_share_pct": [
+   32,
+   42
+  ]
+ },
+ {
+  "n": 6,
+  "page": 40,
+  "nutrition_page": 41,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Placali accompagné de la sauce de feuilles de kloala1 et gombo frais",
+  "time": "1 H 02 MIN",
+  "ingredients": [
+   {
+    "name": "Pâte de manioc",
+    "g": 200.0,
+    "cooked_g": 300
+   },
+   {
+    "name": "Feuilles de kloala",
+    "g": 70.0
+   },
+   {
+    "name": "Poisson fumé",
+    "g": 100
+   },
+   {
+    "name": "Gombo frais",
+    "g": 50.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 20.0
+   },
+   {
+    "name": "Oignon",
+    "g": 20.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Banane ou orange… 150 1 banane ou 1 orange... 1 feuilles de jute ou corète potagère a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes. c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3 **potasse naturelle : potasse traditionnelle produite à partir des pelures de banane plantain ou d’igname",
+  "nutrition": {
+   "kcal": 483,
+   "protein_g": 25,
+   "mg_mg": 132,
+   "p_mg": 553,
+   "b9_ug": 133,
+   "carbs_g": 80,
+   "sodium_mg": 905,
+   "iodine_ug": 693,
+   "vitc_mg": 44,
+   "fat_g": 8,
+   "k_mg": 1519,
+   "fe_mg": 5,
+   "vita_ug": 278
+  },
+  "menu_note": "au diner 1500 kcal (représente 32 % des AET)",
+  "menu_share_pct": [
+   32
+  ]
+ },
+ {
+  "n": 7,
+  "page": 42,
+  "nutrition_page": 43,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Kongodé accompagné de la sauce kopê et kloala1",
+  "time": "52 MIN",
+  "ingredients": [
+   {
+    "name": "Farine de manioc (kongodé)",
+    "g": 100.0,
+    "cooked_g": 150
+   },
+   {
+    "name": "Poisson",
+    "g": 100.0
+   },
+   {
+    "name": "Gombo frais",
+    "g": 100.0
+   },
+   {
+    "name": "Feuilles de kloala",
+    "g": 150.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 10.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 20.0
+   },
+   {
+    "name": "Oignon",
+    "g": 20.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Papaye ou orange… 150 1/2 papaye ou 1 orange... 1 feuilles de jute ou corète potagère a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3",
+  "nutrition": {
+   "kcal": 637,
+   "protein_g": 33,
+   "mg_mg": 202,
+   "p_mg": 649,
+   "b9_ug": 190,
+   "carbs_g": 106,
+   "sodium_mg": 149,
+   "iodine_ug": 523,
+   "vitc_mg": 54,
+   "fat_g": 20,
+   "k_mg": 2094,
+   "fe_mg": 10,
+   "vita_ug": 777
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 32 % des AET) et au déjeuner pour un régime de 1500 kcal (représente 42 % des AET)",
+  "menu_share_pct": [
+   32,
+   42
+  ]
+ },
+ {
+  "n": 8,
+  "page": 44,
+  "nutrition_page": 45,
+  "target": "AUX PERSONNES OBESES",
+  "title": "Ragoût d’igname aux légumes",
+  "time": "38 MIN",
+  "ingredients": [
+   {
+    "name": "Igname",
+    "g": 150.0
+   },
+   {
+    "name": "Viande",
+    "g": 120.0
+   },
+   {
+    "name": "Huile raffinée",
+    "g": 10.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Haricot vert",
+    "g": 50.0
+   },
+   {
+    "name": "Carotte",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Papaye ou 150 ½ papaye ou 2 mandarine… mandarines... *fruit du haricot c correspond à une portion de fruit (annexe 9) h l’igname peut être remplacée par la banane plantain verte ou le taro 150 g = 1 ½ petit tubercule de taro = 1 ½ petite banane",
+  "nutrition": {
+   "kcal": 609,
+   "protein_g": 31,
+   "mg_mg": 122,
+   "p_mg": 652,
+   "b9_ug": 120,
+   "carbs_g": 76,
+   "sodium_mg": 918,
+   "iodine_ug": 238,
+   "vitc_mg": 60,
+   "fat_g": 27,
+   "k_mg": 2292,
+   "fe_mg": 4,
+   "vita_ug": 609
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 30 % des AET) et au déjeuner pour un régime de 1500 kcal (représente 41 % des AET)",
+  "menu_share_pct": [
+   30,
+   41
+  ]
+ },
+ {
+  "n": 9,
+  "page": 48,
+  "nutrition_page": 49,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Riz cuit à l’eau accompagné de la sauce de légumes",
+  "time": "1 HR 03 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Huile",
+    "g": 10.0
+   },
+   {
+    "name": "Haricot vert",
+    "g": 30.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Chou",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Papaye Solo ou 150 ½ papaye Solo ou 1 orange… orange... a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. c correspond à une portion de fruit (annexe 9 *gousses : fruits du haricot",
+  "nutrition": {
+   "kcal": 746,
+   "protein_g": 36,
+   "mg_mg": 99,
+   "p_mg": 423,
+   "b9_ug": 129,
+   "carbs_g": 71,
+   "sodium_mg": 1300,
+   "iodine_ug": 184,
+   "vitc_mg": 88,
+   "fat_g": 22,
+   "k_mg": 957,
+   "fe_mg": 3,
+   "vita_ug": 121
+  },
+  "menu_note": "au déjeuner pour un régime de 1800 kcal (représente 41 % des AET) et au diner pour un régime de 2000 kcal (représente 37 % des AET)",
+  "menu_share_pct": [
+   41,
+   37
+  ]
+ },
+ {
+  "n": 10,
+  "page": 50,
+  "nutrition_page": 51,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Riz cuit à l’eau accompagné de la sauce d’arachide aux feuilles vertes (patate ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 HR 22 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson fumé",
+    "g": 100
+   },
+   {
+    "name": "Pâte d'arachide",
+    "g": 20.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Mandarine ou 150 2 mandarines ou 3 clémentine… clémentines... 1 oseille de Guinée a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes b pour les feuilles de manioc, 200 g de feuilles correspondent à 4 poignées c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3",
+  "nutrition": {
+   "kcal": 763,
+   "protein_g": 38,
+   "mg_mg": 214,
+   "p_mg": 702,
+   "b9_ug": 131,
+   "carbs_g": 84,
+   "sodium_mg": 900,
+   "iodine_ug": 372,
+   "vitc_mg": 58,
+   "fat_g": 18,
+   "k_mg": 1664,
+   "fe_mg": 10,
+   "vita_ug": 609
+  },
+  "menu_note": "au déjeuner pour un régime de 1800 kcal (représente 42 % des AET)",
+  "menu_share_pct": [
+   42
+  ]
+ },
+ {
+  "n": 11,
+  "page": 52,
+  "nutrition_page": 53,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Tôh de maïs accompagné de la sauce de feuilles de baobab en poudre",
+  "time": "53 MIN",
+  "ingredients": [
+   {
+    "name": "Farine de maïs",
+    "g": 120
+   },
+   {
+    "name": "Poisson",
+    "g": 120
+   },
+   {
+    "name": "Poudre de feuilles de baobab séchées",
+    "g": 25
+   },
+   {
+    "name": "Huile rouge",
+    "g": 5
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50
+   },
+   {
+    "name": "Oignon",
+    "g": 50
+   },
+   {
+    "name": "Piment",
+    "g": 10
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 2
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2
+   }
+  ],
+  "fruit": "Papaye Solo ou 150 ½ papaye Solo ou 1 orange… orange... 1 grains de néré fermentés a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 744,
+   "protein_g": 42,
+   "mg_mg": 184,
+   "p_mg": 482,
+   "b9_ug": 180,
+   "carbs_g": 116,
+   "sodium_mg": 1166,
+   "iodine_ug": 294,
+   "vitc_mg": 91,
+   "fat_g": 19,
+   "k_mg": 1335,
+   "fe_mg": 7,
+   "vita_ug": 406
+  },
+  "menu_note": "au déjeuner pour un régime de 1800 kcal (représente 41 % des AET)",
+  "menu_share_pct": [
+   41
+  ]
+ },
+ {
+  "n": 12,
+  "page": 54,
+  "nutrition_page": 55,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Foutou de manioc accompagné de la sauce de gombo frais",
+  "time": "54 MIN",
+  "ingredients": [
+   {
+    "name": "Manioc frais",
+    "g": 200.0,
+    "cooked_g": 270
+   },
+   {
+    "name": "Poisson fumé",
+    "g": 120.0
+   },
+   {
+    "name": "Gombo frais",
+    "g": 70.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 10.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 2
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Mandarine ou 150 2 mandarines ou 1 orange… orange... 1 grains de néré fermenté a utiliser préférentiellement les poissons riches en acides gras ω3 : ma- quereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 723,
+   "protein_g": 29,
+   "mg_mg": 157,
+   "p_mg": 624,
+   "b9_ug": 133,
+   "carbs_g": 119,
+   "sodium_mg": 925,
+   "iodine_ug": 721,
+   "vitc_mg": 91,
+   "fat_g": 19,
+   "k_mg": 2060,
+   "fe_mg": 4,
+   "vita_ug": 256
+  },
+  "menu_note": "au déjeuner pour un régime de 1800 kcal (représente 40 % des AET)",
+  "menu_share_pct": [
+   40
+  ]
+ },
+ {
+  "n": 13,
+  "page": 56,
+  "nutrition_page": 57,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Kongodé accompagné de la sauce kopê et kloala1",
+  "time": "1 HR 03 MIN",
+  "ingredients": [
+   {
+    "name": "Farine de manioc",
+    "g": 80.0,
+    "cooked_g": 100
+   },
+   {
+    "name": "Viande",
+    "g": 100.0
+   },
+   {
+    "name": "Gombo frais",
+    "g": 80.0
+   },
+   {
+    "name": "Feuilles de kloala",
+    "g": 100.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 20.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Ananas ou 150 1/4 ananas moyen ou mandarine… 2 mandarines... 1 feuilles de jute ou corète potagère *voir photo de la poignée en annexe 3 **potasse naturelle : potasse traditionnelle produite à partir des pelures de banane plantain ou d’igname c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 730,
+   "protein_g": 30,
+   "mg_mg": 157,
+   "p_mg": 407,
+   "b9_ug": 163,
+   "carbs_g": 118,
+   "sodium_mg": 143,
+   "iodine_ug": 371,
+   "vitc_mg": 39,
+   "fat_g": 25,
+   "k_mg": 1873,
+   "fe_mg": 9,
+   "vita_ug": 536
+  },
+  "menu_note": "au déjeuner pour un régime de 1800 kcal (représente 41 % des AET)",
+  "menu_share_pct": [
+   41
+  ]
+ },
+ {
+  "n": 14,
+  "page": 58,
+  "nutrition_page": 59,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Igname bouillie accompagnée de la pâte d’aubergines et d’autres légumes",
+  "time": "1 HR 33 MIN",
+  "ingredients": [
+   {
+    "name": "Igname",
+    "g": 200.0
+   },
+   {
+    "name": "Viande",
+    "g": 120.0
+   },
+   {
+    "name": "Huile",
+    "g": 10.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Orange ou papaye 150 1 orange ou ½ papaye Solo… Solo... *voir les photos des aubergines en annexe 5 c correspond à une portion de fruit (voir annexe : correspondance des fruits) h l’igname peut être remplacée par la banane verte ou le taro 200 g = 2 petits tubercules de taro = 1 grosse banane ou 2 petites bananes",
+  "nutrition": {
+   "kcal": 507,
+   "protein_g": 34,
+   "mg_mg": 147,
+   "p_mg": 594,
+   "b9_ug": 80,
+   "carbs_g": 63,
+   "sodium_mg": 910,
+   "iodine_ug": 234,
+   "vitc_mg": 86,
+   "fat_g": 20,
+   "k_mg": 2249,
+   "fe_mg": 4,
+   "vita_ug": 406
+  },
+  "menu_note": "au petit déjeuner pour un régime de 2000 kcal (représente 25 % des AET)",
+  "menu_share_pct": [
+   25
+  ]
+ },
+ {
+  "n": 15,
+  "page": 60,
+  "nutrition_page": 61,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Attiéké accompagné de la sauce n'troh",
+  "time": "40 MIN",
+  "ingredients": [
+   {
+    "name": "Attiéké",
+    "g": 100
+   },
+   {
+    "name": "Aubergine",
+    "g": 20
+   },
+   {
+    "name": "Feuilles de tikliti",
+    "g": 50
+   },
+   {
+    "name": "Feuilles de kloala",
+    "g": 50
+   },
+   {
+    "name": "Poisson",
+    "g": 120
+   },
+   {
+    "name": "Gombo sec (poudre)",
+    "g": 20
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 30
+   },
+   {
+    "name": "Oignon",
+    "g": 30
+   },
+   {
+    "name": "Akpi (grains)",
+    "g": 10
+   },
+   {
+    "name": "Piment",
+    "g": 5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2
+   }
+  ],
+  "fruit": "Orange ou papaye 150 1 orange ou ½ papaye Solo… Solo... 1 feuilles de jute ou corète potagère 2 feuilles de Myrianthus arboreus 3 graines de Ricinodendron heudolotii *voir photo des aubergines en annexe 5 **voir photo de la poignée en annexe 3 a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes c correspond à une portion de fruit (annexe 9). Pour cette recette, éviter la banane douce g couscous de manioc obtenu à partir de la pâte de manioc fermentée",
+  "nutrition": {
+   "kcal": 774,
+   "protein_g": 36,
+   "mg_mg": 152,
+   "p_mg": 634,
+   "b9_ug": 173,
+   "carbs_g": 137,
+   "sodium_mg": 918,
+   "iodine_ug": 638,
+   "vitc_mg": 76,
+   "fat_g": 15,
+   "k_mg": 1758,
+   "fe_mg": 6,
+   "vita_ug": 456
+  },
+  "menu_note": "au déjeuner pour un régime de 1800 kcal (représente 43 % des AET)",
+  "menu_share_pct": [
+   43
+  ]
+ },
+ {
+  "n": 16,
+  "page": 62,
+  "nutrition_page": 63,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Foutou d’igname accompagné de la sauce gnangnan1",
+  "time": "55 MIN",
+  "ingredients": [
+   {
+    "name": "Igname",
+    "g": 250.0
+   },
+   {
+    "name": "Poisson",
+    "g": 100.0
+   },
+   {
+    "name": "Huile",
+    "g": 10.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Gnangnan (grains)",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Orange ou banane… 150 1 orange ou 1 banane... 1 petites aubergines africaines de goût amer, espèce spontanée connue sous le nom scientifique : Solanum indicum *voir photo des aubergines en annexe 5 a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes c correspond à une portion de fruit (annexe 9) h l’igname peut être remplacée par la banane plantain verte ou le taro 250 g = 2 ½ petits tubercules de taro = 1 grosse banane + ½ d’une petite banane ou 2 ½ petites bananes",
+  "nutrition": {
+   "kcal": 854,
+   "protein_g": 28,
+   "mg_mg": 154,
+   "p_mg": 605,
+   "b9_ug": 97,
+   "carbs_g": 112,
+   "sodium_mg": 889,
+   "iodine_ug": 317,
+   "vitc_mg": 32,
+   "fat_g": 29,
+   "k_mg": 3118,
+   "fe_mg": 4,
+   "vita_ug": 293
+  },
+  "menu_note": "au déjeuner pour un régime de 2000 kcal (représente 43 % des AET)",
+  "menu_share_pct": [
+   43
+  ]
+ },
+ {
+  "n": 17,
+  "page": 64,
+  "nutrition_page": 65,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Riz cuit à l'eau accompagné de la sauce de feuilles vertes (patate ou kloala1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 HR 03 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Huile rouge ou raffinée",
+    "g": 15.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Papaye Solo ou 150 ½ papaye Solo ou 1 orange… orange... 1 feuilles de jute ou corète potagère a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet. Équivalence de 150 g de poulet (sans la peau et la graisse) = 1 avant-cuisse + 1 cuisse (sans la peau et la graisse) b pour les feuilles de manioc et de kloala, 200 g de feuilles correspondent à 4 poignées c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3",
+  "nutrition": {
+   "kcal": 819,
+   "protein_g": 42,
+   "mg_mg": 199,
+   "p_mg": 490,
+   "b9_ug": 138,
+   "carbs_g": 79,
+   "sodium_mg": 1170,
+   "iodine_ug": 371,
+   "vitc_mg": 91,
+   "fat_g": 27,
+   "k_mg": 1399,
+   "fe_mg": 10,
+   "vita_ug": 861
+  },
+  "menu_note": "au déjeuner pour un régime de 2000 kcal (représente 41 % des AET)",
+  "menu_share_pct": [
+   41
+  ]
+ },
+ {
+  "n": 18,
+  "page": 66,
+  "nutrition_page": 67,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Tôh de maïs accompagné de la sauce de gombo frais",
+  "time": "57 MIN",
+  "ingredients": [
+   {
+    "name": "Farine de maïs",
+    "g": 150
+   },
+   {
+    "name": "Poisson",
+    "g": 150
+   },
+   {
+    "name": "Gombo frais",
+    "g": 100
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 40
+   },
+   {
+    "name": "Oignon",
+    "g": 40
+   },
+   {
+    "name": "Huile rouge",
+    "g": 10
+   },
+   {
+    "name": "Piment",
+    "g": 5
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 2
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2
+   }
+  ],
+  "fruit": "Orange ou 150 1 orange ou 1 petite mangue… mangue... 1 grains de néré fermentés a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 659,
+   "protein_g": 45,
+   "mg_mg": 173,
+   "p_mg": 730,
+   "b9_ug": 139,
+   "carbs_g": 97,
+   "sodium_mg": 942,
+   "iodine_ug": 211,
+   "vitc_mg": 100,
+   "fat_g": 25,
+   "k_mg": 1729,
+   "fe_mg": 5,
+   "vita_ug": 500
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 33 % des AET) et pour un régime de 2200 kcal (représente 30 % des AET)",
+  "menu_share_pct": [
+   33,
+   30
+  ]
+ },
+ {
+  "n": 19,
+  "page": 68,
+  "nutrition_page": 69,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Foutou de banane plantain verte accompagné de la sauce de gombo sec",
+  "time": "56 MIN",
+  "ingredients": [
+   {
+    "name": "Banane plantain verte",
+    "g": 200
+   },
+   {
+    "name": "Poisson",
+    "g": 100.0
+   },
+   {
+    "name": "Gombo sec (poudre)",
+    "g": 40.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 20.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 30.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Oignon",
+    "g": 40.0
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Orange ou ananas… 150 1 orange ou 1/4 ananas moyen… a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes 1 grains de néré fermentés c correspond à une portion de fruit (annexe 9), pour cette recette, éviter la banane douce h la banane plantain peut être remplacée par l’igname ou le taro 200 g = 2 petits tubercules de taro = 8 morceaux d’igname de la taille d’une petite boite d’allumettes",
+  "nutrition": {
+   "kcal": 643,
+   "protein_g": 32,
+   "mg_mg": 138,
+   "p_mg": 501,
+   "b9_ug": 108,
+   "carbs_g": 120,
+   "sodium_mg": 887,
+   "iodine_ug": 195,
+   "vitc_mg": 88,
+   "fat_g": 33,
+   "k_mg": 1864,
+   "fe_mg": 5,
+   "vita_ug": 496
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 32 % des AET)",
+  "menu_share_pct": [
+   32
+  ]
+ },
+ {
+  "n": 20,
+  "page": 70,
+  "nutrition_page": 71,
+  "target": "AUX PERSONNES DIABETIQUES",
+  "title": "Placali accompagné de la sauce de feuilles de kloala1 et gombo frais",
+  "time": "1 HR 02 MIN",
+  "ingredients": [
+   {
+    "name": "Pâte de manioc",
+    "g": 100.0,
+    "cooked_g": 150
+   },
+   {
+    "name": "Feuilles de kloala",
+    "g": 100.0
+   },
+   {
+    "name": "Poisson",
+    "g": 100.0
+   },
+   {
+    "name": "Gombo frais",
+    "g": 50.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 10.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Potasse naturelle",
+    "g": 1.0
+   }
+  ],
+  "fruit": "Banane ou papaye 150 1 banane ou ½ papaye Solo… Solo... 1 feuilles de jute ou corète potagère *voir photo de la poignée en annexe 3 a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 608,
+   "protein_g": 27,
+   "mg_mg": 163,
+   "p_mg": 624,
+   "b9_ug": 215,
+   "carbs_g": 105,
+   "sodium_mg": 912,
+   "iodine_ug": 885,
+   "vitc_mg": 72,
+   "fat_g": 19,
+   "k_mg": 1880,
+   "fe_mg": 7,
+   "vita_ug": 525
+  },
+  "menu_note": "au diner pour un régime de 2000 kcal (représente 30 % des AET)",
+  "menu_share_pct": [
+   30
+  ]
+ },
+ {
+  "n": 21,
+  "page": 74,
+  "nutrition_page": 75,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Riz cuit à l’eau accompagné de la sauce de feuilles vertes (patate ou kloala1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 HR 03 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Banane ou ananas… 150 1 banane ou 1/4 ananas moyen... 1 feuilles de jute ou corète potagère a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet. Équivalence de 150 g de poulet (sans la peau et la graisse) = 1 avant-cuisse + 1 cuisse (sans la peau et la graisse) b pour les feuilles de manioc et de kloala, 200 g de feuilles correspondent à 4 poignées *voir photo de la poignée en annexe 3 c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 727,
+   "protein_g": 43,
+   "mg_mg": 167,
+   "p_mg": 539,
+   "b9_ug": 126,
+   "carbs_g": 79,
+   "sodium_mg": 673,
+   "iodine_ug": 326,
+   "vitc_mg": 39,
+   "fat_g": 13,
+   "k_mg": 1358,
+   "fe_mg": 10,
+   "vita_ug": 638
+  },
+  "menu_note": "au diner (représente 36 % des AET pour un régime de 2000 et 29 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   36,
+   29
+  ]
+ },
+ {
+  "n": 22,
+  "page": 76,
+  "nutrition_page": 77,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Riz cuit à l'eau accompagné de la sauce de légumes (tomate, haricot vert, oignon, carotte...)",
+  "time": "53 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 120.0
+   },
+   {
+    "name": "Huile",
+    "g": 10.0
+   },
+   {
+    "name": "Haricot vert",
+    "g": 50.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Carotte",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Orange ou 150 1 orange ou 2 mandarine… mandarines… a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes. Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet. Équivalence de 120 g de poulet (sans la peau et la graisse) = 1 cuisse (sans la peau et la graisse). c correspond à une portion de fruit (annexe 9) *fruit du haricot",
+  "nutrition": {
+   "kcal": 689,
+   "protein_g": 30,
+   "mg_mg": 81,
+   "p_mg": 368,
+   "b9_ug": 98,
+   "carbs_g": 68,
+   "sodium_mg": 582,
+   "iodine_ug": 116,
+   "vitc_mg": 58,
+   "fat_g": 20,
+   "k_mg": 824,
+   "fe_mg": 3,
+   "vita_ug": 459
+  },
+  "menu_note": "au diner (représente 34 % des AET pour un régime de 2000 et 28 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   34,
+   28
+  ]
+ },
+ {
+  "n": 23,
+  "page": 78,
+  "nutrition_page": 79,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Riz cuit à l'eau accompagné de la sauce de « pistache1 »",
+  "time": "1 HR 12 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 120.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Carotte",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Orange ou papaye 150 1 orange ou ½ papaye Solo… Solo… 1 appellation locale des graines issues des fruits de Cucumeropsis edulis a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes. Ne pas utiliser de la viande pour cette recette afin de respecter le ratio oméga-6/oméga-3 c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 732,
+   "protein_g": 39,
+   "mg_mg": 153,
+   "p_mg": 446,
+   "b9_ug": 81,
+   "carbs_g": 71,
+   "sodium_mg": 589,
+   "iodine_ug": 115,
+   "vitc_mg": 58,
+   "fat_g": 22,
+   "k_mg": 973,
+   "fe_mg": 4,
+   "vita_ug": 579
+  },
+  "menu_note": "",
+  "menu_share_pct": []
+ },
+ {
+  "n": 24,
+  "page": 80,
+  "nutrition_page": 81,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Haricot (rouge ou blanc) accompagné de la pâte de légumes",
+  "time": "2 HR 22 MIN",
+  "ingredients": [
+   {
+    "name": "Haricot sec rouge ou blanc",
+    "g": 200.0,
+    "cooked_g": 300
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Haricot vert",
+    "g": 50.0
+   },
+   {
+    "name": "Carotte",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Banane ou papaye 150 1 banane ou ½ papaye Solo… Solo… a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. c correspond à une portion de fruit (annexe 9) *fruits du haricot",
+  "nutrition": {
+   "kcal": 649,
+   "protein_g": 49,
+   "mg_mg": 214,
+   "p_mg": 684,
+   "b9_ug": 220,
+   "carbs_g": 66,
+   "sodium_mg": 685,
+   "iodine_ug": 101,
+   "vitc_mg": 42,
+   "fat_g": 12,
+   "k_mg": 1443,
+   "fe_mg": 6,
+   "vita_ug": 452
+  },
+  "menu_note": "",
+  "menu_share_pct": []
+ },
+ {
+  "n": 25,
+  "page": 82,
+  "nutrition_page": 83,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Igname bouillie accompagnée de la pâte d’aubergine et autres légumes",
+  "time": "43 MIN",
+  "ingredients": [
+   {
+    "name": "Igname",
+    "g": 180.0
+   },
+   {
+    "name": "Poisson",
+    "g": 120.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   },
+   {
+    "name": "Citron",
+    "g": 1.0
+   }
+  ],
+  "fruit": "Orange ou 150 1 banane ou 1/8 pastèque… pastèque… a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes. Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet. Équivalence de 120 g de poulet (sans la peau et la graisse) = 1 cuisse (sans la peau et la graisse) c correspond à une portion de fruit (annexe 9) h l’igname peut être remplacée par la banane plantain verte ou le taro 180 g = 1 tubercule de taro moyen = 1 banane moyenne *voir les photos des aubergines en annexe 5",
+  "nutrition": {
+   "kcal": 523,
+   "protein_g": 32,
+   "mg_mg": 102,
+   "p_mg": 432,
+   "b9_ug": 109,
+   "carbs_g": 84,
+   "sodium_mg": 581,
+   "iodine_ug": 202,
+   "vitc_mg": 52,
+   "fat_g": 12,
+   "k_mg": 2164,
+   "fe_mg": 5,
+   "vita_ug": 322
+  },
+  "menu_note": "",
+  "menu_share_pct": []
+ },
+ {
+  "n": 26,
+  "page": 84,
+  "nutrition_page": 85,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Tôh de maïs accompagné de la sauce de gombo sec",
+  "time": "53 MIN",
+  "ingredients": [
+   {
+    "name": "Poisson",
+    "g": 80.0
+   },
+   {
+    "name": "Gombo sec (poudre)",
+    "g": 80.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 10.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Orange ou ananas… 150 1 orange ou ¼ ananas moyen… 1 grains de néré fermentés a utiliser préférentiellement les poissons riches en ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 80 g = 2 sardines moyennes. Le poisson peut être remplacé par de la viande. Dans ce cas, 80 g de viande = 1/3 du ¼ kg de viande sans os sans graisse c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 742,
+   "protein_g": 38,
+   "mg_mg": 92,
+   "p_mg": 469,
+   "b9_ug": 88,
+   "carbs_g": 138,
+   "sodium_mg": 285,
+   "iodine_ug": 129,
+   "vitc_mg": 18,
+   "fat_g": 21,
+   "k_mg": 1081,
+   "fe_mg": 4,
+   "vita_ug": 281
+  },
+  "menu_note": "au déjeuner pour un régime de 2000 kcal (représente 37 % des AET) et au diner pour un régime de 2500 kcal (représente 30 % des AET)",
+  "menu_share_pct": [
+   37,
+   30
+  ]
+ },
+ {
+  "n": 27,
+  "page": 86,
+  "nutrition_page": 87,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Tôh de mil accompagné de la sauce d’arachide aux feuilles vertes (patate ou dah1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 HR 07 MIN",
+  "ingredients": [
+   {
+    "name": "Farine de mil",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Pâte d'arachide",
+    "g": 20.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 30.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Papaye Solo ou 150 1/2 papaye Solo ou 1 orange… orange… 1 feuilles d’oseille de Guinée 2 grains de néré fermentés a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 80 g = 2 sardines moyennes. Le poisson peut être remplacé par de la viande. Dans ce cas, 150 g de viande = 1/3 du ½ kg de viande sans os sans graisse b pour les feuilles de manioc, 200 g de feuilles correspondent à 4 poignées c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3",
+  "nutrition": {
+   "kcal": 737,
+   "protein_g": 50,
+   "mg_mg": 246,
+   "p_mg": 672,
+   "b9_ug": 168,
+   "carbs_g": 75,
+   "sodium_mg": 683,
+   "iodine_ug": 273,
+   "vitc_mg": 51,
+   "fat_g": 23,
+   "k_mg": 1628,
+   "fe_mg": 15,
+   "vita_ug": 628
+  },
+  "menu_note": "au déjeuner pour un régime de 2000 kcal (représente 37 % des AET) et au dîner pour un régime de 2500 kcal (représente 29 % des AET)",
+  "menu_share_pct": [
+   37,
+   29
+  ]
+ },
+ {
+  "n": 28,
+  "page": 88,
+  "nutrition_page": 89,
+  "target": "POUR LES PERSONNES SOUFFRANT D'HYPERTENSION ARTERIELLE",
+  "title": "Foutou de banane plantain verte accompagné de la sauce de gombo frais à la « pistache1 »",
+  "time": "1 HR 24 MIN OU 1 HR 25 MIN",
+  "ingredients": [
+   {
+    "name": "Banane plantain verte",
+    "g": 200.0
+   },
+   {
+    "name": "Poisson",
+    "g": 120.0
+   },
+   {
+    "name": "Gombo frais",
+    "g": 80.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 40.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 10.0
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Orange ou papaye 150 1 orange ou 1/2 Solo… papaye Solo… 1 appellation locale des graines issues des fruits de Cucumeropsis edulis 2 grains de néré fermentés a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 120 g = 3 sardines moyennes. c correspond à une portion de fruit (annexe 9) h la banane plantain peut être remplacée par l’igname ou le taro 200 = 2 petits tubercules de taro = 8 morceaux d’igname de la taille d’une petite boite d’allumettes",
+  "nutrition": {
+   "kcal": 652,
+   "protein_g": 36,
+   "mg_mg": 185,
+   "p_mg": 431,
+   "b9_ug": 121,
+   "carbs_g": 85,
+   "sodium_mg": 585,
+   "iodine_ug": 145,
+   "vitc_mg": 81,
+   "fat_g": 28,
+   "k_mg": 1767,
+   "fe_mg": 5,
+   "vita_ug": 468
+  },
+  "menu_note": "au diner (représente 33 % des AET pour un régime de 2000 kcal et 26 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   33,
+   26
+  ]
+ },
+ {
+  "n": 29,
+  "page": 92,
+  "nutrition_page": 93,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Riz cuit à l'eau accompagné de la sauce d’arachide aux feuilles vertes (patate ou dah1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 HR 10 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 125.0
+   },
+   {
+    "name": "Poisson",
+    "g": 180.0
+   },
+   {
+    "name": "Pâte d'arachide",
+    "g": 40.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 1.0
+   }
+  ],
+  "fruit": "Orange ou 150 1 orange ou 1/2 mangue… mangue moyenne… 1 feuilles d’oseille de Guinée 2 grains de néré fermentés a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 180 g = 5 sardines moyennes. Le poisson peut être remplacé par de la viande. Dans ce cas, 180 g de viande = 3/4 du ¼ kg de viande sans os sans graisse b pour les feuilles de manioc, 200 g de feuilles correspondent à 4 poignées *voir photo de la poignée en annexe 3 c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 975,
+   "protein_g": 59,
+   "mg_mg": 249,
+   "p_mg": 736,
+   "b9_ug": 177,
+   "carbs_g": 91,
+   "sodium_mg": 1355,
+   "iodine_ug": 383,
+   "vitc_mg": 52,
+   "fat_g": 34,
+   "k_mg": 1769,
+   "fe_mg": 11,
+   "vita_ug": 670
+  },
+  "menu_note": "au déjeuner (représente 42 % des AET pour un régime de 2300 kcal et 39 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   42,
+   39
+  ]
+ },
+ {
+  "n": 30,
+  "page": 94,
+  "nutrition_page": 95,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Foutou de banane plantain verte accompagné de la sauce de gombo frais à la « pistache1 »",
+  "time": "1 HR 24 MIN",
+  "ingredients": [
+   {
+    "name": "Banane plantain verte",
+    "g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Gombo frais",
+    "g": 60.0
+   },
+   {
+    "name": "Pâte de pistache",
+    "g": 40.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 40.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Banane ou 150 1 banane ou 1/2 mangue… mangue moyenne… a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 180 g = 5 sardines moyennes. 1 appellation locale des graines issues des fruits de Cucumeropsis edulis 2 grains de néré fermentés c correspond à une portion de fruit (annexe 9) h la banane plantain peut être remplacée par l’igname ou le taro 250 g = 2 ½ petits tubercules de taro = 10 morceaux d’igname de la taille d’une petite boite d’allumettes",
+  "nutrition": {
+   "kcal": 827,
+   "protein_g": 40,
+   "mg_mg": 203,
+   "p_mg": 524,
+   "b9_ug": 141,
+   "carbs_g": 111,
+   "sodium_mg": 1259,
+   "iodine_ug": 238,
+   "vitc_mg": 56,
+   "fat_g": 20,
+   "k_mg": 2203,
+   "fe_mg": 5,
+   "vita_ug": 235
+  },
+  "menu_note": "au diner (représente 36 % des AET pour un régime de 2300 kcal et 33 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   36,
+   33
+  ]
+ },
+ {
+  "n": 31,
+  "page": 96,
+  "nutrition_page": 97,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Tôh de maïs accompagné de la sauce de feuilles vertes (patate ou dah1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "48 MIN",
+  "ingredients": [
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 200.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 10.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 30.0
+   },
+   {
+    "name": "Oignon",
+    "g": 30.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Orange ou papaye 150 1 orange ou 1/2 Solo… papaye Solo… 1 feuilles d’oseille de Guinée 2 grains de néré fermentés a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. Le poisson peut être remplacé par de la viande. Dans ce cas, 150 g de viande = 2/3 du ¼ kg de viande sans os sans graisse b pour les feuilles de manioc, 200 g de feuilles correspondent à 4 poignées c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 779,
+   "protein_g": 47,
+   "mg_mg": 178,
+   "p_mg": 564,
+   "b9_ug": 132,
+   "carbs_g": 110,
+   "sodium_mg": 1254,
+   "iodine_ug": 418,
+   "vitc_mg": 34,
+   "fat_g": 26,
+   "k_mg": 1364,
+   "fe_mg": 10,
+   "vita_ug": 755
+  },
+  "menu_note": "au diner (représente 34 % des AET pour un régime de 2300 kcal et 31 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   34,
+   31
+  ]
+ },
+ {
+  "n": 32,
+  "page": 98,
+  "nutrition_page": 99,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Foutou d’igname accompagné de la sauce gnangnan1",
+  "time": "51 MIN",
+  "ingredients": [
+   {
+    "name": "Igname",
+    "g": 250.0,
+    "cooked_g": 300
+   },
+   {
+    "name": "Poisson",
+    "g": 150.0
+   },
+   {
+    "name": "Gnangnan",
+    "g": 80.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 20.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Gombo frais",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 1.0
+   }
+  ],
+  "fruit": "Orange ou banane… 150 1 orange ou 1 banane… 1 petites aubergines africaines de goût amer, espèce spontanée connue sous le nom scientifique : Solanum indicum 2 grains de néré fermentés a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 150 g = 4 sardines moyennes. Le poisson peut être remplacé par de la viande. Dans ce cas, 150 g de viande = 2/3 du ¼ kg de viande sans os sans graisse c correspond à une portion de fruit (annexe 9) h l’igname peut être remplacée par la banane plantain ou le taro 250 g = 2 ½ petits tubercules de taro = 1 grosse banane + ½ d’une petite banane ou 2 ½ petites bananes *voir les photos du gnangnan en annexe 5",
+  "nutrition": {
+   "kcal": 724,
+   "protein_g": 39,
+   "mg_mg": 176,
+   "p_mg": 823,
+   "b9_ug": 131,
+   "carbs_g": 109,
+   "sodium_mg": 943,
+   "iodine_ug": 332,
+   "vitc_mg": 34,
+   "fat_g": 32,
+   "k_mg": 3487,
+   "fe_mg": 6,
+   "vita_ug": 613
+  },
+  "menu_note": "au diner (représente 31 % des AET pour un régime de 2300 kcal et 29 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   31,
+   29
+  ]
+ },
+ {
+  "n": 33,
+  "page": 100,
+  "nutrition_page": 101,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Haricot (rouge ou blanc) et soja vert cuits accompagnés de la pâte de légumes",
+  "time": "1 HR 40 MIN",
+  "ingredients": [
+   {
+    "name": "Haricot (rouge ou blanc)",
+    "g": 150.0,
+    "cooked_g": 250
+   },
+   {
+    "name": "Soja vert (grains)",
+    "g": 100.0
+   },
+   {
+    "name": "Oeuf",
+    "g": 50.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Haricot vert",
+    "g": 50.0
+   },
+   {
+    "name": "Carotte",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Huile",
+    "g": 10.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Ananas ou orange… 150 1/4 ananas moyen ou 1 orange… d l’œuf peut être remplacé par du poisson. Dans ce cas, utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Le poisson doit être cuit avec les légumes pendant la réalisation de la pâte de légumes. Équivalence de 50 g d’œuf (1 œuf) = ¼ d’un poisson moyen. Pour la sardine (annexe 5), 50 g = 1 sardine moyenne. c correspond à une portion de fruit (annexe 9) *fruits du haricot petites bananes *voir les photos du gnangnan en annexe 5",
+  "nutrition": {
+   "kcal": 760,
+   "protein_g": 48,
+   "mg_mg": 301,
+   "p_mg": 760,
+   "b9_ug": 278,
+   "carbs_g": 66,
+   "sodium_mg": 873,
+   "iodine_ug": 132,
+   "vitc_mg": 66,
+   "fat_g": 30,
+   "k_mg": 1709,
+   "fe_mg": 11,
+   "vita_ug": 478
+  },
+  "menu_note": "au diner (représente 33 % des AET pour un régime de 2300 kcal et 30 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   33,
+   30
+  ]
+ },
+ {
+  "n": 34,
+  "page": 102,
+  "nutrition_page": 103,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Soja cuit accompagné de la pâte de légumes",
+  "time": "1 HR 05 MIN",
+  "ingredients": [
+   {
+    "name": "Soja vert (grains)",
+    "g": 200.0
+   },
+   {
+    "name": "OEuf",
+    "g": 50.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Haricot vert",
+    "g": 50.0
+   },
+   {
+    "name": "Carotte",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Huile",
+    "g": 15.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Mangue ou papaye 150 1/2 mangue moyenne Solo… ou 1/2 papaye Solo… d l’œuf peut être remplacé par du poisson. Dans ce cas, utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Le poisson doit être cuit avec les légumes pendant la réalisation de la pâte de légumes. Équivalence de 50 g d’œuf (1 œuf) = ¼ d’un poisson moyen. Pour la sardine (annexe 5), 50 g = 1 sardine moyenne. c correspond à une portion de fruit (annexe 9) *fruit du haricot",
+  "nutrition": {
+   "kcal": 794,
+   "protein_g": 61,
+   "mg_mg": 383,
+   "p_mg": 829,
+   "b9_ug": 133,
+   "carbs_g": 60,
+   "sodium_mg": 868,
+   "iodine_ug": 127,
+   "vitc_mg": 69,
+   "fat_g": 35,
+   "k_mg": 2559,
+   "fe_mg": 13,
+   "vita_ug": 611
+  },
+  "menu_note": "au diner (représente 35 % des AET pour un régime de 2300 kcal et 32 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   35,
+   32
+  ]
+ },
+ {
+  "n": 35,
+  "page": 104,
+  "nutrition_page": 105,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Haricot (rouge ou blanc) accompagné de la pâte de légumes",
+  "time": "1 HR 10 MIN",
+  "ingredients": [
+   {
+    "name": "Haricot (rouge ou blanc)",
+    "g": 200.0
+   },
+   {
+    "name": "OEuf",
+    "g": 100.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Haricot vert",
+    "g": 50.0
+   },
+   {
+    "name": "Carotte",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Huile",
+    "g": 10.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Mandarine ou 150 2 mandarines ou 1 orange… orange… d l’œuf peut être remplacé par du poisson. Dans ce cas, utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Le poisson doit être cuit avec les légumes pendant la réalisation de la pâte de légumes. Équivalence de 100 g d’œuf (2 œufs) = ½ d’un poisson moyen. Pour la sardine (annexe 5), 100 g = 2 sardines moyennes. c correspond à une portion de fruit (annexe 9) *fruit du haricot",
+  "nutrition": {
+   "kcal": 721,
+   "protein_g": 46,
+   "mg_mg": 277,
+   "p_mg": 786,
+   "b9_ug": 398,
+   "carbs_g": 81,
+   "sodium_mg": 941,
+   "iodine_ug": 168,
+   "vitc_mg": 57,
+   "fat_g": 17,
+   "k_mg": 1363,
+   "fe_mg": 11,
+   "vita_ug": 504
+  },
+  "menu_note": "au diner (représente 31 % des AET pour un régime de 2300 kcal et 29 % des AET pour un régime de 2500 kcal)",
+  "menu_share_pct": [
+   31,
+   29
+  ]
+ },
+ {
+  "n": 36,
+  "page": 106,
+  "nutrition_page": 107,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Riz cuit à l'eau accompagné de la sauce de feuilles vertes (patate ou dah1 ou tamarin ou épinards ou aubergine ou manioc…)",
+  "time": "1 HR 03 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 160.0
+   },
+   {
+    "name": "Poisson",
+    "g": 200.0
+   },
+   {
+    "name": "Huile rouge ou raffinée",
+    "g": 10.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 300.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 70.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 1.0
+   }
+  ],
+  "fruit": "Orange ou papaye 150 1 orange ou 1/2 Solo… papaye Solo… 1 feuilles d’oseille de Guinée a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 200 g = 5 sardines moyennes. Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet. Équivalence de 200 g de poulet (sans la peau et la graisse) = 2 cuisses (sans la peau et la graisse) b pour les feuilles de manioc, 200 g de feuilles correspondent à 4 poignées c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3",
+  "nutrition": {
+   "kcal": 977,
+   "protein_g": 56,
+   "mg_mg": 231,
+   "p_mg": 724,
+   "b9_ug": 204,
+   "carbs_g": 90,
+   "sodium_mg": 1416,
+   "iodine_ug": 503,
+   "vitc_mg": 80,
+   "fat_g": 28,
+   "k_mg": 1913,
+   "fe_mg": 15,
+   "vita_ug": 926
+  },
+  "menu_note": "",
+  "menu_share_pct": []
+ },
+ {
+  "n": 37,
+  "page": 108,
+  "nutrition_page": 109,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Riz cuit à l'eau accompagné de la sauce d’arachide aux feuilles vertes (épinards ou patate ou dah1 ou tamarin)",
+  "time": "1 HR 22 MIN",
+  "ingredients": [
+   {
+    "name": "Riz (blanc ou rouge ou brun)",
+    "g": 130.0
+   },
+   {
+    "name": "Poisson",
+    "g": 180.0
+   },
+   {
+    "name": "Pâte d'arachide",
+    "g": 30.0
+   },
+   {
+    "name": "Feuilles vertes",
+    "g": 250.0
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 70.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 1.0
+   }
+  ],
+  "fruit": "Mangue ou orange… 150 1/2 mangue moyenne ou 1 orange… 1 feuilles d’oseille de Guinée a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 180 g = 4 ½ sardines moyennes Le poisson peut être remplacé par du poulet. Dans ce cas, prendre soin de retirer la peau et la graisse du poulet Équivalence de 180 g de poulet (sans la peau et la graisse) = 1 cuisse (sans la peau et la graisse) b pour les feuilles de manioc, 250 g de feuilles correspondent à 4 ½ poignées c correspond à une portion de fruit (annexe 9) *voir photo de la poignée en annexe 3",
+  "nutrition": {
+   "kcal": 960,
+   "protein_g": 59,
+   "mg_mg": 256,
+   "p_mg": 741,
+   "b9_ug": 192,
+   "carbs_g": 94,
+   "sodium_mg": 1358,
+   "iodine_ug": 436,
+   "vitc_mg": 76,
+   "fat_g": 31,
+   "k_mg": 1939,
+   "fe_mg": 14,
+   "vita_ug": 821
+  },
+  "menu_note": "au diner (représente 32 % des AET pour un régime de 3000 kcal et 25 % des AET pour un régime de 3800 kcal)",
+  "menu_share_pct": [
+   32,
+   25
+  ]
+ },
+ {
+  "n": 38,
+  "page": 110,
+  "nutrition_page": 111,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Tôh de maïs accompagné de la sauce de gombo sec",
+  "time": "53 MIN",
+  "ingredients": [
+   {
+    "name": "Viande de poulet sans la peau",
+    "g": 200.0
+   },
+   {
+    "name": "Gombo sec (poudre)",
+    "g": 100.0
+   },
+   {
+    "name": "Huile rouge",
+    "g": 20.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 70.0
+   },
+   {
+    "name": "Oignon",
+    "g": 70.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Soumara (poudre)",
+    "g": 5
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   }
+  ],
+  "fruit": "Banane ou papaye 150 1 banane ou 1/2 Solo… papaye Solo… 1 grains de néré fermentés c correspond à une portion de fruit (annexe 9)",
+  "nutrition": {
+   "kcal": 1439,
+   "protein_g": 88,
+   "mg_mg": 161,
+   "p_mg": 634,
+   "b9_ug": 142,
+   "carbs_g": 211,
+   "sodium_mg": 889,
+   "iodine_ug": 235,
+   "vitc_mg": 66,
+   "fat_g": 54,
+   "k_mg": 1116,
+   "fe_mg": 7,
+   "vita_ug": 605
+  },
+  "menu_note": "au déjeuner (représente 38 % des AET pour un régime de 3800 kcal)",
+  "menu_share_pct": [
+   38
+  ]
+ },
+ {
+  "n": 39,
+  "page": 112,
+  "nutrition_page": 113,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Igname bouillie accompagnée de la pâte d’aubergines et autres légumes",
+  "time": "1 HR 08 MIN",
+  "ingredients": [
+   {
+    "name": "Igname",
+    "g": 250.0
+   },
+   {
+    "name": "Viande",
+    "g": 150.0
+   },
+   {
+    "name": "Huile",
+    "g": 10.0
+   },
+   {
+    "name": "Tomate mûre",
+    "g": 50.0
+   },
+   {
+    "name": "Oignon",
+    "g": 50.0
+   },
+   {
+    "name": "Piment",
+    "g": 5.0
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2.0
+   },
+   {
+    "name": "Citron",
+    "g": 1.0
+   }
+  ],
+  "fruit": "Mangue ou ananas… 150 1/2 mangue ou 1/4 ananas moyen… *voir photo des aubergines en annexe 5 c correspond à une portion de fruit (annexe 9) h l’igname peut être remplacée par la banane plantain ou le taro 250 g = 2 ½ petits tubercules de taro = 1 grosse banane + ½ d’une petite banane ou 2 ½ petites bananes",
+  "nutrition": {
+   "kcal": 806,
+   "protein_g": 43,
+   "mg_mg": 143,
+   "p_mg": 534,
+   "b9_ug": 114,
+   "carbs_g": 118,
+   "sodium_mg": 951,
+   "iodine_ug": 287,
+   "vitc_mg": 33,
+   "fat_g": 16,
+   "k_mg": 2935,
+   "fe_mg": 7,
+   "vita_ug": 354
+  },
+  "menu_note": "au diner (représente 27 % des AET pour un régime de 3000 kcal)",
+  "menu_share_pct": [
+   27
+  ]
+ },
+ {
+  "n": 40,
+  "page": 114,
+  "nutrition_page": 115,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Attiéké accompagné de la sauce n'troh",
+  "time": "40 MIN",
+  "ingredients": [
+   {
+    "name": "Attiéké",
+    "g": 250
+   },
+   {
+    "name": "Poisson",
+    "g": 200
+   },
+   {
+    "name": "Aubergine",
+    "g": 40
+   },
+   {
+    "name": "Feuilles de tikliti",
+    "g": 60
+   },
+   {
+    "name": "Feuilles de kloala",
+    "g": 70
+   },
+   {
+    "name": "Gombo sec (poudre)",
+    "g": 40
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 50
+   },
+   {
+    "name": "Oignon",
+    "g": 50
+   },
+   {
+    "name": "Akpi (grains)",
+    "g": 20
+   },
+   {
+    "name": "Piment",
+    "g": 10
+   },
+   {
+    "name": "Sel iodé",
+    "g": 2
+   }
+  ],
+  "fruit": "Papaye ou mangue… 150 1/2 papaye Solo ou 1/2 mangue moyenne… 1 feuilles de Myrianthus arboreus 2 feuilles de jute ou corète 3 grains issus des fruits de Ricinodendron heudoletii a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 200 g = 5 sardines moyennes c correspond à une portion de fruit (annexe 9) g couscous de manioc obtenu à partir de la pâte de manioc fermentée *voir photo des aubergines en annexe 5 **voir photo de la poignée en annexe 3",
+  "nutrition": {
+   "kcal": 1340,
+   "protein_g": 54,
+   "mg_mg": 184,
+   "p_mg": 652,
+   "b9_ug": 210,
+   "carbs_g": 242,
+   "sodium_mg": 1434,
+   "iodine_ug": 1146,
+   "vitc_mg": 52,
+   "fat_g": 28,
+   "k_mg": 1919,
+   "fe_mg": 8,
+   "vita_ug": 691
+  },
+  "menu_note": "au déjeuner (représente 45 % des AET pour un régime de 3000 kcal) et au diner (représente 35 % des AET pour un régime de 3800 kcal",
+  "menu_share_pct": [
+   45,
+   35
+  ]
+ },
+ {
+  "n": 41,
+  "page": 116,
+  "nutrition_page": 117,
+  "target": "POUR LES PERSONNES VIVANT AVEC LE VIH",
+  "title": "Attiéké accompagné de légumes crus et de poisson fumé",
+  "time": "",
+  "ingredients": [
+   {
+    "name": "Attiéké",
+    "g": 250
+   },
+   {
+    "name": "Poisson fumé",
+    "g": 200
+   },
+   {
+    "name": "Tomate fraîche",
+    "g": 100
+   },
+   {
+    "name": "Oignon",
+    "g": 100
+   },
+   {
+    "name": "Concombre",
+    "g": 100
+   },
+   {
+    "name": "Carotte",
+    "g": 50
+   },
+   {
+    "name": "Piment",
+    "g": 5
+   },
+   {
+    "name": "Huile",
+    "g": 10
+   },
+   {
+    "name": "Sel iodé",
+    "g": 1
+   },
+   {
+    "name": "Citron",
+    "g": 0.5
+   }
+  ],
+  "fruit": "Orange ou papaye 150 1 orange ou 1/2 Solo… papaye Solo… a utiliser préférentiellement les poissons riches en acides gras ω3 : maquereau, hareng (mangne), sardine, saumon, etc. Pour la sardine (annexe 5), 200 g = 5 sardines moyennes c correspond à une portion de fruit (annexe 9) g couscous de manioc obtenu à partir de la pâte de manioc fermentée",
+  "nutrition": {
+   "kcal": 1304,
+   "protein_g": 58,
+   "mg_mg": 191,
+   "p_mg": 786,
+   "b9_ug": 227,
+   "carbs_g": 221,
+   "sodium_mg": 606,
+   "iodine_ug": 957,
+   "vitc_mg": 105,
+   "fat_g": 20,
+   "k_mg": 2580,
+   "fe_mg": 7,
+   "vita_ug": 505
+  },
+  "menu_note": "",
+  "menu_share_pct": []
+ }
+]

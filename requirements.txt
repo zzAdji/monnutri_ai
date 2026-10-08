@@ -1,0 +1,10 @@
+pytest
+scikit-learn
+joblib
+numpy
+fastapi
+httpx
+uvicorn
+# Pour l'entrainement vision (sur ta machine) :
+# torch
+# torchvision

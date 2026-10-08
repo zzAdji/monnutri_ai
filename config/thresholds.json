@@ -1,0 +1,130 @@
+{
+  "_status": "VALEURS PROVISOIRES - a valider par le/la dieteticien(ne) et le conseil medical avant toute mise en production",
+  "config_version": "0.3.0",
+  "needs": {
+    "activity_factors": {
+      "sedentary": 1.2,
+      "moderate": 1.375,
+      "active": 1.55
+    },
+    "calorie_floor": {
+      "female": 1200,
+      "male": 1500
+    },
+    "max_daily_deficit_kcal": 500,
+    "sodium_daily_limit_mg": 2000
+  },
+  "activity": {
+    "fresh_days": 10,
+    "decay_days": 28,
+    "ask_every_days": 7,
+    "snooze_days": 2
+  },
+  "hydration": {
+    "window_days": 7,
+    "min_days": 4
+  },
+  "f1": {
+    "carbs_g": {
+      "orange": 60,
+      "red": 90
+    },
+    "sugars_g": {
+      "orange": 15,
+      "red": 30
+    },
+    "sodium_mg": {
+      "orange": 700,
+      "red": 1000
+    },
+    "sat_fat_g": {
+      "orange": 7,
+      "red": 12
+    },
+    "low_fiber": {
+      "min_carbs_g": 45,
+      "min_fiber_g": 4
+    },
+    "hidden_sodium_flag_min_mg": 350
+  },
+  "reco": {
+    "meal_shares": {
+      "breakfast": 0.25,
+      "lunch": 0.35,
+      "dinner": 0.3,
+      "snack": 0.1
+    },
+    "carb_energy_share": 0.45,
+    "weights": {
+      "fit": 0.3,
+      "f1": 0.25,
+      "preference": 0.2,
+      "availability": 0.1,
+      "repetition_penalty": 0.25,
+      "hydration_bonus": 0.08,
+      "easy_bonus": 0.1
+    },
+    "repetition_days": 3,
+    "ignored_weight": 0.25,
+    "discovery_every": 5,
+    "easy_minutes": 30,
+    "top_k": 5
+  },
+  "progress": {
+    "start_days": 7,
+    "f1_delta": 0.05,
+    "reg_drop_days": 2
+  },
+  "alerts": {
+    "glycemia_low_g_per_l": 0.7,
+    "glycemia_high_g_per_l": null,
+    "bp_systolic_urgent": 180,
+    "bp_diastolic_urgent": 120
+  },
+  "macros": {
+    "carbs": 0.45,
+    "protein": 0.2,
+    "fat": 0.35
+  },
+  "hidden_sodium": {
+    "min_contribution_mg": 150,
+    "registry": {
+      "bouillon_cube": {
+        "label_fr": "bouillon cube",
+        "label_en": "stock cube"
+      },
+      "poisson_fume": {
+        "label_fr": "poisson fumé",
+        "label_en": "smoked fish"
+      },
+      "poisson_sale": {
+        "label_fr": "poisson salé ou séché salé",
+        "label_en": "salted fish"
+      },
+      "viande_salee": {
+        "label_fr": "viande salée ou fumée",
+        "label_en": "salted or smoked meat"
+      },
+      "sel_ajoute": {
+        "label_fr": "sel ajouté",
+        "label_en": "added salt"
+      },
+      "sauce_industrielle": {
+        "label_fr": "sauce ou condiment industriel",
+        "label_en": "ready-made sauce or condiment"
+      },
+      "conserve": {
+        "label_fr": "conserve",
+        "label_en": "canned food"
+      },
+      "natron": {
+        "label_fr": "natron / potasse (kanwa)",
+        "label_en": "natron / potash (kanwa)"
+      },
+      "crustaces_secs": {
+        "label_fr": "crevettes ou écrevisses séchées",
+        "label_en": "dried shrimp or crayfish"
+      }
+    }
+  }
+}

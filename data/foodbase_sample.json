@@ -1,0 +1,1181 @@
+{
+ "schema_version": "1.0",
+ "base_version": "synthetic-sample-0.1",
+ "meta": {
+  "warning": "DONNEES SYNTHETIQUES - ne pas utiliser en production"
+ },
+ "sources": [
+  {
+   "id": "S0",
+   "type": "synthetic",
+   "title": "Valeurs d'exemple inventees pour tester le code"
+  }
+ ],
+ "units": [
+  {
+   "id": "cuillere_a_cafe",
+   "label_fr": "cuillere a cafe",
+   "grams": 5,
+   "source_id": "S0",
+   "confidence": "estimated"
+  },
+  {
+   "id": "cuillere_a_soupe",
+   "label_fr": "cuillere a soupe",
+   "grams": 15,
+   "source_id": "S0",
+   "confidence": "estimated"
+  },
+  {
+   "id": "louche",
+   "label_fr": "louche",
+   "grams": 100,
+   "source_id": "S0",
+   "confidence": "estimated"
+  },
+  {
+   "id": "poignee",
+   "label_fr": "poignee",
+   "grams": 30,
+   "source_id": "S0",
+   "confidence": "estimated"
+  },
+  {
+   "id": "assiette",
+   "label_fr": "assiette",
+   "grams": 300,
+   "source_id": "S0",
+   "confidence": "estimated"
+  },
+  {
+   "id": "bol",
+   "label_fr": "bol",
+   "grams": 250,
+   "source_id": "S0",
+   "confidence": "estimated"
+  }
+ ],
+ "foods": [
+  {
+   "id": "F001",
+   "names": {
+    "fr": "riz"
+   },
+   "synonyms": [
+    {
+     "text": "riz blanc"
+    },
+    {
+     "text": "rice"
+    }
+   ],
+   "category": "starch",
+   "per_100g": {
+    "kcal": 130,
+    "carbs_g": 28,
+    "sugars_g": 0,
+    "fiber_g": 0.4,
+    "protein_g": 2.7,
+    "fat_g": 0.3,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 1
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F002",
+   "names": {
+    "fr": "pâtes"
+   },
+   "synonyms": [
+    {
+     "text": "pates"
+    },
+    {
+     "text": "spaghetti"
+    },
+    {
+     "text": "pasta"
+    }
+   ],
+   "category": "starch",
+   "per_100g": {
+    "kcal": 150,
+    "carbs_g": 30,
+    "sugars_g": 1,
+    "fiber_g": 1.8,
+    "protein_g": 5,
+    "fat_g": 1,
+    "sat_fat_g": 0.2,
+    "sodium_mg": 5
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "gluten"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F003",
+   "names": {
+    "fr": "plantain"
+   },
+   "synonyms": [
+    {
+     "text": "banane plantain"
+    }
+   ],
+   "category": "starch",
+   "per_100g": {
+    "kcal": 120,
+    "carbs_g": 31,
+    "sugars_g": 15,
+    "fiber_g": 2.3,
+    "protein_g": 1.3,
+    "fat_g": 0.4,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 4
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F004",
+   "names": {
+    "fr": "haricots"
+   },
+   "synonyms": [
+    {
+     "text": "haricot"
+    },
+    {
+     "text": "niebe"
+    },
+    {
+     "text": "beans"
+    }
+   ],
+   "category": "protein",
+   "per_100g": {
+    "kcal": 120,
+    "carbs_g": 20,
+    "sugars_g": 1,
+    "fiber_g": 7,
+    "protein_g": 8,
+    "fat_g": 0.5,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 10
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F005",
+   "names": {
+    "fr": "poisson"
+   },
+   "synonyms": [
+    {
+     "text": "poisson frais"
+    },
+    {
+     "text": "fish"
+    }
+   ],
+   "category": "protein",
+   "per_100g": {
+    "kcal": 140,
+    "carbs_g": 0,
+    "sugars_g": 0,
+    "fiber_g": 0,
+    "protein_g": 22,
+    "fat_g": 6,
+    "sat_fat_g": 1.5,
+    "sodium_mg": 90
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "fish"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F006",
+   "names": {
+    "fr": "poulet"
+   },
+   "synonyms": [
+    {
+     "text": "chicken"
+    },
+    {
+     "text": "volaille"
+    }
+   ],
+   "category": "protein",
+   "per_100g": {
+    "kcal": 170,
+    "carbs_g": 0,
+    "sugars_g": 0,
+    "fiber_g": 0,
+    "protein_g": 25,
+    "fat_g": 8,
+    "sat_fat_g": 2.2,
+    "sodium_mg": 80
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F007",
+   "names": {
+    "fr": "oeuf"
+   },
+   "synonyms": [
+    {
+     "text": "oeufs"
+    },
+    {
+     "text": "egg"
+    }
+   ],
+   "category": "protein",
+   "per_100g": {
+    "kcal": 150,
+    "carbs_g": 1,
+    "sugars_g": 1,
+    "fiber_g": 0,
+    "protein_g": 12,
+    "fat_g": 10,
+    "sat_fat_g": 3,
+    "sodium_mg": 140
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "egg"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F008",
+   "names": {
+    "fr": "tomate"
+   },
+   "synonyms": [
+    {
+     "text": "tomates"
+    },
+    {
+     "text": "tomato"
+    }
+   ],
+   "category": "vegetable",
+   "per_100g": {
+    "kcal": 20,
+    "carbs_g": 4,
+    "sugars_g": 2.6,
+    "fiber_g": 1.2,
+    "protein_g": 0.9,
+    "fat_g": 0.2,
+    "sat_fat_g": 0,
+    "sodium_mg": 5
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F009",
+   "names": {
+    "fr": "feuilles vertes"
+   },
+   "synonyms": [
+    {
+     "text": "legumes verts"
+    },
+    {
+     "text": "epinard"
+    },
+    {
+     "text": "spinach"
+    }
+   ],
+   "category": "vegetable",
+   "per_100g": {
+    "kcal": 25,
+    "carbs_g": 3,
+    "sugars_g": 0.5,
+    "fiber_g": 3,
+    "protein_g": 3,
+    "fat_g": 0.4,
+    "sat_fat_g": 0,
+    "sodium_mg": 30
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F010",
+   "names": {
+    "fr": "huile"
+   },
+   "synonyms": [
+    {
+     "text": "huile de cuisson"
+    },
+    {
+     "text": "oil"
+    }
+   ],
+   "category": "fat",
+   "per_100g": {
+    "kcal": 880,
+    "carbs_g": 0,
+    "sugars_g": 0,
+    "fiber_g": 0,
+    "protein_g": 0,
+    "fat_g": 99,
+    "sat_fat_g": 14,
+    "sodium_mg": 0
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F011",
+   "names": {
+    "fr": "bouillon cube"
+   },
+   "synonyms": [
+    {
+     "text": "cube"
+    },
+    {
+     "text": "maggi"
+    },
+    {
+     "text": "stock cube"
+    }
+   ],
+   "category": "seasoning",
+   "per_100g": {
+    "kcal": 230,
+    "carbs_g": 10,
+    "sugars_g": 2,
+    "fiber_g": 0,
+    "protein_g": 8,
+    "fat_g": 15,
+    "sat_fat_g": 7,
+    "sodium_mg": 18000
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [],
+   "hidden_sodium_sources": [
+    "bouillon_cube"
+   ],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F012",
+   "names": {
+    "fr": "pâte d'arachide"
+   },
+   "synonyms": [
+    {
+     "text": "arachide"
+    },
+    {
+     "text": "peanut"
+    }
+   ],
+   "category": "protein",
+   "per_100g": {
+    "kcal": 590,
+    "carbs_g": 20,
+    "sugars_g": 6,
+    "fiber_g": 6,
+    "protein_g": 25,
+    "fat_g": 50,
+    "sat_fat_g": 10,
+    "sodium_mg": 10
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "peanut"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F013",
+   "names": {
+    "fr": "banane"
+   },
+   "synonyms": [
+    {
+     "text": "bananes"
+    },
+    {
+     "text": "banana"
+    }
+   ],
+   "category": "fruit",
+   "per_100g": {
+    "kcal": 90,
+    "carbs_g": 22,
+    "sugars_g": 12,
+    "fiber_g": 2.6,
+    "protein_g": 1.1,
+    "fat_g": 0.3,
+    "sat_fat_g": 0.1,
+    "sodium_mg": 1
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "vegetarian"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "F014",
+   "names": {
+    "fr": "pain"
+   },
+   "synonyms": [
+    {
+     "text": "baguette"
+    },
+    {
+     "text": "bread"
+    }
+   ],
+   "category": "starch",
+   "per_100g": {
+    "kcal": 260,
+    "carbs_g": 50,
+    "sugars_g": 5,
+    "fiber_g": 2.7,
+    "protein_g": 9,
+    "fat_g": 3,
+    "sat_fat_g": 0.7,
+    "sodium_mg": 500
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "tags": [
+    "gluten"
+   ],
+   "hidden_sodium_sources": [],
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  }
+ ],
+ "dishes": [
+  {
+   "id": "D001",
+   "names": {
+    "fr": "Plat test 01 - feculent + legumes"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 450,
+    "carbs_g": 55,
+    "sugars_g": 6,
+    "fiber_g": 8,
+    "protein_g": 15,
+    "fat_g": 12,
+    "sat_fat_g": 3,
+    "sodium_mg": 400
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "vegetarian"
+   ],
+   "water_rich": true,
+   "prep_minutes": 25,
+   "availability": {
+    "score": 1.0
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D002",
+   "names": {
+    "fr": "Plat test 02 - gros feculent + sauce"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 700,
+    "carbs_g": 100,
+    "sugars_g": 8,
+    "fiber_g": 5,
+    "protein_g": 18,
+    "fat_g": 20,
+    "sat_fat_g": 5,
+    "sodium_mg": 600
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [],
+   "water_rich": false,
+   "prep_minutes": 40,
+   "availability": {
+    "score": 0.9
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D003",
+   "names": {
+    "fr": "Plat test 03 - poisson sale + feculent"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 550,
+    "carbs_g": 65,
+    "sugars_g": 5,
+    "fiber_g": 3,
+    "protein_g": 30,
+    "fat_g": 18,
+    "sat_fat_g": 6,
+    "sodium_mg": 1100
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [
+    "poisson_fume",
+    "bouillon_cube"
+   ],
+   "tags": [
+    "fish"
+   ],
+   "water_rich": false,
+   "prep_minutes": 35,
+   "availability": {
+    "score": 0.8
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D004",
+   "names": {
+    "fr": "Plat test 04 - legumineuse + legumes"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 480,
+    "carbs_g": 50,
+    "sugars_g": 4,
+    "fiber_g": 12,
+    "protein_g": 22,
+    "fat_g": 10,
+    "sat_fat_g": 2,
+    "sodium_mg": 350
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "vegetarian"
+   ],
+   "water_rich": false,
+   "prep_minutes": 45,
+   "availability": {
+    "score": 1.0
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D005",
+   "names": {
+    "fr": "Plat test 05 - viande grasse en sauce"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 650,
+    "carbs_g": 40,
+    "sugars_g": 3,
+    "fiber_g": 4,
+    "protein_g": 35,
+    "fat_g": 38,
+    "sat_fat_g": 14,
+    "sodium_mg": 800
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [
+    "bouillon_cube"
+   ],
+   "tags": [
+    "pork"
+   ],
+   "water_rich": false,
+   "prep_minutes": 60,
+   "availability": {
+    "score": 0.9
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D006",
+   "names": {
+    "fr": "Plat test 06 - soupe legere"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 250,
+    "carbs_g": 25,
+    "sugars_g": 5,
+    "fiber_g": 6,
+    "protein_g": 10,
+    "fat_g": 6,
+    "sat_fat_g": 1,
+    "sodium_mg": 450
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "vegetarian"
+   ],
+   "water_rich": true,
+   "prep_minutes": 20,
+   "availability": {
+    "score": 1.0
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D007",
+   "names": {
+    "fr": "Plat test 07 - poisson grille + legumes"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 420,
+    "carbs_g": 30,
+    "sugars_g": 4,
+    "fiber_g": 7,
+    "protein_g": 32,
+    "fat_g": 14,
+    "sat_fat_g": 3,
+    "sodium_mg": 300
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "fish"
+   ],
+   "water_rich": false,
+   "prep_minutes": 30,
+   "availability": {
+    "score": 0.8
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D008",
+   "names": {
+    "fr": "Plat test 08 - beignet sucre"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 500,
+    "carbs_g": 70,
+    "sugars_g": 25,
+    "fiber_g": 2,
+    "protein_g": 6,
+    "fat_g": 20,
+    "sat_fat_g": 8,
+    "sodium_mg": 200
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "gluten"
+   ],
+   "water_rich": false,
+   "prep_minutes": 15,
+   "availability": {
+    "score": 0.9
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D009",
+   "names": {
+    "fr": "Plat test 09 - salade composee"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 320,
+    "carbs_g": 28,
+    "sugars_g": 6,
+    "fiber_g": 9,
+    "protein_g": 14,
+    "fat_g": 12,
+    "sat_fat_g": 2,
+    "sodium_mg": 280
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "vegetarian"
+   ],
+   "water_rich": true,
+   "prep_minutes": 15,
+   "availability": {
+    "score": 0.7
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D010",
+   "names": {
+    "fr": "Plat test 10 - poulet + feculent moyen"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 580,
+    "carbs_g": 52,
+    "sugars_g": 4,
+    "fiber_g": 5,
+    "protein_g": 34,
+    "fat_g": 18,
+    "sat_fat_g": 5,
+    "sodium_mg": 520
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [
+    "bouillon_cube"
+   ],
+   "tags": [],
+   "water_rich": false,
+   "prep_minutes": 50,
+   "availability": {
+    "score": 1.0
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D011",
+   "names": {
+    "fr": "Plat test 11 - arachide en sauce"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 620,
+    "carbs_g": 45,
+    "sugars_g": 5,
+    "fiber_g": 6,
+    "protein_g": 24,
+    "fat_g": 34,
+    "sat_fat_g": 7,
+    "sodium_mg": 480
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "peanut"
+   ],
+   "water_rich": false,
+   "prep_minutes": 55,
+   "availability": {
+    "score": 0.9
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D012",
+   "names": {
+    "fr": "Plat test 12 - fruits frais"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 180,
+    "carbs_g": 40,
+    "sugars_g": 30,
+    "fiber_g": 5,
+    "protein_g": 2,
+    "fat_g": 1,
+    "sat_fat_g": 0,
+    "sodium_mg": 10
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "vegetarian"
+   ],
+   "water_rich": true,
+   "prep_minutes": 5,
+   "availability": {
+    "score": 1.0
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D013",
+   "names": {
+    "fr": "Plat test 13 - feculent + oeuf"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 520,
+    "carbs_g": 58,
+    "sugars_g": 3,
+    "fiber_g": 5,
+    "protein_g": 22,
+    "fat_g": 16,
+    "sat_fat_g": 4,
+    "sodium_mg": 450
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "egg"
+   ],
+   "water_rich": false,
+   "prep_minutes": 20,
+   "availability": {
+    "score": 1.0
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D014",
+   "names": {
+    "fr": "Plat test 14 - ragout de legumes"
+   },
+   "synonyms": [],
+   "reference_portion_g": 350,
+   "nutrients_per_portion": {
+    "kcal": 380,
+    "carbs_g": 35,
+    "sugars_g": 7,
+    "fiber_g": 10,
+    "protein_g": 12,
+    "fat_g": 11,
+    "sat_fat_g": 2,
+    "sodium_mg": 420
+   },
+   "provenance": {
+    "source_id": "S0",
+    "confidence": "estimated"
+   },
+   "hidden_sodium_sources": [],
+   "tags": [
+    "vegetarian"
+   ],
+   "water_rich": true,
+   "prep_minutes": 40,
+   "availability": {
+    "score": 0.9
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true
+  },
+  {
+   "id": "D101",
+   "names": {
+    "fr": "Plat exemple sur recette"
+   },
+   "synonyms": [],
+   "reference_portion_g": 445,
+   "recipe": [
+    {
+     "food_id": "F001",
+     "grams": 200
+    },
+    {
+     "food_id": "F004",
+     "grams": 150
+    },
+    {
+     "food_id": "F008",
+     "grams": 80
+    },
+    {
+     "food_id": "F010",
+     "grams": 10
+    },
+    {
+     "food_id": "F011",
+     "grams": 5
+    }
+   ],
+   "tags": [],
+   "water_rich": false,
+   "prep_minutes": 40,
+   "availability": {
+    "score": 1.0
+   },
+   "validation": {
+    "status": "draft",
+    "by": null,
+    "on": null
+   },
+   "synthetic": true,
+   "dish_units": [
+    {
+     "id": "boule",
+     "label_fr": "boule",
+     "grams": 180,
+     "source_id": "S0",
+     "confidence": "estimated"
+    }
+   ]
+  }
+ ]
+}
